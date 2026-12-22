@@ -33,7 +33,7 @@ def parse_table(text):
         cells = [clean(c) for c in line.strip().strip("|").split("|")] if line.strip().startswith("|") else []
         if cells and "ID" in cells and "Status" in cells:
             col_id, col_status = cells.index("ID"), cells.index("Status")
-            col_title = next((k for k, c in enumerate(cells) if c.lower().startswith("câu chuyện")), None)
+            col_title = next((k for k, c in enumerate(cells) if c.lower().startswith(("câu chuyện", "luận điểm"))), None)
             i += 1
             if i < len(lines) and re.match(r"^\s*\|[\s:|-]+\|\s*$", lines[i]): i += 1   # dòng ngăn cách |---|
             while i < len(lines) and lines[i].strip().startswith("|"):

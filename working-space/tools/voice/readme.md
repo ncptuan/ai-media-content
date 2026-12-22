@@ -9,8 +9,7 @@ Có bốn engine (edge, azure, vbee: gen từng câu; elevenlabs: mặc định 
 | `elevenlabs` (mặc định) | Trả phí | Cần API key và voice ID. Hiểu tag cảm xúc ở model v3. |
 | `vbee` | Trả phí (credit) | Giọng Việt, có giọng cộng đồng như NoNa Phạm. Xem mục Vbee. |
 
-Muốn chuyển sang Azure AI Speech (bản chính thức, có giấy phép rõ ràng) thì xem
-[docs/voice-azure-migration.md](../../docs/voice-azure-migration.md).
+Edge TTS gọi endpoint không chính thức của Microsoft, không có giấy phép dùng thương mại rõ ràng; kênh dùng Vbee hoặc ElevenLabs.
 
 ## Chạy với Edge TTS (miễn phí)
 

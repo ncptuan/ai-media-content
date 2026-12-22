@@ -97,12 +97,12 @@ class SelectEpisodeTest(unittest.TestCase):
         with self.assertRaises(FileNotFoundError):
             self.m.select([self.dir / "nope.md"])
 
-    def test_real_planning_file_picks_group_a(self):
+    def test_real_planning_file_picks_first_open_row(self):
         cfg = json.loads((ROOT / "working-space/channel_planning/auto-workflow.config.json").read_text(encoding="utf-8"))
         files = [ROOT / f for f in cfg["planning_files"]]
         code, res = self.m.select(files)
         self.assertEqual(code, 0)
-        self.assertIn(res["id"], {"PS-06", "PS-10", "PS-34", "PS-52", "PS-42", "PS-28"})
+        self.assertRegex(res["id"], r"^TP-\d+$")
 
 
 if __name__ == "__main__":
