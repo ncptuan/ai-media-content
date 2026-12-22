@@ -1,0 +1,3042 @@
+{
+ "s_001.mp3": {
+  "text": "Một nhà quản lý nhóm đồng hồ thuộc tập đoàn Manesman kể rằng, theo lời chính một người mà mình chưa kiểm chứng được, người ấy từng được đề nghị nhận cả một bộ máy gần 2.000 người.",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "nhà",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "w": "quản",
+    "start": 0.4,
+    "end": 0.68
+   },
+   {
+    "w": "lý",
+    "start": 0.68,
+    "end": 0.9
+   },
+   {
+    "w": "nhóm",
+    "start": 0.9,
+    "end": 1.2
+   },
+   {
+    "w": "đồng",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "w": "hồ",
+    "start": 1.44,
+    "end": 1.68
+   },
+   {
+    "w": "thuộc",
+    "start": 1.68,
+    "end": 2.0
+   },
+   {
+    "w": "tập",
+    "start": 2.0,
+    "end": 2.18
+   },
+   {
+    "w": "đoàn",
+    "start": 2.18,
+    "end": 2.46
+   },
+   {
+    "w": "Manesman",
+    "start": 2.46,
+    "end": 3.26
+   },
+   {
+    "w": "kể",
+    "start": 3.26,
+    "end": 3.66
+   },
+   {
+    "w": "rằng,",
+    "start": 3.66,
+    "end": 3.98
+   },
+   {
+    "w": "theo",
+    "start": 4.16,
+    "end": 4.44
+   },
+   {
+    "w": "lời",
+    "start": 4.44,
+    "end": 4.64
+   },
+   {
+    "w": "chính",
+    "start": 4.64,
+    "end": 4.86
+   },
+   {
+    "w": "một",
+    "start": 4.86,
+    "end": 5.06
+   },
+   {
+    "w": "người",
+    "start": 5.06,
+    "end": 5.3
+   },
+   {
+    "w": "mà",
+    "start": 5.3,
+    "end": 5.48
+   },
+   {
+    "w": "mình",
+    "start": 5.48,
+    "end": 5.68
+   },
+   {
+    "w": "chưa",
+    "start": 5.68,
+    "end": 5.92
+   },
+   {
+    "w": "kiểm",
+    "start": 5.92,
+    "end": 6.16
+   },
+   {
+    "w": "chứng",
+    "start": 6.16,
+    "end": 6.42
+   },
+   {
+    "w": "được,",
+    "start": 6.42,
+    "end": 6.66
+   },
+   {
+    "w": "người",
+    "start": 6.94,
+    "end": 7.1
+   },
+   {
+    "w": "ấy",
+    "start": 7.1,
+    "end": 7.28
+   },
+   {
+    "w": "từng",
+    "start": 7.28,
+    "end": 7.56
+   },
+   {
+    "w": "được",
+    "start": 7.56,
+    "end": 7.68
+   },
+   {
+    "w": "đề",
+    "start": 7.68,
+    "end": 7.92
+   },
+   {
+    "w": "nghị",
+    "start": 7.92,
+    "end": 8.12
+   },
+   {
+    "w": "nhận",
+    "start": 8.12,
+    "end": 8.4
+   },
+   {
+    "w": "cả",
+    "start": 8.4,
+    "end": 8.66
+   },
+   {
+    "w": "một",
+    "start": 8.66,
+    "end": 8.9
+   },
+   {
+    "w": "bộ",
+    "start": 8.9,
+    "end": 9.1
+   },
+   {
+    "w": "máy",
+    "start": 9.1,
+    "end": 9.38
+   },
+   {
+    "w": "gần",
+    "start": 9.38,
+    "end": 9.64
+   },
+   {
+    "w": "2",
+    "start": 9.64,
+    "end": 9.88
+   },
+   {
+    "w": ".000",
+    "start": 9.88,
+    "end": 10.1
+   },
+   {
+    "w": "người.",
+    "start": 10.1,
+    "end": 10.38
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Người ấy nói không.",
+  "words": [
+   {
+    "w": "Người",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "ấy",
+    "start": 0.22,
+    "end": 0.42
+   },
+   {
+    "w": "nói",
+    "start": 0.42,
+    "end": 0.7
+   },
+   {
+    "w": "không.",
+    "start": 0.7,
+    "end": 0.98
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Quyết định ấy đúng hay sai?",
+  "words": [
+   {
+    "w": "Quyết",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "định",
+    "start": 0.22,
+    "end": 0.46
+   },
+   {
+    "w": "ấy",
+    "start": 0.46,
+    "end": 0.68
+   },
+   {
+    "w": "đúng",
+    "start": 0.68,
+    "end": 0.96
+   },
+   {
+    "w": "hay",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "w": "sai?",
+    "start": 1.2,
+    "end": 1.56
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Bạn cứ nghĩ trong lúc nghe.",
+  "words": [
+   {
+    "w": "Bạn",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "cứ",
+    "start": 0.24,
+    "end": 0.44
+   },
+   {
+    "w": "nghĩ",
+    "start": 0.44,
+    "end": 0.72
+   },
+   {
+    "w": "trong",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "w": "lúc",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "w": "nghe.",
+    "start": 1.28,
+    "end": 1.58
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Người ấy là Winterbloemland, một người khác, không phải Vanthalane ở chương trước.",
+  "words": [
+   {
+    "w": "Người",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "ấy",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "w": "là",
+    "start": 0.34,
+    "end": 0.68
+   },
+   {
+    "w": "Winterbloemland,",
+    "start": 0.68,
+    "end": 1.8
+   },
+   {
+    "w": "một",
+    "start": 2.2,
+    "end": 2.36
+   },
+   {
+    "w": "người",
+    "start": 2.36,
+    "end": 2.56
+   },
+   {
+    "w": "khác,",
+    "start": 2.56,
+    "end": 2.9
+   },
+   {
+    "w": "không",
+    "start": 3.16,
+    "end": 3.34
+   },
+   {
+    "w": "phải",
+    "start": 3.34,
+    "end": 3.64
+   },
+   {
+    "w": "Vanthalane",
+    "start": 3.64,
+    "end": 4.32
+   },
+   {
+    "w": "ở",
+    "start": 4.32,
+    "end": 4.58
+   },
+   {
+    "w": "chương",
+    "start": 4.58,
+    "end": 4.8
+   },
+   {
+    "w": "trước.",
+    "start": 4.8,
+    "end": 5.04
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Chuyện từ chối này mình chỉ có từ chính Bloom lên trong một cuộc phỏng vấn cuối thập niên 90.",
+  "words": [
+   {
+    "w": "Chuyện",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "từ",
+    "start": 0.24,
+    "end": 0.42
+   },
+   {
+    "w": "chối",
+    "start": 0.42,
+    "end": 0.74
+   },
+   {
+    "w": "này",
+    "start": 0.74,
+    "end": 1.04
+   },
+   {
+    "w": "mình",
+    "start": 1.04,
+    "end": 1.4
+   },
+   {
+    "w": "chỉ",
+    "start": 1.4,
+    "end": 1.62
+   },
+   {
+    "w": "có",
+    "start": 1.62,
+    "end": 1.9
+   },
+   {
+    "w": "từ",
+    "start": 1.9,
+    "end": 2.12
+   },
+   {
+    "w": "chính",
+    "start": 2.12,
+    "end": 2.42
+   },
+   {
+    "w": "Bloom",
+    "start": 2.42,
+    "end": 2.78
+   },
+   {
+    "w": "lên",
+    "start": 2.78,
+    "end": 3.1
+   },
+   {
+    "w": "trong",
+    "start": 3.1,
+    "end": 3.68
+   },
+   {
+    "w": "một",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "w": "cuộc",
+    "start": 3.88,
+    "end": 4.06
+   },
+   {
+    "w": "phỏng",
+    "start": 4.06,
+    "end": 4.4
+   },
+   {
+    "w": "vấn",
+    "start": 4.4,
+    "end": 4.66
+   },
+   {
+    "w": "cuối",
+    "start": 4.66,
+    "end": 5.0
+   },
+   {
+    "w": "thập",
+    "start": 5.0,
+    "end": 5.18
+   },
+   {
+    "w": "niên",
+    "start": 5.18,
+    "end": 5.44
+   },
+   {
+    "w": "90.",
+    "start": 5.44,
+    "end": 5.58
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Bộ máy ấy là Gale B, tổng công ty đồng hồ nhà nước ở Glassutor, nơi gộp các hãng cũ lại, trong đó có Lan E từ 551.",
+  "words": [
+   {
+    "w": "Bộ",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "máy",
+    "start": 0.18,
+    "end": 0.38
+   },
+   {
+    "w": "ấy",
+    "start": 0.38,
+    "end": 0.54
+   },
+   {
+    "w": "là",
+    "start": 0.54,
+    "end": 0.86
+   },
+   {
+    "w": "Gale",
+    "start": 0.86,
+    "end": 1.22
+   },
+   {
+    "w": "B,",
+    "start": 1.22,
+    "end": 1.38
+   },
+   {
+    "w": "tổng",
+    "start": 1.78,
+    "end": 2.06
+   },
+   {
+    "w": "công",
+    "start": 2.06,
+    "end": 2.16
+   },
+   {
+    "w": "ty",
+    "start": 2.16,
+    "end": 2.38
+   },
+   {
+    "w": "đồng",
+    "start": 2.38,
+    "end": 2.62
+   },
+   {
+    "w": "hồ",
+    "start": 2.62,
+    "end": 2.82
+   },
+   {
+    "w": "nhà",
+    "start": 2.82,
+    "end": 3.02
+   },
+   {
+    "w": "nước",
+    "start": 3.02,
+    "end": 3.3
+   },
+   {
+    "w": "ở",
+    "start": 3.3,
+    "end": 3.54
+   },
+   {
+    "w": "Glassutor,",
+    "start": 3.54,
+    "end": 4.18
+   },
+   {
+    "w": "nơi",
+    "start": 4.56,
+    "end": 4.8
+   },
+   {
+    "w": "gộp",
+    "start": 4.8,
+    "end": 5.02
+   },
+   {
+    "w": "các",
+    "start": 5.02,
+    "end": 5.18
+   },
+   {
+    "w": "hãng",
+    "start": 5.18,
+    "end": 5.42
+   },
+   {
+    "w": "cũ",
+    "start": 5.42,
+    "end": 5.68
+   },
+   {
+    "w": "lại,",
+    "start": 5.68,
+    "end": 6.02
+   },
+   {
+    "w": "trong",
+    "start": 6.46,
+    "end": 6.62
+   },
+   {
+    "w": "đó",
+    "start": 6.62,
+    "end": 6.92
+   },
+   {
+    "w": "có",
+    "start": 6.92,
+    "end": 7.28
+   },
+   {
+    "w": "Lan",
+    "start": 7.28,
+    "end": 7.48
+   },
+   {
+    "w": "E",
+    "start": 7.48,
+    "end": 7.72
+   },
+   {
+    "w": "từ",
+    "start": 7.72,
+    "end": 8.14
+   },
+   {
+    "w": "551.",
+    "start": 8.14,
+    "end": 8.74
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Năm 1989, Bluynh lên ngồi nói chuyện với bang lãnh đạo GUP về chuyện hợp tác.",
+  "words": [
+   {
+    "w": "Năm",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "1989,",
+    "start": 0.18,
+    "end": 1.34
+   },
+   {
+    "w": "Bluynh",
+    "start": 2.14,
+    "end": 2.56
+   },
+   {
+    "w": "lên",
+    "start": 2.56,
+    "end": 2.74
+   },
+   {
+    "w": "ngồi",
+    "start": 2.74,
+    "end": 2.98
+   },
+   {
+    "w": "nói",
+    "start": 2.98,
+    "end": 3.18
+   },
+   {
+    "w": "chuyện",
+    "start": 3.18,
+    "end": 3.5
+   },
+   {
+    "w": "với",
+    "start": 3.5,
+    "end": 3.68
+   },
+   {
+    "w": "bang",
+    "start": 3.68,
+    "end": 3.9
+   },
+   {
+    "w": "lãnh",
+    "start": 3.9,
+    "end": 4.16
+   },
+   {
+    "w": "đạo",
+    "start": 4.16,
+    "end": 4.46
+   },
+   {
+    "w": "GUP",
+    "start": 4.46,
+    "end": 4.98
+   },
+   {
+    "w": "về",
+    "start": 4.98,
+    "end": 5.28
+   },
+   {
+    "w": "chuyện",
+    "start": 5.28,
+    "end": 5.56
+   },
+   {
+    "w": "hợp",
+    "start": 5.56,
+    "end": 5.84
+   },
+   {
+    "w": "tác.",
+    "start": 5.84,
+    "end": 6.14
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Theo hội ký của Vantelang e, hai bên không đi đến đâu vì bang lãnh đạo khi ấy còn mơ hồ về kinh tế thị trường.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "hội",
+    "start": 0.16,
+    "end": 0.36
+   },
+   {
+    "w": "ký",
+    "start": 0.36,
+    "end": 0.6
+   },
+   {
+    "w": "của",
+    "start": 0.6,
+    "end": 0.84
+   },
+   {
+    "w": "Vantelang",
+    "start": 0.84,
+    "end": 1.46
+   },
+   {
+    "w": "e,",
+    "start": 1.46,
+    "end": 1.68
+   },
+   {
+    "w": "hai",
+    "start": 2.04,
+    "end": 2.22
+   },
+   {
+    "w": "bên",
+    "start": 2.22,
+    "end": 2.44
+   },
+   {
+    "w": "không",
+    "start": 2.44,
+    "end": 2.66
+   },
+   {
+    "w": "đi",
+    "start": 2.66,
+    "end": 2.82
+   },
+   {
+    "w": "đến",
+    "start": 2.82,
+    "end": 3.0
+   },
+   {
+    "w": "đâu",
+    "start": 3.0,
+    "end": 3.3
+   },
+   {
+    "w": "vì",
+    "start": 3.3,
+    "end": 3.74
+   },
+   {
+    "w": "bang",
+    "start": 3.74,
+    "end": 3.94
+   },
+   {
+    "w": "lãnh",
+    "start": 3.94,
+    "end": 4.18
+   },
+   {
+    "w": "đạo",
+    "start": 4.18,
+    "end": 4.46
+   },
+   {
+    "w": "khi",
+    "start": 4.46,
+    "end": 4.7
+   },
+   {
+    "w": "ấy",
+    "start": 4.7,
+    "end": 4.92
+   },
+   {
+    "w": "còn",
+    "start": 4.92,
+    "end": 5.18
+   },
+   {
+    "w": "mơ",
+    "start": 5.18,
+    "end": 5.4
+   },
+   {
+    "w": "hồ",
+    "start": 5.4,
+    "end": 5.66
+   },
+   {
+    "w": "về",
+    "start": 5.66,
+    "end": 5.86
+   },
+   {
+    "w": "kinh",
+    "start": 5.86,
+    "end": 6.08
+   },
+   {
+    "w": "tế",
+    "start": 6.08,
+    "end": 6.28
+   },
+   {
+    "w": "thị",
+    "start": 6.28,
+    "end": 6.5
+   },
+   {
+    "w": "trường.",
+    "start": 6.5,
+    "end": 6.84
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Còn theo Bluimlen, hơn nửa năm trước khi nước Đức thống nhất, lãnh đạo Liên hợp xí nghiệp nhà nước muốn nhóm của ông nhận luôn cả bộ máy, gần 2.000 người.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "theo",
+    "start": 0.2,
+    "end": 0.44
+   },
+   {
+    "w": "Bluimlen,",
+    "start": 0.44,
+    "end": 1.02
+   },
+   {
+    "w": "hơn",
+    "start": 1.26,
+    "end": 1.54
+   },
+   {
+    "w": "nửa",
+    "start": 1.54,
+    "end": 1.8
+   },
+   {
+    "w": "năm",
+    "start": 1.8,
+    "end": 2.0
+   },
+   {
+    "w": "trước",
+    "start": 2.0,
+    "end": 2.32
+   },
+   {
+    "w": "khi",
+    "start": 2.32,
+    "end": 2.56
+   },
+   {
+    "w": "nước",
+    "start": 2.56,
+    "end": 2.74
+   },
+   {
+    "w": "Đức",
+    "start": 2.74,
+    "end": 2.92
+   },
+   {
+    "w": "thống",
+    "start": 2.92,
+    "end": 3.14
+   },
+   {
+    "w": "nhất,",
+    "start": 3.14,
+    "end": 3.36
+   },
+   {
+    "w": "lãnh",
+    "start": 3.68,
+    "end": 3.86
+   },
+   {
+    "w": "đạo",
+    "start": 3.86,
+    "end": 4.1
+   },
+   {
+    "w": "Liên",
+    "start": 4.1,
+    "end": 4.36
+   },
+   {
+    "w": "hợp",
+    "start": 4.36,
+    "end": 4.62
+   },
+   {
+    "w": "xí",
+    "start": 4.62,
+    "end": 4.78
+   },
+   {
+    "w": "nghiệp",
+    "start": 4.78,
+    "end": 5.06
+   },
+   {
+    "w": "nhà",
+    "start": 5.06,
+    "end": 5.24
+   },
+   {
+    "w": "nước",
+    "start": 5.24,
+    "end": 5.5
+   },
+   {
+    "w": "muốn",
+    "start": 5.5,
+    "end": 5.74
+   },
+   {
+    "w": "nhóm",
+    "start": 5.74,
+    "end": 6.06
+   },
+   {
+    "w": "của",
+    "start": 6.06,
+    "end": 6.24
+   },
+   {
+    "w": "ông",
+    "start": 6.24,
+    "end": 6.44
+   },
+   {
+    "w": "nhận",
+    "start": 6.44,
+    "end": 6.7
+   },
+   {
+    "w": "luôn",
+    "start": 6.7,
+    "end": 6.9
+   },
+   {
+    "w": "cả",
+    "start": 6.9,
+    "end": 7.16
+   },
+   {
+    "w": "bộ",
+    "start": 7.16,
+    "end": 7.44
+   },
+   {
+    "w": "máy,",
+    "start": 7.44,
+    "end": 7.82
+   },
+   {
+    "w": "gần",
+    "start": 7.94,
+    "end": 8.3
+   },
+   {
+    "w": "2",
+    "start": 8.3,
+    "end": 8.56
+   },
+   {
+    "w": ".000",
+    "start": 8.56,
+    "end": 8.78
+   },
+   {
+    "w": "người.",
+    "start": 8.78,
+    "end": 9.06
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Lùi lên từ chối",
+  "words": [
+   {
+    "w": "Lùi",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "w": "lên",
+    "start": 0.3,
+    "end": 0.34
+   },
+   {
+    "w": "từ",
+    "start": 0.34,
+    "end": 0.62
+   },
+   {
+    "w": "chối",
+    "start": 0.62,
+    "end": 1.08
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Lý do, theo Bloomland, thương hiệu Lan E chỉ hồi sinh được khi tách khỏi gánh nặng của một doanh nghiệp nhà nước cứng nhất.",
+  "words": [
+   {
+    "w": "Lý",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "do,",
+    "start": 0.24,
+    "end": 0.54
+   },
+   {
+    "w": "theo",
+    "start": 0.76,
+    "end": 1.12
+   },
+   {
+    "w": "Bloomland,",
+    "start": 1.12,
+    "end": 1.7
+   },
+   {
+    "w": "thương",
+    "start": 2.04,
+    "end": 2.26
+   },
+   {
+    "w": "hiệu",
+    "start": 2.26,
+    "end": 2.5
+   },
+   {
+    "w": "Lan",
+    "start": 2.5,
+    "end": 2.72
+   },
+   {
+    "w": "E",
+    "start": 2.72,
+    "end": 2.92
+   },
+   {
+    "w": "chỉ",
+    "start": 2.92,
+    "end": 3.2
+   },
+   {
+    "w": "hồi",
+    "start": 3.2,
+    "end": 3.46
+   },
+   {
+    "w": "sinh",
+    "start": 3.46,
+    "end": 3.74
+   },
+   {
+    "w": "được",
+    "start": 3.74,
+    "end": 3.88
+   },
+   {
+    "w": "khi",
+    "start": 3.88,
+    "end": 4.08
+   },
+   {
+    "w": "tách",
+    "start": 4.08,
+    "end": 4.3
+   },
+   {
+    "w": "khỏi",
+    "start": 4.3,
+    "end": 4.54
+   },
+   {
+    "w": "gánh",
+    "start": 4.54,
+    "end": 4.78
+   },
+   {
+    "w": "nặng",
+    "start": 4.78,
+    "end": 5.08
+   },
+   {
+    "w": "của",
+    "start": 5.08,
+    "end": 5.28
+   },
+   {
+    "w": "một",
+    "start": 5.28,
+    "end": 5.48
+   },
+   {
+    "w": "doanh",
+    "start": 5.48,
+    "end": 5.76
+   },
+   {
+    "w": "nghiệp",
+    "start": 5.76,
+    "end": 5.98
+   },
+   {
+    "w": "nhà",
+    "start": 5.98,
+    "end": 6.22
+   },
+   {
+    "w": "nước",
+    "start": 6.22,
+    "end": 6.48
+   },
+   {
+    "w": "cứng",
+    "start": 6.48,
+    "end": 6.7
+   },
+   {
+    "w": "nhất.",
+    "start": 6.7,
+    "end": 6.9
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Và Bluim lên nói thẳng, nhóm của ông ấy không hối tiếc vì đã không nhận.",
+  "words": [
+   {
+    "w": "Và",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "Bluim",
+    "start": 0.24,
+    "end": 0.66
+   },
+   {
+    "w": "lên",
+    "start": 0.66,
+    "end": 0.82
+   },
+   {
+    "w": "nói",
+    "start": 0.82,
+    "end": 1.04
+   },
+   {
+    "w": "thẳng,",
+    "start": 1.04,
+    "end": 1.48
+   },
+   {
+    "w": "nhóm",
+    "start": 1.66,
+    "end": 2.04
+   },
+   {
+    "w": "của",
+    "start": 2.04,
+    "end": 2.2
+   },
+   {
+    "w": "ông",
+    "start": 2.2,
+    "end": 2.4
+   },
+   {
+    "w": "ấy",
+    "start": 2.4,
+    "end": 2.56
+   },
+   {
+    "w": "không",
+    "start": 2.56,
+    "end": 2.8
+   },
+   {
+    "w": "hối",
+    "start": 2.8,
+    "end": 3.0
+   },
+   {
+    "w": "tiếc",
+    "start": 3.0,
+    "end": 3.26
+   },
+   {
+    "w": "vì",
+    "start": 3.26,
+    "end": 3.44
+   },
+   {
+    "w": "đã",
+    "start": 3.44,
+    "end": 3.62
+   },
+   {
+    "w": "không",
+    "start": 3.62,
+    "end": 3.86
+   },
+   {
+    "w": "nhận.",
+    "start": 3.86,
+    "end": 4.14
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Vậy đúng hay sai?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "đúng",
+    "start": 0.24,
+    "end": 0.5
+   },
+   {
+    "w": "hay",
+    "start": 0.5,
+    "end": 0.72
+   },
+   {
+    "w": "sai?",
+    "start": 0.72,
+    "end": 1.02
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Theo mình, nghiêng về đúng, gánh cả bộ máy ấy, cái tên làng Ê khó mà đứng riêng được.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "mình,",
+    "start": 0.18,
+    "end": 0.44
+   },
+   {
+    "w": "nghiêng",
+    "start": 0.8,
+    "end": 1.02
+   },
+   {
+    "w": "về",
+    "start": 1.02,
+    "end": 1.18
+   },
+   {
+    "w": "đúng,",
+    "start": 1.18,
+    "end": 1.48
+   },
+   {
+    "w": "gánh",
+    "start": 1.82,
+    "end": 1.98
+   },
+   {
+    "w": "cả",
+    "start": 1.98,
+    "end": 2.18
+   },
+   {
+    "w": "bộ",
+    "start": 2.18,
+    "end": 2.42
+   },
+   {
+    "w": "máy",
+    "start": 2.42,
+    "end": 2.68
+   },
+   {
+    "w": "ấy,",
+    "start": 2.68,
+    "end": 2.88
+   },
+   {
+    "w": "cái",
+    "start": 3.26,
+    "end": 3.4
+   },
+   {
+    "w": "tên",
+    "start": 3.4,
+    "end": 3.6
+   },
+   {
+    "w": "làng",
+    "start": 3.6,
+    "end": 3.86
+   },
+   {
+    "w": "Ê",
+    "start": 3.86,
+    "end": 4.04
+   },
+   {
+    "w": "khó",
+    "start": 4.04,
+    "end": 4.4
+   },
+   {
+    "w": "mà",
+    "start": 4.4,
+    "end": 4.62
+   },
+   {
+    "w": "đứng",
+    "start": 4.62,
+    "end": 4.84
+   },
+   {
+    "w": "riêng",
+    "start": 4.84,
+    "end": 5.12
+   },
+   {
+    "w": "được.",
+    "start": 5.12,
+    "end": 5.24
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Nhưng nhớ là mình chỉ nghe một phía người đang giải thích cho quyết định của chính mình.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "nhớ",
+    "start": 0.18,
+    "end": 0.46
+   },
+   {
+    "w": "là",
+    "start": 0.46,
+    "end": 0.7
+   },
+   {
+    "w": "mình",
+    "start": 0.7,
+    "end": 1.0
+   },
+   {
+    "w": "chỉ",
+    "start": 1.0,
+    "end": 1.22
+   },
+   {
+    "w": "nghe",
+    "start": 1.22,
+    "end": 1.52
+   },
+   {
+    "w": "một",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "w": "phía",
+    "start": 1.72,
+    "end": 2.1
+   },
+   {
+    "w": "người",
+    "start": 2.1,
+    "end": 2.54
+   },
+   {
+    "w": "đang",
+    "start": 2.54,
+    "end": 2.78
+   },
+   {
+    "w": "giải",
+    "start": 2.78,
+    "end": 3.02
+   },
+   {
+    "w": "thích",
+    "start": 3.02,
+    "end": 3.26
+   },
+   {
+    "w": "cho",
+    "start": 3.26,
+    "end": 3.48
+   },
+   {
+    "w": "quyết",
+    "start": 3.48,
+    "end": 3.76
+   },
+   {
+    "w": "định",
+    "start": 3.76,
+    "end": 3.96
+   },
+   {
+    "w": "của",
+    "start": 3.96,
+    "end": 4.16
+   },
+   {
+    "w": "chính",
+    "start": 4.16,
+    "end": 4.38
+   },
+   {
+    "w": "mình.",
+    "start": 4.38,
+    "end": 4.64
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Còn những người ở nhà máy, mình chưa nghe được lời nào.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "những",
+    "start": 0.18,
+    "end": 0.36
+   },
+   {
+    "w": "người",
+    "start": 0.36,
+    "end": 0.64
+   },
+   {
+    "w": "ở",
+    "start": 0.64,
+    "end": 0.82
+   },
+   {
+    "w": "nhà",
+    "start": 0.82,
+    "end": 1.06
+   },
+   {
+    "w": "máy,",
+    "start": 1.06,
+    "end": 1.46
+   },
+   {
+    "w": "mình",
+    "start": 1.6,
+    "end": 1.92
+   },
+   {
+    "w": "chưa",
+    "start": 1.92,
+    "end": 2.18
+   },
+   {
+    "w": "nghe",
+    "start": 2.18,
+    "end": 2.42
+   },
+   {
+    "w": "được",
+    "start": 2.42,
+    "end": 2.6
+   },
+   {
+    "w": "lời",
+    "start": 2.6,
+    "end": 2.84
+   },
+   {
+    "w": "nào.",
+    "start": 2.84,
+    "end": 3.14
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Vậy ai dựng lại hãng?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "ai",
+    "start": 0.2,
+    "end": 0.42
+   },
+   {
+    "w": "dựng",
+    "start": 0.42,
+    "end": 0.74
+   },
+   {
+    "w": "lại",
+    "start": 0.74,
+    "end": 0.92
+   },
+   {
+    "w": "hãng?",
+    "start": 0.92,
+    "end": 1.28
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Ngày 7 tháng 12 năm 1990, Van Ter Lange, người từng bỏ Glass Shooter chạy sang miền Tây, đăng ký lại hãng với tên Langolonger MbH.",
+  "words": [
+   {
+    "w": "Ngày",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "7",
+    "start": 0.16,
+    "end": 0.36
+   },
+   {
+    "w": "tháng",
+    "start": 0.36,
+    "end": 0.58
+   },
+   {
+    "w": "12",
+    "start": 0.58,
+    "end": 0.94
+   },
+   {
+    "w": "năm",
+    "start": 0.94,
+    "end": 1.2
+   },
+   {
+    "w": "1990,",
+    "start": 1.2,
+    "end": 2.14
+   },
+   {
+    "w": "Van",
+    "start": 2.92,
+    "end": 3.04
+   },
+   {
+    "w": "Ter",
+    "start": 3.04,
+    "end": 3.22
+   },
+   {
+    "w": "Lange,",
+    "start": 3.22,
+    "end": 3.46
+   },
+   {
+    "w": "người",
+    "start": 3.78,
+    "end": 4.02
+   },
+   {
+    "w": "từng",
+    "start": 4.02,
+    "end": 4.28
+   },
+   {
+    "w": "bỏ",
+    "start": 4.28,
+    "end": 4.52
+   },
+   {
+    "w": "Glass",
+    "start": 4.52,
+    "end": 4.84
+   },
+   {
+    "w": "Shooter",
+    "start": 4.84,
+    "end": 5.3
+   },
+   {
+    "w": "chạy",
+    "start": 5.3,
+    "end": 5.52
+   },
+   {
+    "w": "sang",
+    "start": 5.52,
+    "end": 5.72
+   },
+   {
+    "w": "miền",
+    "start": 5.72,
+    "end": 5.96
+   },
+   {
+    "w": "Tây,",
+    "start": 5.96,
+    "end": 6.24
+   },
+   {
+    "w": "đăng",
+    "start": 6.36,
+    "end": 6.74
+   },
+   {
+    "w": "ký",
+    "start": 6.74,
+    "end": 6.92
+   },
+   {
+    "w": "lại",
+    "start": 6.92,
+    "end": 7.1
+   },
+   {
+    "w": "hãng",
+    "start": 7.1,
+    "end": 7.42
+   },
+   {
+    "w": "với",
+    "start": 7.42,
+    "end": 7.58
+   },
+   {
+    "w": "tên",
+    "start": 7.58,
+    "end": 7.8
+   },
+   {
+    "w": "Langolonger",
+    "start": 7.8,
+    "end": 8.56
+   },
+   {
+    "w": "MbH.",
+    "start": 8.56,
+    "end": 8.98
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Flumele nói, động lực ban đầu của ông và của Lan E là cảm xúc khá yêu nước.",
+  "words": [
+   {
+    "w": "Flumele",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "w": "nói,",
+    "start": 0.4,
+    "end": 0.74
+   },
+   {
+    "w": "động",
+    "start": 1.02,
+    "end": 1.2
+   },
+   {
+    "w": "lực",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "w": "ban",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "w": "đầu",
+    "start": 1.64,
+    "end": 1.86
+   },
+   {
+    "w": "của",
+    "start": 1.86,
+    "end": 2.04
+   },
+   {
+    "w": "ông",
+    "start": 2.04,
+    "end": 2.28
+   },
+   {
+    "w": "và",
+    "start": 2.28,
+    "end": 2.74
+   },
+   {
+    "w": "của",
+    "start": 2.74,
+    "end": 3.02
+   },
+   {
+    "w": "Lan",
+    "start": 3.02,
+    "end": 3.2
+   },
+   {
+    "w": "E",
+    "start": 3.2,
+    "end": 3.4
+   },
+   {
+    "w": "là",
+    "start": 3.4,
+    "end": 3.64
+   },
+   {
+    "w": "cảm",
+    "start": 3.64,
+    "end": 3.9
+   },
+   {
+    "w": "xúc",
+    "start": 3.9,
+    "end": 4.18
+   },
+   {
+    "w": "khá",
+    "start": 4.18,
+    "end": 4.5
+   },
+   {
+    "w": "yêu",
+    "start": 4.5,
+    "end": 4.7
+   },
+   {
+    "w": "nước.",
+    "start": 4.7,
+    "end": 4.9
+   }
+  ]
+ },
+ "s_021.mp3": {
+  "text": "Bloom lên, còn nói, thương hiệu như Lan E gắn với tinh thần tập thể của cả một vùng.",
+  "words": [
+   {
+    "w": "Bloom",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "lên,",
+    "start": 0.2,
+    "end": 0.46
+   },
+   {
+    "w": "còn",
+    "start": 0.66,
+    "end": 0.88
+   },
+   {
+    "w": "nói,",
+    "start": 0.88,
+    "end": 1.18
+   },
+   {
+    "w": "thương",
+    "start": 1.34,
+    "end": 1.58
+   },
+   {
+    "w": "hiệu",
+    "start": 1.58,
+    "end": 1.84
+   },
+   {
+    "w": "như",
+    "start": 1.84,
+    "end": 2.02
+   },
+   {
+    "w": "Lan",
+    "start": 2.02,
+    "end": 2.24
+   },
+   {
+    "w": "E",
+    "start": 2.24,
+    "end": 2.46
+   },
+   {
+    "w": "gắn",
+    "start": 2.46,
+    "end": 2.82
+   },
+   {
+    "w": "với",
+    "start": 2.82,
+    "end": 3.0
+   },
+   {
+    "w": "tinh",
+    "start": 3.0,
+    "end": 3.22
+   },
+   {
+    "w": "thần",
+    "start": 3.22,
+    "end": 3.44
+   },
+   {
+    "w": "tập",
+    "start": 3.44,
+    "end": 3.7
+   },
+   {
+    "w": "thể",
+    "start": 3.7,
+    "end": 3.94
+   },
+   {
+    "w": "của",
+    "start": 3.94,
+    "end": 4.18
+   },
+   {
+    "w": "cả",
+    "start": 4.18,
+    "end": 4.4
+   },
+   {
+    "w": "một",
+    "start": 4.4,
+    "end": 4.64
+   },
+   {
+    "w": "vùng.",
+    "start": 4.64,
+    "end": 4.94
+   }
+  ]
+ },
+ "s_022.mp3": {
+  "text": "Cả hai ý này đều chỉ có từ Bloom lên, chưa có người thứ hai xác nhận.",
+  "words": [
+   {
+    "w": "Cả",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "hai",
+    "start": 0.18,
+    "end": 0.36
+   },
+   {
+    "w": "ý",
+    "start": 0.36,
+    "end": 0.58
+   },
+   {
+    "w": "này",
+    "start": 0.58,
+    "end": 0.8
+   },
+   {
+    "w": "đều",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "w": "chỉ",
+    "start": 1.08,
+    "end": 1.24
+   },
+   {
+    "w": "có",
+    "start": 1.24,
+    "end": 1.5
+   },
+   {
+    "w": "từ",
+    "start": 1.5,
+    "end": 1.72
+   },
+   {
+    "w": "Bloom",
+    "start": 1.72,
+    "end": 2.04
+   },
+   {
+    "w": "lên,",
+    "start": 2.04,
+    "end": 2.34
+   },
+   {
+    "w": "chưa",
+    "start": 2.58,
+    "end": 2.88
+   },
+   {
+    "w": "có",
+    "start": 2.88,
+    "end": 3.1
+   },
+   {
+    "w": "người",
+    "start": 3.1,
+    "end": 3.3
+   },
+   {
+    "w": "thứ",
+    "start": 3.3,
+    "end": 3.5
+   },
+   {
+    "w": "hai",
+    "start": 3.5,
+    "end": 3.76
+   },
+   {
+    "w": "xác",
+    "start": 3.76,
+    "end": 4.1
+   },
+   {
+    "w": "nhận.",
+    "start": 4.1,
+    "end": 4.38
+   }
+  ]
+ },
+ "s_023.mp3": {
+  "text": "Địa chỉ đầu tiên của hãng là nhà riêng của một người bạn học tiểu học của Lange.",
+  "words": [
+   {
+    "w": "Địa",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "chỉ",
+    "start": 0.18,
+    "end": 0.32
+   },
+   {
+    "w": "đầu",
+    "start": 0.32,
+    "end": 0.54
+   },
+   {
+    "w": "tiên",
+    "start": 0.54,
+    "end": 0.84
+   },
+   {
+    "w": "của",
+    "start": 0.84,
+    "end": 1.02
+   },
+   {
+    "w": "hãng",
+    "start": 1.02,
+    "end": 1.38
+   },
+   {
+    "w": "là",
+    "start": 1.38,
+    "end": 1.74
+   },
+   {
+    "w": "nhà",
+    "start": 1.74,
+    "end": 1.98
+   },
+   {
+    "w": "riêng",
+    "start": 1.98,
+    "end": 2.28
+   },
+   {
+    "w": "của",
+    "start": 2.28,
+    "end": 2.42
+   },
+   {
+    "w": "một",
+    "start": 2.42,
+    "end": 2.62
+   },
+   {
+    "w": "người",
+    "start": 2.62,
+    "end": 2.8
+   },
+   {
+    "w": "bạn",
+    "start": 2.8,
+    "end": 3.08
+   },
+   {
+    "w": "học",
+    "start": 3.08,
+    "end": 3.32
+   },
+   {
+    "w": "tiểu",
+    "start": 3.32,
+    "end": 3.58
+   },
+   {
+    "w": "học",
+    "start": 3.58,
+    "end": 3.82
+   },
+   {
+    "w": "của",
+    "start": 3.82,
+    "end": 4.02
+   },
+   {
+    "w": "Lange.",
+    "start": 4.02,
+    "end": 4.34
+   }
+  ]
+ },
+ "s_024.mp3": {
+  "text": "Cả làng Ê lẫn Bloom lên đều kể chi tiết này.",
+  "words": [
+   {
+    "w": "Cả",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "làng",
+    "start": 0.22,
+    "end": 0.48
+   },
+   {
+    "w": "Ê",
+    "start": 0.48,
+    "end": 0.66
+   },
+   {
+    "w": "lẫn",
+    "start": 0.66,
+    "end": 0.96
+   },
+   {
+    "w": "Bloom",
+    "start": 0.96,
+    "end": 1.26
+   },
+   {
+    "w": "lên",
+    "start": 1.26,
+    "end": 1.46
+   },
+   {
+    "w": "đều",
+    "start": 1.46,
+    "end": 1.74
+   },
+   {
+    "w": "kể",
+    "start": 1.74,
+    "end": 1.96
+   },
+   {
+    "w": "chi",
+    "start": 1.96,
+    "end": 2.18
+   },
+   {
+    "w": "tiết",
+    "start": 2.18,
+    "end": 2.42
+   },
+   {
+    "w": "này.",
+    "start": 2.42,
+    "end": 2.66
+   }
+  ]
+ },
+ "s_025.mp3": {
+  "text": "Một hãng đồng hồ cả trăm năm tuổi, mở lại ở địa chỉ nhà bạn học cũ.",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "hãng",
+    "start": 0.18,
+    "end": 0.46
+   },
+   {
+    "w": "đồng",
+    "start": 0.46,
+    "end": 0.64
+   },
+   {
+    "w": "hồ",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "w": "cả",
+    "start": 0.84,
+    "end": 1.04
+   },
+   {
+    "w": "trăm",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "w": "năm",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "w": "tuổi,",
+    "start": 1.48,
+    "end": 1.88
+   },
+   {
+    "w": "mở",
+    "start": 2.06,
+    "end": 2.4
+   },
+   {
+    "w": "lại",
+    "start": 2.4,
+    "end": 2.66
+   },
+   {
+    "w": "ở",
+    "start": 2.66,
+    "end": 2.82
+   },
+   {
+    "w": "địa",
+    "start": 2.82,
+    "end": 3.04
+   },
+   {
+    "w": "chỉ",
+    "start": 3.04,
+    "end": 3.18
+   },
+   {
+    "w": "nhà",
+    "start": 3.18,
+    "end": 3.44
+   },
+   {
+    "w": "bạn",
+    "start": 3.44,
+    "end": 3.7
+   },
+   {
+    "w": "học",
+    "start": 3.7,
+    "end": 3.92
+   },
+   {
+    "w": "cũ.",
+    "start": 3.92,
+    "end": 4.26
+   }
+  ]
+ },
+ "s_026.mp3": {
+  "text": "Hãng nói họ bắt đầu từ số 0.",
+  "words": [
+   {
+    "w": "Hãng",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "nói",
+    "start": 0.26,
+    "end": 0.54
+   },
+   {
+    "w": "họ",
+    "start": 0.54,
+    "end": 0.86
+   },
+   {
+    "w": "bắt",
+    "start": 0.86,
+    "end": 1.12
+   },
+   {
+    "w": "đầu",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "w": "từ",
+    "start": 1.32,
+    "end": 1.52
+   },
+   {
+    "w": "số",
+    "start": 1.52,
+    "end": 1.78
+   },
+   {
+    "w": "0.",
+    "start": 1.78,
+    "end": 1.98
+   }
+  ]
+ },
+ "s_027.mp3": {
+  "text": "Theo lời Lan E, lúc ấy không có đồng hồ nào để làm và bán, không nhân viên, không nhà xưởng, không máy móc.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "lời",
+    "start": 0.16,
+    "end": 0.38
+   },
+   {
+    "w": "Lan",
+    "start": 0.38,
+    "end": 0.6
+   },
+   {
+    "w": "E,",
+    "start": 0.6,
+    "end": 0.78
+   },
+   {
+    "w": "lúc",
+    "start": 1.1,
+    "end": 1.32
+   },
+   {
+    "w": "ấy",
+    "start": 1.32,
+    "end": 1.5
+   },
+   {
+    "w": "không",
+    "start": 1.5,
+    "end": 1.74
+   },
+   {
+    "w": "có",
+    "start": 1.74,
+    "end": 1.96
+   },
+   {
+    "w": "đồng",
+    "start": 1.96,
+    "end": 2.12
+   },
+   {
+    "w": "hồ",
+    "start": 2.12,
+    "end": 2.36
+   },
+   {
+    "w": "nào",
+    "start": 2.36,
+    "end": 2.62
+   },
+   {
+    "w": "để",
+    "start": 2.62,
+    "end": 2.84
+   },
+   {
+    "w": "làm",
+    "start": 2.84,
+    "end": 3.18
+   },
+   {
+    "w": "và",
+    "start": 3.18,
+    "end": 3.38
+   },
+   {
+    "w": "bán,",
+    "start": 3.38,
+    "end": 3.76
+   },
+   {
+    "w": "không",
+    "start": 4.08,
+    "end": 4.28
+   },
+   {
+    "w": "nhân",
+    "start": 4.28,
+    "end": 4.44
+   },
+   {
+    "w": "viên,",
+    "start": 4.44,
+    "end": 4.78
+   },
+   {
+    "w": "không",
+    "start": 5.0,
+    "end": 5.18
+   },
+   {
+    "w": "nhà",
+    "start": 5.18,
+    "end": 5.38
+   },
+   {
+    "w": "xưởng,",
+    "start": 5.38,
+    "end": 5.74
+   },
+   {
+    "w": "không",
+    "start": 6.12,
+    "end": 6.32
+   },
+   {
+    "w": "máy",
+    "start": 6.32,
+    "end": 6.56
+   },
+   {
+    "w": "móc.",
+    "start": 6.56,
+    "end": 6.74
+   }
+  ]
+ },
+ "s_028.mp3": {
+  "text": "Chỉ có một tầm nhìn, những chiếc đồng hồ tốt nhất thế giới.",
+  "words": [
+   {
+    "w": "Chỉ",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "có",
+    "start": 0.22,
+    "end": 0.42
+   },
+   {
+    "w": "một",
+    "start": 0.42,
+    "end": 0.66
+   },
+   {
+    "w": "tầm",
+    "start": 0.66,
+    "end": 0.94
+   },
+   {
+    "w": "nhìn,",
+    "start": 0.94,
+    "end": 1.22
+   },
+   {
+    "w": "những",
+    "start": 1.4,
+    "end": 1.66
+   },
+   {
+    "w": "chiếc",
+    "start": 1.66,
+    "end": 1.96
+   },
+   {
+    "w": "đồng",
+    "start": 1.96,
+    "end": 2.1
+   },
+   {
+    "w": "hồ",
+    "start": 2.1,
+    "end": 2.36
+   },
+   {
+    "w": "tốt",
+    "start": 2.36,
+    "end": 2.64
+   },
+   {
+    "w": "nhất",
+    "start": 2.64,
+    "end": 2.84
+   },
+   {
+    "w": "thế",
+    "start": 2.84,
+    "end": 3.08
+   },
+   {
+    "w": "giới.",
+    "start": 3.08,
+    "end": 3.44
+   }
+  ]
+ },
+ "s_029.mp3": {
+  "text": "Nhưng cũng chính Bluim lên nói nhóm đồng hồ ấy góp vốn bằng một đợt tăng vốn lớn và nắm đa số công ty.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "cũng",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "w": "chính",
+    "start": 0.34,
+    "end": 0.62
+   },
+   {
+    "w": "Bluim",
+    "start": 0.62,
+    "end": 1.0
+   },
+   {
+    "w": "lên",
+    "start": 1.0,
+    "end": 1.16
+   },
+   {
+    "w": "nói",
+    "start": 1.16,
+    "end": 1.54
+   },
+   {
+    "w": "nhóm",
+    "start": 1.54,
+    "end": 2.04
+   },
+   {
+    "w": "đồng",
+    "start": 2.04,
+    "end": 2.26
+   },
+   {
+    "w": "hồ",
+    "start": 2.26,
+    "end": 2.5
+   },
+   {
+    "w": "ấy",
+    "start": 2.5,
+    "end": 2.76
+   },
+   {
+    "w": "góp",
+    "start": 2.76,
+    "end": 3.28
+   },
+   {
+    "w": "vốn",
+    "start": 3.28,
+    "end": 3.5
+   },
+   {
+    "w": "bằng",
+    "start": 3.5,
+    "end": 3.72
+   },
+   {
+    "w": "một",
+    "start": 3.72,
+    "end": 3.9
+   },
+   {
+    "w": "đợt",
+    "start": 3.9,
+    "end": 4.18
+   },
+   {
+    "w": "tăng",
+    "start": 4.18,
+    "end": 4.4
+   },
+   {
+    "w": "vốn",
+    "start": 4.4,
+    "end": 4.64
+   },
+   {
+    "w": "lớn",
+    "start": 4.64,
+    "end": 5.02
+   },
+   {
+    "w": "và",
+    "start": 5.02,
+    "end": 5.5
+   },
+   {
+    "w": "nắm",
+    "start": 5.5,
+    "end": 5.78
+   },
+   {
+    "w": "đa",
+    "start": 5.78,
+    "end": 6.0
+   },
+   {
+    "w": "số",
+    "start": 6.0,
+    "end": 6.26
+   },
+   {
+    "w": "công",
+    "start": 6.26,
+    "end": 6.44
+   },
+   {
+    "w": "ty.",
+    "start": 6.44,
+    "end": 6.72
+   }
+  ]
+ },
+ "s_030.mp3": {
+  "text": "Theo mình, nghĩa là hãng có thể không có gì trong tay, mà vẫn có người đứng sau.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "mình,",
+    "start": 0.18,
+    "end": 0.46
+   },
+   {
+    "w": "nghĩa",
+    "start": 0.72,
+    "end": 1.06
+   },
+   {
+    "w": "là",
+    "start": 1.06,
+    "end": 1.2
+   },
+   {
+    "w": "hãng",
+    "start": 1.2,
+    "end": 1.46
+   },
+   {
+    "w": "có",
+    "start": 1.46,
+    "end": 1.64
+   },
+   {
+    "w": "thể",
+    "start": 1.64,
+    "end": 1.8
+   },
+   {
+    "w": "không",
+    "start": 1.8,
+    "end": 2.04
+   },
+   {
+    "w": "có",
+    "start": 2.04,
+    "end": 2.26
+   },
+   {
+    "w": "gì",
+    "start": 2.26,
+    "end": 2.44
+   },
+   {
+    "w": "trong",
+    "start": 2.44,
+    "end": 2.66
+   },
+   {
+    "w": "tay,",
+    "start": 2.66,
+    "end": 2.96
+   },
+   {
+    "w": "mà",
+    "start": 3.18,
+    "end": 3.46
+   },
+   {
+    "w": "vẫn",
+    "start": 3.46,
+    "end": 3.74
+   },
+   {
+    "w": "có",
+    "start": 3.74,
+    "end": 3.96
+   },
+   {
+    "w": "người",
+    "start": 3.96,
+    "end": 4.22
+   },
+   {
+    "w": "đứng",
+    "start": 4.22,
+    "end": 4.46
+   },
+   {
+    "w": "sau.",
+    "start": 4.46,
+    "end": 4.82
+   }
+  ]
+ },
+ "s_031.mp3": {
+  "text": "Đa số là bao nhiêu?",
+  "words": [
+   {
+    "w": "Đa",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "số",
+    "start": 0.2,
+    "end": 0.46
+   },
+   {
+    "w": "là",
+    "start": 0.46,
+    "end": 0.7
+   },
+   {
+    "w": "bao",
+    "start": 0.7,
+    "end": 0.94
+   },
+   {
+    "w": "nhiêu?",
+    "start": 0.94,
+    "end": 1.2
+   }
+  ]
+ },
+ "s_032.mp3": {
+  "text": "Mình chưa tìm được con số nào đáng tin cho thời điểm ấy.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "chưa",
+    "start": 0.22,
+    "end": 0.42
+   },
+   {
+    "w": "tìm",
+    "start": 0.42,
+    "end": 0.72
+   },
+   {
+    "w": "được",
+    "start": 0.72,
+    "end": 0.92
+   },
+   {
+    "w": "con",
+    "start": 0.92,
+    "end": 1.16
+   },
+   {
+    "w": "số",
+    "start": 1.16,
+    "end": 1.44
+   },
+   {
+    "w": "nào",
+    "start": 1.44,
+    "end": 1.76
+   },
+   {
+    "w": "đáng",
+    "start": 1.76,
+    "end": 2.16
+   },
+   {
+    "w": "tin",
+    "start": 2.16,
+    "end": 2.38
+   },
+   {
+    "w": "cho",
+    "start": 2.38,
+    "end": 2.66
+   },
+   {
+    "w": "thời",
+    "start": 2.66,
+    "end": 2.9
+   },
+   {
+    "w": "điểm",
+    "start": 2.9,
+    "end": 3.16
+   },
+   {
+    "w": "ấy.",
+    "start": 3.16,
+    "end": 3.4
+   }
+  ]
+ },
+ "s_033.mp3": {
+  "text": "Bạn cứ nhớ câu hỏi này vì mình sẽ quay lại.",
+  "words": [
+   {
+    "w": "Bạn",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "cứ",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "w": "nhớ",
+    "start": 0.4,
+    "end": 0.68
+   },
+   {
+    "w": "câu",
+    "start": 0.68,
+    "end": 0.98
+   },
+   {
+    "w": "hỏi",
+    "start": 0.98,
+    "end": 1.2
+   },
+   {
+    "w": "này",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "w": "vì",
+    "start": 1.52,
+    "end": 1.96
+   },
+   {
+    "w": "mình",
+    "start": 1.96,
+    "end": 2.18
+   },
+   {
+    "w": "sẽ",
+    "start": 2.18,
+    "end": 2.42
+   },
+   {
+    "w": "quay",
+    "start": 2.42,
+    "end": 2.7
+   },
+   {
+    "w": "lại.",
+    "start": 2.7,
+    "end": 2.96
+   }
+  ]
+ },
+ "s_034.mp3": {
+  "text": "Đội đầu tiên rất nhỏ.",
+  "words": [
+   {
+    "w": "Đội",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "đầu",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "w": "tiên",
+    "start": 0.4,
+    "end": 0.7
+   },
+   {
+    "w": "rất",
+    "start": 0.7,
+    "end": 0.92
+   },
+   {
+    "w": "nhỏ.",
+    "start": 0.92,
+    "end": 1.28
+   }
+  ]
+ },
+ "s_035.mp3": {
+  "text": "cũng theo Bloom Lane, chỉ khoảng một chục người.",
+  "words": [
+   {
+    "w": "cũng",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "theo",
+    "start": 0.14,
+    "end": 0.44
+   },
+   {
+    "w": "Bloom",
+    "start": 0.44,
+    "end": 0.72
+   },
+   {
+    "w": "Lane,",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "w": "chỉ",
+    "start": 1.28,
+    "end": 1.56
+   },
+   {
+    "w": "khoảng",
+    "start": 1.56,
+    "end": 1.94
+   },
+   {
+    "w": "một",
+    "start": 1.94,
+    "end": 2.2
+   },
+   {
+    "w": "chục",
+    "start": 2.2,
+    "end": 2.38
+   },
+   {
+    "w": "người.",
+    "start": 2.38,
+    "end": 2.68
+   }
+  ]
+ },
+ "s_036.mp3": {
+  "text": "Một chục người, trong tay chưa có chiếc đồng hồ nào để bán.",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "chục",
+    "start": 0.2,
+    "end": 0.42
+   },
+   {
+    "w": "người,",
+    "start": 0.42,
+    "end": 0.76
+   },
+   {
+    "w": "trong",
+    "start": 1.06,
+    "end": 1.38
+   },
+   {
+    "w": "tay",
+    "start": 1.38,
+    "end": 1.64
+   },
+   {
+    "w": "chưa",
+    "start": 1.64,
+    "end": 1.9
+   },
+   {
+    "w": "có",
+    "start": 1.9,
+    "end": 2.1
+   },
+   {
+    "w": "chiếc",
+    "start": 2.1,
+    "end": 2.36
+   },
+   {
+    "w": "đồng",
+    "start": 2.36,
+    "end": 2.5
+   },
+   {
+    "w": "hồ",
+    "start": 2.5,
+    "end": 2.74
+   },
+   {
+    "w": "nào",
+    "start": 2.74,
+    "end": 3.02
+   },
+   {
+    "w": "để",
+    "start": 3.02,
+    "end": 3.22
+   },
+   {
+    "w": "bán.",
+    "start": 3.22,
+    "end": 3.56
+   }
+  ]
+ },
+ "s_037.mp3": {
+  "text": "Bao giờ hãng mới có chiếc đầu tiên?",
+  "words": [
+   {
+    "w": "Bao",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "giờ",
+    "start": 0.2,
+    "end": 0.46
+   },
+   {
+    "w": "hãng",
+    "start": 0.46,
+    "end": 0.76
+   },
+   {
+    "w": "mới",
+    "start": 0.76,
+    "end": 0.98
+   },
+   {
+    "w": "có",
+    "start": 0.98,
+    "end": 1.22
+   },
+   {
+    "w": "chiếc",
+    "start": 1.22,
+    "end": 1.48
+   },
+   {
+    "w": "đầu",
+    "start": 1.48,
+    "end": 1.62
+   },
+   {
+    "w": "tiên?",
+    "start": 1.62,
+    "end": 1.98
+   }
+  ]
+ }
+}
