@@ -1,8 +1,9 @@
 // Phần 3: lên hạng nhân viên tiệm may Âu Hoá. Đổi việc lấy sân quần, biển chữ tân thời, học vẹt tên áo, hợp đồng của ông phán.
-// Không có khúc Shorts nên chỉ có bố cục khung ngang. "Mọc sừng" chỉ diễn bằng nét mặt, không vẽ sừng.
+// Cả phần đăng riêng trên TikTok nên cảnh nào cũng có doc và đặt chỗ bằng o(ngang, dọc).
+// "Mọc sừng" chỉ diễn bằng nét mặt, không vẽ sừng.
 import { back, clamp, ss, lerp } from '/core/lib.js';
 import { push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, spline, rect, rr, dot } from '/styles/scifi-toon/demo/toon.js';
-import { chu, chuDo, net, bong, MUC, NHAT, XAM } from './giay.js';
+import { chu, chuDo, net, bong, NHAT, XAM } from './giay.js';
 import * as N from './nhan_vat.js';
 import * as R from './vat_rieng.js';
 
@@ -49,232 +50,247 @@ export function CANH({ luc, cau }) {
   const truocN = luc(16, 'đưa trước'), conNo = luc(16, 'còn nợ'), ghiSo = luc(17, 'ghi sổ'), latDoi = luc(17, 'lát đòi');
   const may = luc(18, 'đi may'), au = luc(18, 'Âu phục');
   const tham = luc(19, 'hô thầm'), van = luc(19, 'vạn tuế'), chong = luc(19, 'chồng mọc');
+  const conLai = luc(20, 'còn lại'), chuaTra = luc(20, 'chưa trả');
 
   // bốn bộ đồ trên ma-nơ-canh; moc = lúc từng bộ bật lên
   const BO = [['Lời hứa', '#D9A7B0'], ['Chinh phục', '#9FB7C9'], ['Dậy thì', '#E9CF72'], ['Ngây thơ', '#F4F1E8']];
 
   return [
     // 1. Tiệm Âu Hoá và chủ tiệm
-    { tu: 0,
-      ve(t) {
+    { tu: 0, doc: [960, 1.05],
+      ve(t, o) {
         tiem(); R.bien_au_hoa(960, 180);
-        bong(760, 944, 200); bong(1060, 944, 200);
-        ng(N.VAN_MINH, 760, 944, .9, t, [K(0, 'buong', 'thuong'), K(vc, 'chong_nanh', 'dac_y')]);
-        ng(N.BA_VAN_MINH, 1060, 944, .9, t, [K(0, 'buong', 'thuong'), K(vc + .25, 'vay', 'me')]);
-        bong(330, 944, 180);
-        ng(N.XUAN, 330, 944, .9, t, [K(0, 'buong', 'thuong'), K(tiemT, 'buong', 'ngac_nhien')]);
-        if (t > bp - .1) { const k = ss((t - bp + .1) / .4), x = lerp(1900, 1520, k); bong(x, 944, 240); ng(N.PHO_DOAN, x, 944, .92, t, [K(0, 'buong', 'thuong'), K(di, 'vay', 'dac_y')]); }
+        const vm = o(760, 790), bv = o(1060, 1010), xu = o(330, 560);
+        bong(vm, 944, 200); bong(bv, 944, 200);
+        ng(N.VAN_MINH, vm, 944, .9, t, [K(0, 'buong', 'thuong'), K(vc, 'chong_nanh', 'dac_y')]);
+        ng(N.BA_VAN_MINH, bv, 944, .9, t, [K(0, 'buong', 'thuong'), K(vc + .25, 'vay', 'me')]);
+        bong(xu, 944, 180);
+        ng(N.XUAN, xu, 944, .9, t, [K(0, 'buong', 'thuong'), K(tiemT, 'buong', 'ngac_nhien')]);
+        if (t > bp - .1) { const k = ss((t - bp + .1) / .4), x = lerp(o(1900, 1600), o(1520, 1280), k); bong(x, 944, 240); ng(N.PHO_DOAN, x, 944, .92, t, [K(0, 'buong', 'thuong'), K(di, 'vay', 'dac_y')]); }
       },
-      chu(t) {
-        the_chu(t, .3, 'hạng mới: tiệm may', 360, 100, 580, 66);
-        chu('vợ chồng Văn Minh', 910, 305, 68, t, vc, { giua: true });
-        chu('dì: bà Phó Đoan', 1560, 290, 64, t, di, { giua: true });
+      chu(t, o) {
+        the_chu(t, .3, 'hạng mới: tiệm may', o(360, 540), o(100, 385), 580, 66);
+        chu('vợ chồng Văn Minh', o(910, 450), o(305, 490), 68, t, vc, { giua: true });
+        chu('dì: bà Phó Đoan', o(1560, 750), o(290, 557), 64, t, di, { giua: true });
       } },
     // 2. Đổi Xuân lấy sân quần
-    { tu: cau(2),
-      ve(t) {
+    { tu: cau(2), doc: [960, 1],
+      ve(t, o) {
         tiem();
-        const k = ss((t - gui) / .9), x = lerp(520, 800, k);
-        bong(300, 944, 240); bong(x, 944, 180);
-        ng(N.PHO_DOAN, 300, 944, .92, t, [K(cau(2), 'buong', 'thuong'), K(gui, 'dua_ra', 'dac_y'), K(cung, 'gio_mot', 'me')]);
+        const k = ss((t - gui) / .9), x = lerp(o(520, 760), o(800, 880), k), pd = o(300, 580), vm = o(1640, 1340);
+        bong(pd, 944, 240); bong(x, 944, 180);
+        ng(N.PHO_DOAN, pd, 944, .92, t, [K(cau(2), 'buong', 'thuong'), K(gui, 'dua_ra', 'dac_y'), K(cung, 'gio_mot', 'me')]);
         ng(N.XUAN, x, 944, .9, t, [K(cau(2), 'xiu', 'lo_mo'), K(doi, 'buong', 'ngac_nhien'), K(san + .6, 'xiu', 'do_nguoi')]);
-        bong(1640, 944, 200);
-        ng(N.VAN_MINH, 1640, 944, .9, t, [K(cau(2), 'buong', 'thuong'), K(doi, 'gio_hai_tay', 'me')]);
-        bat(t, san, 1220, 620, san_nho);
+        bong(vm, 944, 200);
+        ng(N.VAN_MINH, vm, 944, .9, t, [K(cau(2), 'buong', 'thuong'), K(doi, 'gio_hai_tay', 'me')]);
+        bat(t, san, o(1220, 960), o(620, 150), san_nho);
+        push(); translate(o(0, 60), o(0, 200));
         if (t > doi) { const p = clamp((t - doi) / .4); net([[900, 390], [1040, 350], [1180, 390]], 9, p); net([[1180, 450], [1040, 490], [900, 450]], 9, p); if (p >= 1) { stroke([[1145, 355], [1185, 393], [1135, 398]], 9); stroke([[935, 485], [895, 447], [945, 442]], 9); } }
+        pop();
       },
-      chu(t) {
-        chu('sân quần vợt', 1220, 800, 72, t, san, { giua: true });
-        chuDo('tỉ giá: 1 Xuân = 1 sân', 960, 170, 96, t, san + 1, { giua: true });
+      chu(t, o) {
+        chu('sân quần vợt', o(1220, 540), o(800, 850), 72, t, san, { giua: true });
+        chuDo('tỉ giá: 1 Xuân = 1 sân', o(960, 540), o(170, 420), o(96, 84), t, san + 1, { giua: true });
       } },
     // 3. Du học về tay không
-    { tu: cau(3),
-      ve(t) {
+    { tu: cau(3), doc: [960, 1],
+      ve(t, o) {
         R.duong_pho(t);
-        const k = ss((t - cau(3)) / 1), x = lerp(420, 760, k);
+        const k = ss((t - cau(3)) / 1), x = lerp(o(420, 560), o(760, 660), k);
         bong(x, 944, 220);
         ng(N.VAN_MINH, x, 944, 1.05, t, [K(cau(3), 'dua_ra', 'dac_y'), K(bang, 'dua_ra', 'thuong'), K(manh + .5, 'dua_ra', 'do_nguoi')],
           { cam: P => { const [a, b] = P.tp[1]; shape(rr(a - 30, b + 6, 150, 110, 14), { fill: '#8C5A36', lw: 6 }); stroke([[a + 20, b + 6], [a + 24, b - 16], [a + 66, b - 16], [a + 70, b + 6]], 7); } });
-        bat(t, bang, 1350, 460, () => { rotate(.03); shape(rect(-200, -150, 400, 300), { fill: '#A9713F', lw: 8 }); shape(rect(-165, -115, 330, 230), { fill: '#FBF7EA', lw: 5 }); });
+        bat(t, bang, o(1350, 1240), o(460, 420), () => { rotate(.03); shape(rect(-200, -150, 400, 300), { fill: '#A9713F', lw: 8 }); shape(rect(-165, -115, 330, 230), { fill: '#FBF7EA', lw: 5 }); });
       },
-      chu(t) {
-        chu('du học về', 760, 190, 90, t, duHoc, { giua: true });
-        chu('mảnh bằng: 0', 1350, 690, 80, t, manh, { giua: true });
-        chuDo('khung vẫn chờ', 1350, 190, 96, t, manh + .35, { giua: true });
+      chu(t, o) {
+        chu('du học về', o(760, 320), o(190, 680), 90, t, duHoc, { giua: true });
+        chu('mảnh bằng: 0', o(1350, 790), o(690, 1220), 80, t, manh, { giua: true });
+        chuDo('khung vẫn chờ', o(1350, 620), o(190, 500), 96, t, manh + .35, { giua: true });
       } },
     // 4. Xuân không đọc nổi biển
-    { tu: cau(4),
-      ve(t) {
+    { tu: cau(4), doc: [900, .95],
+      ve(t, o) {
         R.duong_pho(t);
         shape(rect(560, 330, 800, 614), { fill: '#E4D9C4', lw: 7 }); shape(rect(830, 560, 260, 384), { fill: '#CBD8DA', lw: 6 }); stroke([[960, 560], [960, 944]], 5);
         R.bien_au_hoa(960, 420, 1.25);
-        bong(360, 950, 220);
-        ng(N.XUAN, 360, 950, 1.05, t, [K(cau(4), 'buong', 'thuong'), K(doc, 'chong_nanh', 'lo_mo'), K(bien, 'vay', 'do_nguoi')]);
+        const x = o(360, 500); bong(x, 950, 220);
+        ng(N.XUAN, x, 950, 1.05, t, [K(cau(4), 'buong', 'thuong'), K(doc, 'chong_nanh', 'lo_mo'), K(bien, 'vay', 'do_nguoi')]);
       },
-      chu(t) {
-        chu('đọc: …', 360, 250, 110, t, doc + .5, { giua: true });
-        chu('chữ tân thời', 960, 190, 80, t, luc(4, 'tân thời'), { giua: true });
+      chu(t, o) {
+        chu('đọc: …', o(360, 250), o(190, 770), 110, t, doc + .5, { giua: true });
+        chu('chữ tân thời', o(960, 600), o(190, 650), 80, t, luc(4, 'tân thời'), { giua: true });
       } },
     // 5. Miếng gỗ tam giác
-    { tu: cau(5),
-      ve(t) {
+    { tu: cau(5), doc: [960, 1.05],
+      ve(t, o) {
         R.duong_pho(t);
         const goc = Math.PI * ss((t - chuU + .25) / .35) + (t > roi && t < chuA ? .5 * Math.sin((t - roi) * 6) : 0) + (t > hoa ? (t - hoa) * 5 : 0);
-        bong(620, 944, 240);
-        ng(N.DAN, 620, 944, 1.05, t, [K(cau(5), 'buong', 'thuong'), K(roi, 'vay', 'lo_mo'), K(go, 'dua_ra', 'thuong'), K(chuA, 'dua_ra', 'dac_y'), K(chuU, 'dua_ra', 'ngac_nhien'), K(hoa, 'gio_hai_tay', 'nham')]);
-        if (t > go) tam_giac(1020, 600, goc); else R.bien_au_hoa(1250, 480, .8);
-        if (t > hoa) for (const [x, y] of [[470, 340], [780, 320]]) net(Array.from({ length: 40 }, (_, i) => [x + (6 + i * 1.5) * Math.cos(i * .5 + t * 6), y + (6 + i * 1.5) * Math.sin(i * .5 + t * 6)]), 5, 1);
+        const d = o(620, 700); bong(d, 944, 240);
+        ng(N.DAN, d, 944, 1.05, t, [K(cau(5), 'buong', 'thuong'), K(roi, 'vay', 'lo_mo'), K(go, 'dua_ra', 'thuong'), K(chuA, 'dua_ra', 'dac_y'), K(chuU, 'dua_ra', 'ngac_nhien'), K(hoa, 'gio_hai_tay', 'nham')]);
+        if (t > go) tam_giac(o(1020, 1150), 600, goc); else R.bien_au_hoa(o(1250, 1160), 480, .8);
+        if (t > hoa) for (const [x, y] of [[470, 340], [780, 320]]) net(Array.from({ length: 40 }, (_, i) => [x + o(0, 80) + (6 + i * 1.5) * Math.cos(i * .5 + t * 6), y + (6 + i * 1.5) * Math.sin(i * .5 + t * 6)]), 5, 1);
       },
-      chu(t) {
-        chu('người đóng biển', 620, 190, 72, t, cau(5) + .3, { giua: true });
-        chu('= chữ A', 1420, 450, 110, t, chuA, { giua: true });
-        chu('= chữ U?', 1420, 640, 110, t, chuU, { giua: true });
+      chu(t, o) {
+        chu('người đóng biển', o(620, 360), o(190, 500), 72, t, cau(5) + .3, { giua: true });
+        chu('= chữ A', o(1420, 750), o(450, 670), 110, t, chuA, { giua: true });
+        chu('= chữ U?', o(1420, 750), o(640, 830), 110, t, chuU, { giua: true });
       } },
     // 6. Cải cách xã hội bằng chổi phất trần
-    { tu: cau(6),
-      ve(t) {
+    { tu: cau(6), doc: [960, 1],
+      ve(t, o) {
         tiem();
-        bat(t, cc, 960, 170, () => { shape(rr(-520, -90, 1040, 180, 14), { fill: '#E9D08A', lw: 8 }); });
-        R.bo_do(1330, 900, '', '#D9A7B0'); R.bo_do(1620, 900, '', '#9FB7C9');
-        const x = t < choi ? 700 : lerp(700, 1040, ss((t - choi) / .8)), q = t > mnc ? Math.sin((t - mnc) * 11) : 0;
+        bat(t, cc, 960, o(170, 180), () => { scale(o(1, .92), 1); shape(rr(-520, -90, 1040, 180, 14), { fill: '#E9D08A', lw: 8 }); });
+        R.bo_do(o(1330, 1210), 900, '', '#D9A7B0'); R.bo_do(o(1620, 1390), 900, '', '#9FB7C9');
+        const x = lerp(o(700, 620), o(1040, 890), ss((t - choi) / .8)), q = t > mnc ? Math.sin((t - mnc) * 11) : 0;
         bong(x, 944, 220);
         ng(N.XUAN, x, 944, 1, t, [K(cau(6), 'gio_hai_tay', 'me'), K(cc, 'chong_nanh', 'dac_y'), K(choi, 'dua_ra', 'thuong'), K(mnc, 'dua_ra', 'lo_mo')],
           { cam: P => { if (t > choi) R.phat_tran(P.tp[1][0] + 10, P.tp[1][1], 1.25 + .3 * q); } });
-        if (t > mnc) for (let i = 0; i < 6; i++) { const u = ((t - mnc) * 1.3 + i * .17) % 1; shape(ell(1240 - u * 90 + i * 12, 640 - u * 180 + (i % 3) * 40, 9 + u * 14, 8 + u * 10), { fill: '#E2DAC6', line: NHAT, lw: 4 }); }
+        if (t > mnc) for (let i = 0; i < 6; i++) { const u = ((t - mnc) * 1.3 + i * .17) % 1; shape(ell(o(1240, 1100) - u * 90 + i * 12, 640 - u * 180 + (i % 3) * 40, 9 + u * 14, 8 + u * 10), { fill: '#E2DAC6', line: NHAT, lw: 4 }); }
       },
-      chu(t) { chu('CẢI CÁCH XÃ HỘI', 960, 196, 100, t, cc, { giua: true }); chuDo('mũi nhọn: bụi', 420, 440, 90, t, mnc + .9, { giua: true }); } },
-    // 7. Bộ nào cũng có tên
-    { tu: cau(7),
-      ve(t) {
+      chu(t, o) { chu('CẢI CÁCH XÃ HỘI', o(960, 540), o(196, 746), o(100, 90), t, cc, { giua: true }); chuDo('mũi nhọn: bụi', o(420, 540), o(440, 560), 90, t, mnc + .9, { giua: true }); } },
+    // 7. Bộ nào cũng có tên. Khung dọc xếp hai hàng, mỗi hàng hai bộ.
+    { tu: cau(7), doc: [960, 1.1],
+      ve(t, o) {
         tiem();
         const moc = [loi, chinh, day, ngay];
-        for (let i = 0; i < 4; i++) {
-          const x = 330 + i * 420;
-          R.bo_do(x, 860, t > moc[i] ? BO[i][0] : '', BO[i][1]);
-        }
-        if (t > bo) net(Array.from({ length: 37 }, (_, i) => [1590 + 165 * Math.cos(i / 36 * 6.6 - 2), 720 + 260 * Math.sin(i / 36 * 6.6 - 2)]), 10, clamp((t - bo) / .4));
+        const cho = i => [o(330 + i * 420, 750 + (i % 2) * 420), o(860, i < 2 ? 440 : 885)];
+        for (let i = 0; i < 4; i++) R.bo_do(...cho(i), t > moc[i] ? BO[i][0] : '', BO[i][1]);
+        const [x, y] = cho(3);
+        if (t > bo) net(Array.from({ length: 37 }, (_, i) => [x + 165 * Math.cos(i / 36 * 6.6 - 2), y - o(140, 160) + o(260, 230) * Math.sin(i / 36 * 6.6 - 2)]), 10, clamp((t - bo) / .4));
       },
-      chu(t) {
-        chu('áo có tên riêng', 960, 190, 90, t, ten, { giua: true });
-        chu('nhớ bộ này!', 1500, 340, 80, t, bo + .2, { giua: true });
+      chu(t, o) {
+        chu('áo có tên riêng', o(960, 540), o(190, 380), 90, t, ten, { giua: true });
+        chu('nhớ bộ này!', o(1500, 540), o(340, 500), 80, t, bo + .2, { giua: true });
       } },
     // 8. Học vẹt
-    { tu: cau(9),
-      ve(t) {
+    { tu: cau(9), doc: [960, 1.1],
+      ve(t, o) {
         tiem();
-        R.bo_do(1500, 900, 'Lời hứa', '#D9A7B0');
+        R.bo_do(o(1500, 1240), 900, 'Lời hứa', '#D9A7B0');
+        const x = o(900, 820);
         const q = Math.sin((t - cau(9)) * 9);
-        bong(900, 944, 240);
-        ng(N.XUAN, 900, 944, 1.15, t, [K(cau(9), 'dua_ra', 'thuong'), K(docTo, 'dua_ra', 'me'), K(thuoc, 'dua_ra', 'dac_y')],
+        bong(x, 944, 240);
+        ng(N.XUAN, x, 944, 1.15, t, [K(cau(9), 'dua_ra', 'thuong'), K(docTo, 'dua_ra', 'me'), K(thuoc, 'dua_ra', 'dac_y')],
           { cam: P => R.phat_tran(P.tp[1][0] + 10, P.tp[1][1], 1.2 + .3 * q) });
-        bat(t, vetT, 822, 515, () => vet(t));
-        const bong_noi = (x, y, s, t0) => the_chu(t, t0, s, x, y, 380, 62);
-        bong_noi(380, 300, 'Lời hứa!', docTo); bong_noi(330, 480, 'Chinh phục!', docTo + .5); bong_noi(410, 660, 'Dậy thì!', thuoc);
+        bat(t, vetT, x - 78, 515, () => vet(t));
       },
-      chu(t) { chuDo('bản sao: đã cài tiếng', 1180, 170, 90, t, vetT + .55, { giua: true }); } },
+      chu(t, o) {
+        the_chu(t, docTo, 'Lời hứa!', o(380, 300), o(300, 540), 380, 62);
+        the_chu(t, docTo + .5, 'Chinh phục!', o(330, 780), o(480, 540), 380, 62);
+        the_chu(t, thuoc, 'Dậy thì!', o(410, 790), o(660, 675), 380, 62);
+        chuDo('bản sao: đã cài tiếng', o(1180, 540), o(120, 420), o(90, 84), t, vetT + .55, { giua: true });
+      } },
     // 9. Nhà mỹ thuật hô hào, trừ vợ
-    { tu: cau(10),
-      ve(t) {
+    { tu: cau(10), doc: [960, 1.05],
+      ve(t, o) {
         tiem();
-        bong(640, 944, 220);
-        ng(N.TYPN, 640, 944, 1, t, [K(cau(10), 'buong', 'thuong'), K(ho, 'cam_loa', 'me'), K(camV, 'chi_tay', 'gian')], { quay: t < camV ? 1 : -1, cam: () => { if (t > ho && t < camV) R.loa(-40, -410, 1, .12); } });
-        R.bo_do(1000, 900, '', '#D9A7B0');
-        if (t > camV - .3) { bong(1450, 944, 220); ng(N.BA_TYPN, 1450, 944, .98, t, [K(camV - .3, 'buong', 'thuong'), K(camV + .2, 'giat_minh', 'ngac_nhien'), K(vo + .4, 'xiu', 'buon')]); }
-        if (t > vo) { const p = clamp((t - vo) / .3); net([[910, 560], [1090, 780]], 16, p); net([[1090, 560], [910, 780]], 16, clamp((t - vo - .15) / .3)); }
+        const ong = o(640, 650), ba = o(1450, 1270), ao = o(1000, 930);
+        bong(ong, 944, 220);
+        ng(N.TYPN, ong, 944, 1, t, [K(cau(10), 'buong', 'thuong'), K(ho, 'cam_loa', 'me'), K(camV, 'chi_tay', 'gian')], { quay: t < camV ? 1 : -1, cam: () => { if (t > ho && t < camV) R.loa(-40, -410, 1, .12); } });
+        R.bo_do(ao, 900, '', '#D9A7B0');
+        if (t > camV - .3) { bong(ba, 944, 220); ng(N.BA_TYPN, ba, 944, .98, t, [K(camV - .3, 'buong', 'thuong'), K(camV + .2, 'giat_minh', 'ngac_nhien'), K(vo + .4, 'xiu', 'buon')]); }
+        if (t > vo) { const p = clamp((t - vo) / .3); net([[ao - 90, 560], [ao + 90, 780]], 16, p); net([[ao + 90, 560], [ao - 90, 780]], 16, clamp((t - vo - .15) / .3)); }
       },
-      chu(t) {
-        chu('ông Typn, thợ may', 640, 150, 68, t, tho, { giua: true });
-        chu('“Tân thời lên!”', 300, 330, 80, t, tan, { giua: true });
-        chu('vợ ông', 1450, 330, 72, t, vo, { giua: true });
+      chu(t, o) {
+        chu('ông Typn, thợ may', o(640, 420), o(150, 500), 68, t, tho, { giua: true });
+        chu('“Tân thời lên!”', o(300, 540), o(330, 660), 80, t, tan, { giua: true });
+        chu('vợ ông', o(1450, 840), o(225, 750), 72, t, vo, { giua: true });
       } },
     // 10. Lý lẽ: bảng quy định
-    { tu: cau(11),
-      ve(t) {
+    { tu: cau(11), doc: [960, 1],
+      ve(t, o) {
         tiem();
+        // khung dọc: bảng treo phía trên đầu ông thợ may
+        push(); translate(o(1170, 960), o(500, 40)); scale(o(1, .95)); translate(-1170, -500);
         shape(rr(720, 240, 900, 520, 18), { fill: '#FBF7EA', lw: 8 });
         stroke([[760, 385], [1580, 385]], 4); stroke([[760, 560], [1580, 560]], 4);
         if (t > pn) net([[1420, 480], [1455, 520], [1540, 420]], 16, clamp((t - nguoiKhac) / .25));
         if (t > nguoiKhac + .5) { net([[1430, 610], [1530, 710]], 16, clamp((t - nguoiKhac - .5) / .2)); net([[1530, 610], [1430, 710]], 16, clamp((t - nguoiKhac - .65) / .2)); }
-        bong(380, 950, 220);
-        ng(N.TYPN, 380, 950, 1.1, t, [K(cau(11), 'chong_nanh', 'thuong'), K(pn, 'vay', 'dac_y'), K(nguoiKhac + .6, 'chong_nanh', 'me')]);
+        pop();
+        const x = o(380, 700); bong(x, 950, 220);
+        ng(N.TYPN, x, 950, 1.1, t, [K(cau(11), 'chong_nanh', 'thuong'), K(pn, 'vay', 'dac_y'), K(nguoiKhac + .6, 'chong_nanh', 'me')]);
       },
-      chu(t) {
-        chu('AI ĐƯỢC TÂN THỜI?', 1170, 340, 76, t, ly, { giua: true });
-        chu('vợ người khác', 800, 495, 90, t, pn);
-        chu('vợ mình', 800, 685, 90, t, nguoiKhac + .4);
+      chu(t, o) {
+        chu('AI ĐƯỢC TÂN THỜI?', o(1170, 540), o(340, 448), o(76, 72), t, ly, { giua: true });
+        chu('vợ người khác', o(800, 189), o(495, 595), o(90, 86), t, pn);
+        chu('vợ mình', o(800, 189), o(685, 776), o(90, 86), t, nguoiKhac + .4);
       } },
     // 11. Ông phán ghé tiệm
-    { tu: cau(12),
-      ve(t) {
+    { tu: cau(12), doc: [960, 1.05],
+      ve(t, o) {
         tiem();
-        bong(700, 944, 220);
-        ng(N.XUAN, 700, 944, 1, t, [K(cau(12), 'dua_ra', 'thuong'), K(nhoN, 'buong', 'lo_mo')], { cam: P => { if (t < nhoN) R.phat_tran(P.tp[1][0] + 10, P.tp[1][1], 1.2); } });
-        const k = ss((t - cau(12)) / 1.2), k2 = ss((t - nhoN) / .5), x = lerp(1900, 1340, k) - 260 * k2;
+        const xu = o(700, 740); bong(xu, 944, 220);
+        ng(N.XUAN, xu, 944, 1, t, [K(cau(12), 'dua_ra', 'thuong'), K(nhoN, 'buong', 'lo_mo')], { cam: P => { if (t < nhoN) R.phat_tran(P.tp[1][0] + 10, P.tp[1][1], 1.2); } });
+        const k = ss((t - cau(12)) / 1.2), k2 = ss((t - nhoN) / .5), x = lerp(o(1900, 1600), o(1340, 1220), k) - o(260, 220) * k2;
         bong(x, 944, 220);
         ng(N.ONG_PHAN, x, 944 - (k < 1 ? 8 * Math.abs(Math.sin(t * 9)) : 0), 1, t, [K(cau(12), 'buong', 'thuong'), K(ghe, 'xiu', 'lo_mo'), K(nhoN, 'cam_loa', 'lo_mo')]);
       },
-      chu(t) {
-        chu('ông phán bưu điện', 1350, 170, 76, t, bd, { giua: true });
-        chu('rể nhà Văn Minh', 1350, 270, 68, t, re, { giua: true });
-        chu('psst…', 890, 270, 80, t, nhoN + .3, { giua: true });
+      chu(t, o) {
+        chu('ông phán bưu điện', o(1350, 540), o(170, 480), 76, t, bd, { giua: true });
+        chu('rể nhà Văn Minh', o(1350, 540), o(270, 590), 68, t, re, { giua: true });
+        chu('psst…', o(890, 540), o(270, 740), 80, t, nhoN + .3, { giua: true });
       } },
     // 12. Tự khai: chỉ nét mặt
-    { tu: cau(13),
-      ve(t) {
+    { tu: cau(13), doc: [960, 1],
+      ve(t, o) {
         tiem();
-        bong(620, 950, 240); bong(1280, 950, 240);
-        ng(N.XUAN, 620, 950, 1.15, t, [K(cau(13), 'buong', 'thuong'), K(sung, 'giat_minh', 'ngac_nhien'), K(phanBoi, 'buong', 'do_nguoi')]);
-        ng(N.ONG_PHAN, 1280, 950, 1.15, t, [K(cau(13), 'xiu', 'buon'), K(khai, 'cam', 'buon')]);
+        const a = o(620, 700), b = o(1280, 1220);
+        bong(a, 950, 240); bong(b, 950, 240);
+        ng(N.XUAN, a, 950, 1.15, t, [K(cau(13), 'buong', 'thuong'), K(sung, 'giat_minh', 'ngac_nhien'), K(phanBoi, 'buong', 'do_nguoi')]);
+        ng(N.ONG_PHAN, b, 950, 1.15, t, [K(cau(13), 'xiu', 'buon'), K(khai, 'cam', 'buon')]);
       },
-      chu(t) { chu('“Tôi mọc sừng.”', 1280, 100, 96, t, sung, { giua: true }); chu('= bị vợ phản bội', 1280, 190, 68, t, phanBoi, { giua: true }); } },
+      chu(t, o) { chu('“Tôi mọc sừng.”', o(1280, 640), o(100, 640), 96, t, sung, { giua: true }); chu('= bị vợ phản bội', o(1280, 640), o(190, 760), 68, t, phanBoi, { giua: true }); } },
     // 13. Đơn đặt hàng
-    { tu: cau(14),
-      ve(t) {
+    { tu: cau(14), doc: [960, 1],
+      ve(t, o) {
         tiem();
-        bong(520, 950, 240); bong(1450, 950, 240);
-        ng(N.XUAN, 520, 950, 1.05, t, [K(cau(14), 'buong', 'lo_mo'), K(chuc, 'buong', 'ngac_nhien'), K(chiMat, 'dua_ra', 'thuong'), K(cauAy, 'dua_ra', 'dac_y')]);
-        ng(N.ONG_PHAN, 1450, 950, 1.05, t, [K(cau(14), 'dua_ra', 'thuong'), K(dat, 'gio_mot', 'dac_y'), K(chiMat, 'buong', 'me')]);
-        bat(t, chuc, 980, 420, () => R.to_giay(0, 0, 440, 280, ['ĐƠN HÀNG', '10 đồng'], { a: -.04, co: 80 }));
+        const a = o(520, 660), b = o(1450, 1260);
+        bong(a, 950, 240); bong(b, 950, 240);
+        ng(N.XUAN, a, 950, 1.05, t, [K(cau(14), 'buong', 'lo_mo'), K(chuc, 'buong', 'ngac_nhien'), K(chiMat, 'dua_ra', 'thuong'), K(cauAy, 'dua_ra', 'dac_y')]);
+        ng(N.ONG_PHAN, b, 950, 1.05, t, [K(cau(14), 'dua_ra', 'thuong'), K(dat, 'gio_mot', 'dac_y'), K(chiMat, 'buong', 'me')]);
+        bat(t, chuc, o(980, 960), o(420, 200), () => { scale(o(1, .85)); R.to_giay(0, 0, 440, 280, ['ĐƠN HÀNG', '10 đồng'], { a: -.04, co: 80 }); });
       },
-      chu(t) {
-        chu('hễ gặp là làm', 980, 660, 72, t, gap, { giua: true });
-        chu('chỉ mặt + nói', 980, 770, 80, t, chiMat, { giua: true });
-        chuDo('khách tự chọn lời', 960, 150, 90, t, cauAy + .9, { giua: true });
+      chu(t, o) {
+        chu('hễ gặp là làm', o(980, 540), o(660, 460), 72, t, gap, { giua: true });
+        chu('chỉ mặt + nói', o(980, 540), o(770, 540), 80, t, chiMat, { giua: true });
+        chuDo('khách tự chọn lời', o(960, 540), o(150, 380), 90, t, cauAy + .9, { giua: true });
       } },
     // 14. Người ta giấu, ông này thông báo
-    { tu: cau(15),
-      ve(t) {
+    { tu: cau(15), doc: [960, 1],
+      ve(t, o) {
         R.duong_pho(t);
-        stroke([[960, 250], [960, 960]], 6);
-        bong(480, 944, 220); bong(1360, 944, 220);
-        ng(N.DAN, 480, 944, .96, t, [K(cau(15), 'buong', 'so'), K(giau, 'cam', 'so')], { cam: () => { if (t > giau) R.to_giay(4, -430, 250, 290, [], { a: .05 }); } });
-        ng(N.ONG_PHAN, 1360, 944, .96, t, [K(cau(15), 'buong', 'thuong'), K(boTien, 'gio_mot', 'dac_y'), K(tb, 'cam_loa', 'me')], { cam: () => { if (t > tb) R.loa(-40, -410, 1.1, .12); } });
-        if (t > boTien && t < tb) R.to_bac(1540, 500, '10đ', .1);
+        stroke([[960, o(250, 280)], [960, 960]], 6);
+        const a = o(480, 700), b = o(1360, 1220);
+        bong(a, 944, 220); bong(b, 944, 220);
+        ng(N.DAN, a, 944, .96, t, [K(cau(15), 'buong', 'so'), K(giau, 'cam', 'so')], { cam: () => { if (t > giau) R.to_giay(4, -430, 250, 290, [], { a: .05 }); } });
+        ng(N.ONG_PHAN, b, 944, .96, t, [K(cau(15), 'buong', 'thuong'), K(boTien, 'gio_mot', 'dac_y'), K(tb, 'cam_loa', 'me')], { cam: () => { if (t > tb) R.loa(-40, -410, 1.1, .12); } });
+        if (t > boTien && t < tb) R.to_bac(o(1540, 1370), o(500, 430), '10đ', .1);
       },
-      chu(t) {
-        chu('người ta: giấu', 480, 150, 80, t, giau, { giua: true });
-        chu('ông này: thuê loa', 1420, 150, 80, t, boTien, { giua: true });
-        chuDo('quảng cáo trả phí', 1420, 260, 90, t, tb + .4, { giua: true });
+      chu(t, o) {
+        chu('người ta: giấu', o(480, 275), o(150, 800), o(80, 64), t, giau, { giua: true });
+        chu('ông này: thuê loa', o(1420, 790), o(150, 800), o(80, 64), t, boTien, { giua: true });
+        chuDo('quảng cáo trả phí', o(1420, 540), o(260, 520), 90, t, tb + .4, { giua: true });
       } },
     // 15. Đặt cọc năm đồng, còn nợ năm đồng
-    { tu: cau(16),
-      ve(t) {
+    { tu: cau(16), doc: [960, 1],
+      ve(t, o) {
         tiem();
-        bong(440, 950, 220); bong(1020, 950, 220);
-        ng(N.XUAN, 440, 950, 1, t, [K(cau(16), 'buong', 'thuong'), K(truocN + .6, 'cam', 'me')], { cam: () => { if (t > truocN + .6) R.to_bac(0, -266, '5đ'); } });
-        ng(N.ONG_PHAN, 1020, 950, 1, t, [K(cau(16), 'dua_ra', 'thuong'), K(conNo, 'xiu', 'lo_mo')], { quay: 1 });
-        if (t > truocN && t <= truocN + .6) R.to_bac(lerp(960, 500, ss((t - truocN) / .6)), 640, '5đ', -.08);
-        bat(t, ghiSo, 1520, 520, () => { shape(rr(-240, -230, 480, 460, 16), { fill: '#FBF7EA', lw: 8 }); for (let y = -90; y < 200; y += 75) stroke([[-200, y], [200, y]], 3, { line: XAM }); });
+        const a = o(440, 660), b = o(1020, 1220);
+        bong(a, 950, 220); bong(b, 950, 220);
+        ng(N.XUAN, a, 950, 1, t, [K(cau(16), 'buong', 'thuong'), K(truocN + .6, 'cam', 'me')], { cam: () => { if (t > truocN + .6) R.to_bac(0, -266, '5đ'); } });
+        ng(N.ONG_PHAN, b, 950, 1, t, [K(cau(16), 'dua_ra', 'thuong'), K(conNo, 'xiu', 'lo_mo')], { quay: 1 });
+        if (t > truocN && t <= truocN + .6) R.to_bac(lerp(o(960, 1150), o(500, 720), ss((t - truocN) / .6)), 640, '5đ', -.08);
+        bat(t, ghiSo, o(1520, 960), o(520, 130), () => { scale(o(1, .8)); shape(rr(-240, -230, 480, 460, 16), { fill: '#FBF7EA', lw: 8 }); for (let y = -90; y < 200; y += 75) stroke([[-200, y], [200, y]], 3, { line: XAM }); });
       },
-      chu(t) {
-        chu('đưa trước: 5đ', 440, 250, 76, t, truocN, { giua: true });
-        chu('còn nợ: 5đ', 1020, 250, 76, t, conNo, { giua: true });
-        chu('SỔ NỢ', 1520, 370, 90, t, ghiSo + .1, { giua: true });
-        chuDo('phán: thiếu 5đ', 1520, 560, 72, t, latDoi + .35, { giua: true });
+      chu(t, o) {
+        chu('đưa trước: 5đ', o(440, 290), o(250, 350), o(76, 68), t, truocN, { giua: true });
+        chu('còn nợ: 5đ', o(1020, 800), o(250, 350), o(76, 68), t, conNo, { giua: true });
+        chu('SỔ NỢ', o(1520, 540), o(370, 570), 90, t, ghiSo + .1, { giua: true });
+        chuDo('phán: thiếu 5đ', o(1520, 540), o(560, 708), 72, t, latDoi + .35, { giua: true });
       } },
     // 16. May Âu phục, hô thầm
-    { tu: cau(18),
-      ve(t) {
+    { tu: cau(18), doc: [960, 1.1],
+      ve(t, o) {
         tiem();
         const moi = t > au;
         bong(960, 950, 260);
@@ -282,11 +298,24 @@ export function CANH({ luc, cau }) {
           { cam: () => { if (!moi) R.to_bac(130, -300, '5đ'); } });
         if (t > au) for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, r = 230 + 90 * clamp((t - au) / .4); if (t < au + .9) stroke([[960 + Math.cos(a) * r, 560 + Math.sin(a) * r], [960 + Math.cos(a) * (r + 60), 560 + Math.sin(a) * (r + 60)]], 8, { line: '#E3B23C' }); }
       },
-      chu(t) {
-        chu('5đ → Âu phục', 420, 190, 90, t, au, { giua: true });
-        chu('(hô thầm)', 1480, 190, 70, t, tham, { giua: true });
-        chu('“Vạn tuế!”', 1480, 310, 120, t, van, { giua: true });
-        chuDo('thị trường tiềm năng', 470, 420, 76, t, chong + .8, { giua: true });
+      chu(t, o) {
+        chu('5đ → Âu phục', o(420, 540), o(190, 420), 90, t, au, { giua: true });
+        chu('(hô thầm)', o(1480, 540), o(190, 505), 70, t, tham, { giua: true });
+        chu('“Vạn tuế!”', o(1480, 540), o(310, 595), 120, t, van, { giua: true });
+        chuDo('thị trường tiềm năng', o(470, 540), o(420, 325), 76, t, chong + .15, { giua: true });
+      } },
+    // 17. Câu treo: năm đồng còn lại
+    { tu: cau(20), doc: [960, 1.05],
+      ve(t, o) {
+        R.duong_pho(t);
+        const xu = o(700, 720), p = o(1180, 1130) + o(420, 170) * ss((t - cau(20)) / 2.2);
+        bong(xu, 944, 220); bong(p, 944, 220);
+        ng(N.XUAN_AU, xu, 944, 1.05, t, [K(cau(20), 'buong', 'thuong'), K(conLai, 'chi_tay', 'ngac_nhien'), K(chuaTra, 'chong_nanh', 'gian')], { quay: -1 });
+        ng(N.ONG_PHAN, p, 944 - (t < cau(20) + 2.2 ? 8 * Math.abs(Math.sin(t * 9)) : 0), 1, t, [K(cau(20), 'buong', 'me')]);
+      },
+      chu(t, o) {
+        chu('còn nợ: 5đ', o(960, 540), o(190, 480), 100, t, conLai, { giua: true });
+        chu('chưa trả', o(960, 540), o(310, 610), 90, t, chuaTra, { giua: true });
       } },
   ];
 }

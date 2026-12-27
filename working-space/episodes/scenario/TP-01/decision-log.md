@@ -309,3 +309,15 @@
 - Vấn đề: vài chữ đỏ ở cuối câu bị chuyển cảnh trước khi kịp đọc.
   Phương án: (a) cho chữ hiện sớm hơn; (b) cho cảnh sau vào giữa câu kế tiếp.
   Chọn (b) cho cảnh phòng giam, luật sư và câu cuối. Lý do: chữ hiện sớm thì lộ câu cười (R6.7).
+
+## 27/12/2026, chia cảnh phần 3 có khung dọc (chạy tự động)
+
+- Vấn đề: câu 20 ("năm đồng còn lại, ông phán vẫn chưa trả") chưa có hình riêng.
+  Phương án: (a) giữ cảnh Xuân mặc Âu phục tới hết; (b) thêm cảnh ngoài phố: Xuân chỉ theo, ông phán đi mất.
+  Chọn (b). Lý do: câu treo cuối phần cần hình mới (R6.5, R12.6). Ông phán bỏ đi là cách diễn "chưa trả", chữ đen vì theo truyện.
+- Vấn đề: chữ đỏ "thị trường tiềm năng" hiện quá sát cuối cảnh, không kịp đọc.
+  Phương án: (a) giữ mốc cũ và lùi chuyển cảnh; (b) cho chữ hiện ngay sau chữ "chồng mọc".
+  Chọn (b). Lý do: vẫn hiện sau chữ gây cười (R6.7) và còn thời gian đọc.
+- Vấn đề: khung dọc không đủ chỗ cho bốn ma-nơ-canh đứng một hàng.
+  Phương án: (a) thu nhỏ cả hàng; (b) xếp hai hàng hai bộ.
+  Chọn (b). Lý do: hình và biển tên to hơn.
