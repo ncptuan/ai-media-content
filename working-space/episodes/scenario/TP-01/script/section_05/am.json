@@ -1,0 +1,10 @@
+{
+  "tat_nhac": [[6, "nhức đầu"], [7, "xin hàng"], [9, "thơ cũng"], [11, "phơi quần"], [12, "để phơi"], [14, "giáo sư"], [20, "phủi bụi"]],
+  "tieng": [
+    [1, "nhờ Xuân", "nay", 0.35], [2, "người yêu", "bup", 0.45], [3, "hai hào", "xu", 0.4], [4, "thi sĩ", "nay", 0.4],
+    [5, "thuộc", "bup", 0.4], [6, "thuốc cảm", "bup", 0.35], [7, "xin hàng", "chuong", 0.45], [8, "mùi thuốc", "bup", 0.35],
+    [9, "khoa học", "chuong", 0.4], [10, "tám trăm", "xu", 0.4], [11, "phơi quần", "bup", 0.45], [12, "để phơi", "nay", 0.4],
+    [13, "gả con", "uych", 0.45], [14, "nhảy", "nay", 0.45], [14, "giáo sư", "chuong", 0.45], [15, "hai đứa", "bup", 0.35],
+    [17, "đủ tư cách", "giay", 0.4], [19, "nguyên sinh", "but", 0.35], [19, "giám đốc", "bup", 0.4], [20, "phủi bụi", "sat", 0.3]
+  ]
+}
