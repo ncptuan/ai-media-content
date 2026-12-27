@@ -330,3 +330,12 @@
 - Vấn đề: khung dọc không đủ chỗ cho 12 nóc nhà xếp hai hàng và câu "cụ mất → con cháu mới được chia" trên một dòng.
   Phương án: (a) thu nhỏ cả hình và chữ; (b) xếp 3 cột 4 hàng, tách câu làm hai dòng.
   Chọn (b). Lý do: đọc được trên điện thoại (R10.6).
+
+## 27/12/2026, chia cảnh phần 5 có khung dọc (chạy tự động)
+
+- Vấn đề: phần 5 chỉ có khung dọc cho câu 1–10, làm theo luật cũ còn Shorts.
+  Phương án: (a) chia cảnh lại từ đầu; (b) giữ cảnh đã có, thêm khung dọc và sửa chỗ sai.
+  Chọn (b). Lý do: lời vẫn khớp, cảnh cũ xem ảnh thấy dùng được.
+- Vấn đề: câu 21 nói "đang có người đem đi kể" chuyện cũ của Xuân, nhưng không nói ai.
+  Phương án: (a) vẽ người kể theo research c141; (b) vẽ một cái bóng có dấu hỏi.
+  Chọn (b). Lý do: hình không được lộ trước điều lời còn đang treo.

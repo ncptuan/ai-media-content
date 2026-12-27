@@ -5,6 +5,7 @@
     [5, "thuộc", "bup", 0.4], [6, "thuốc cảm", "bup", 0.35], [7, "xin hàng", "chuong", 0.45], [8, "mùi thuốc", "bup", 0.35],
     [9, "khoa học", "chuong", 0.4], [10, "tám trăm", "xu", 0.4], [11, "phơi quần", "bup", 0.45], [12, "để phơi", "nay", 0.4],
     [13, "gả con", "uych", 0.45], [14, "nhảy", "nay", 0.45], [14, "giáo sư", "chuong", 0.45], [15, "hai đứa", "bup", 0.35],
-    [17, "đủ tư cách", "giay", 0.4], [19, "nguyên sinh", "but", 0.35], [19, "giám đốc", "bup", 0.4], [20, "phủi bụi", "sat", 0.3]
+    [17, "đủ tư cách", "giay", 0.4], [19, "nguyên sinh", "but", 0.35], [19, "giám đốc", "bup", 0.4], [20, "phủi bụi", "sat", 0.3],
+    [21, "nhặt banh", "bup", 0.35], [21, "thổi loa", "nay", 0.35]
   ]
 }
