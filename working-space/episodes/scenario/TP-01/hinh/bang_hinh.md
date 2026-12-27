@@ -53,6 +53,7 @@ Nhân vật lấy ở `nhan_vat.js`, gọi bằng `dien({ kieu: TÊN, x, y, t, k
 | `QUAN_HAU` | quan hầu toàn quyền | đồ xanh đậm, huy hiệu | 8 |
 | `HOI_VIEN` | người của Hội Khai trí Tiến đức | kính, khăn xếp, áo dài tím than | 8 |
 | `DAN` | người làm nền: nhà bác họ, thợ đóng biển, người trong phòng giam, người qua đường | không có dấu riêng | 1, 2, 3, 6, 7 |
+| `QUAN_TA` | quan ta (chính phủ) | khăn, áo dài xanh đậm, huy hiệu, ria; không đùa | 8 |
 
 Không vẽ: cô đầm (chỉ kể một câu kín), cảnh đánh trẻ, cụ tổ sau khi mất, quan tài.
 

@@ -113,6 +113,8 @@ export const VO_PHAN = nu({ toc: 'uon', ao: '#B5715E', aod: '#955A4A' });   // v
 export const PHUOC = { ...XUAN_NHO, toc: 'moi', ...DEN, ao: '#B7C9B0', aod: '#98AD91', quan: '#6E675A', giay: '#5B4D42', va: 0 };   // cậu Phước, vẽ s .75; đứng yên, không đùa
 export const VUA_TA = ao_dai({ toc: 'khan', ao: '#D9B64A', aod: '#BA9833' });   // vua nước nhà (phần 7): khăn, áo dài vàng, không đùa
 
+export const QUAN_TA = ao_dai({ toc: 'khan', ao: '#3F4E68', aod: '#2F3B52', doi: ria('#33302F'), than: huy_hieu });   // quan ta ra lệnh cùng quan Tây (phần 8), không đùa
+
 // ---- vẽ một người. kieu.beo / gay / cao: bề ngang, bề cao của dáng.
 export function dien({ kieu, x, y, s = 1, quay = 1, cam, ...o }) {
   push(); translate(x, y); scale(kieu.beo || kieu.gay || 1, kieu.cao || 1);

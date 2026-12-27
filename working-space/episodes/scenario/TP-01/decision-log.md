@@ -249,3 +249,18 @@
 - Vấn đề: từ câu 13 đến 15, mũ trắng che gần hết tóc đỏ của Xuân.
   Phương án: (a) giữ `XUAN_DON_VUA` theo bảng hình; (b) bỏ mũ Xuân cho dễ nhận.
   Chọn (a). Lý do: lời nói cả ba mặc giống hệt nhau, và không đổi dáng nhân vật đã có. Chủ kênh xem khi duyệt.
+
+## 27/12/2026, chia cảnh phần 8 (chạy tự động)
+
+- Vấn đề: chính phủ "cả Tây lẫn ta" ra lệnh, bảng hình chưa có quan ta.
+  Phương án: (a) mượn một kiểu có sẵn; (b) thêm kiểu `QUAN_TA` vào `hinh/nhan_vat.js`.
+  Chọn (b). Lý do: mượn kiểu có sẵn dễ bị hiểu là nhân vật khác. Không đổi dáng nhân vật đã có.
+- Vấn đề: chữ đỏ chỉ có trên hình.
+  Phương án: (a) thêm "vạn tuế hợp pháp", "chuyên gia từ vựng", "lãi đậm!" ở câu 21, 27, 29, hiện sau lời; (b) không thêm.
+  Chọn (a). Lý do: đúng ba câu `script-trace.md` ghi có đùa thêm (R6.1, R6.7).
+- Vấn đề: vua Xiêm, lệnh phải thua, chuyện chiến tranh, câu chúc của ông phán.
+  Phương án: (a) vẽ nghiêm, không chữ đỏ, chữ trên hình nói kín; (b) thêm đùa.
+  Chọn (a). Lý do: giới hạn của phần 8 trong dàn ý, R10.7; không vẽ sừng, không vẽ lãnh thổ, không đọc câu chửi.
+- Vấn đề: `shorts.json` cho khúc "Được lệnh phải thua" dừng ở câu 18, trong khi "vi_sao" ghi kết bằng tiếng hô (câu 19–20).
+  Phương án: (a) sửa `shorts.json`; (b) giữ nguyên, làm bố cục dọc cho câu 3 đến 21.
+  Chọn (b). Lý do: bước này chỉ chia cảnh; có sẵn bố cục dọc thì đổi điểm cắt không phải vẽ lại. Chủ kênh quyết điểm cắt.

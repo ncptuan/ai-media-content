@@ -1,0 +1,9 @@
+{
+  "tat_nhac": [[5, "Sang séc"], [6, "Trong truyện"], [7, "Vì ta"], [10, "Xuân lốp"], [16, "mi"], [21, "không ai"], [27, "từ vựng"], [29, "rẻ"], [35, "Còn theo"]],
+  "tieng": [
+    [3, "sáu một", "reo", 0.3], [6, "phải thua", "giay", 0.3], [8, "thua đi", "bup", 0.35],
+    [12, "nổ", "reo", 0.35], [13, "trèo", "uych", 0.3], [17, "phục", "nay", 0.3],
+    [19, "Xuân Tóc", "reo", 0.35], [21, "không ai", "bup", 0.3], [23, "Bắc", "chuong", 0.35],
+    [25, "tự điển", "but", 0.35], [27, "từ vựng", "nay", 0.35], [29, "hào", "xu", 0.35], [34, "Bà chủ", "nay", 0.3], [34, "chính phủ", "nay", 0.3]
+  ]
+}
