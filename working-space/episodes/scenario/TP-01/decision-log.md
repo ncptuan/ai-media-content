@@ -294,3 +294,9 @@
 - Vấn đề: câu cuối phần 4 ("bị doạ mất việc thì nó hứa làm").
   Phương án: (a) giữ nguyên; (b) viết thêm.
   Chọn (a). Lý do: lời hứa chưa thực hiện đã là việc chưa xong.
+
+## 27/12/2026, chia cảnh phần 1 có khung dọc (chạy tự động)
+
+- Vấn đề: ý cuối mới thêm ở câu 23 ("một hào tiền bói thì đã nằm bên ông thầy") chưa có hình.
+  Phương án: (a) giữ cảnh hai tờ giấy tới hết; (b) thêm một cảnh ngắn: đồng xu nằm cạnh ông thầy số.
+  Chọn (b). Lý do: phần 2 mở bằng việc đòi lại tiền bói, người xem cần thấy đồng tiền đang ở đâu. Chữ đen vì theo truyện.

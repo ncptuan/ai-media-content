@@ -1,6 +1,6 @@
 # TP-01, phần 1: hạng nhặt banh – chia cảnh
 
-Khoảng 88 giây (ước lượng, chưa có giọng). 22 cảnh. Không có khúc Shorts trong phần này.
+Khoảng 88 giây (ước lượng, chưa có giọng). 24 cảnh, đủ khung ngang (YouTube) và khung dọc (TikTok, chữ "Phần 1/8").
 
 | Câu | Lời rút gọn | Cảnh, nhân vật và nét mặt | Chữ trên hình (đen / **đỏ**) | Tiếng, nhạc |
 |---|---|---|---|---|
@@ -27,3 +27,14 @@ Khoảng 88 giây (ước lượng, chưa có giọng). 22 cảnh. Không có kh
 | 21 | Bị bắt quả tang | Buồng thay đồ đóng rèm (không vẽ người trong đó), Xuân hoảng | bắt quả tang! | uỵch |
 | 22 | Ăn tát, mất việc, mất lương | Ngôi sao chỗ tát, tờ lương bay đi | mất việc / mất lương tháng | bụp, giấy |
 | 23 | Số đẹp chưa thấy, thất nghiệp đã tới | Xuân ngồi giữa hai tờ giấy, đơ | số đẹp / thất nghiệp / **đang giao… / đã nhận hàng** | tắt nhạc, uỵch |
+| 23 (ý cuối) | Một hào tiền bói đã nằm bên ông thầy | Vỉa hè; đồng xu trên chiếu; Xuân xịu rồi lơ mơ, thầy số đắc ý | một hào: bên ông thầy | xu |
+
+## Khung dọc
+
+Cùng cảnh, cùng nhân vật, xếp lại bố cục: người đứng gần nhau hơn, chữ ở nửa trên. Khác khung ngang ở vài chỗ: bậc thang hẹp hơn; bong bóng mơ nằm trên đầu Xuân; chữ đỏ câu 19 chia hai dòng; "đang giao…", "đã nhận hàng" nằm phía trên hai tờ giấy.
+
+## Chỗ còn yếu
+
+- Lúc chuyển cảnh ở khung dọc (khoảng 0,3 giây), hình hai cảnh có thể chồng lên nhau (lỗi của công cụ, đã ghi ở `evaluation/hinh.md`).
+- Câu 16 khung dọc: nhãn "trán", "quai hàm" chỉ vừa đủ chỗ bên trái mặt Xuân.
+- Chưa có giọng: mốc giờ là ước lượng, tiếng động chưa nghe được.
