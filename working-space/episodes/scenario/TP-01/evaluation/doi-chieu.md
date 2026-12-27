@@ -1,57 +1,63 @@
-# TP-01 – Đối chiếu với truyện, vòng 1
+# TP-01 – Đối chiếu với truyện, vòng 2
 
-Kịch bản: 3ec17e20
+Kịch bản: 833d560c
 Ngày: 2026-12-27
 
-Bản đối chiếu: PDF mà research dẫn, tải bằng WebFetch (lệnh curl bị từ chối quyền). PDF có lỗi gõ và chưa so với sách in. "Truyện viết" dưới đây là theo bản PDF này.
+Bản đối chiếu: PDF mà research dẫn, tải bằng WebFetch và đọc trực tiếp trang PDF. PDF có lỗi gõ và chưa so với sách in. "Truyện viết" dưới đây là theo bản PDF này.
 
-`check_script.py`: 8 phần, 2700 tiếng, khoảng 12 phút, 0 lỗi.
+`check_script.py`: 8 phần, 2732 tiếng, khoảng 12,1 phút, 0 lỗi, 1 chỗ nên xem (cả tập quá mức thường 1.800 đến 2.700, R12.1; lý do đã ghi ở `decision-log.md` mục 17).
 
 ## Lỗi đang mở
 
-- [GÃY] phần 8, dòng 3 (c112, c114): "séc đầu nó thắng sáu một. Vua Xiêm thấy người mình thua, liền lôi bản đồ". Truyện (ch.20): sau séc đầu vua Xiêm chỉ lộ vẻ giận. Xuân thua séc hai 5–7. Đến séc ba, trọng tài hô 15–30, vua Xiêm thấy tài tử của mình nắm phần thua mới lôi bản đồ. Sửa: "séc đầu nó thắng sáu một, mặt vua Xiêm sầm lại. Séc hai nó thua. Sang séc ba, thấy người mình lại yếu thế, vua Xiêm liền lôi bản đồ đòi đất ra ngắm." Cách này cũng giúp "bảy đều" ở dòng 6 hết đột ngột.
-- [GÃY] phần 3, dòng 10 (c038): "ông phán dây thép, cháu rể trong nhà Văn Minh". Truyện: ông phán là chồng cô Hoàng Hôn, chị của Tuyết (ch.9), tức con rể cụ Hồng (ch.8 "con rể cụ"). Ông chỉ tự nói "có họ với ông Văn Minh" (ch.5). Sửa: "ông phán dây thép, con rể cụ Hồng". Cùng câu: "kéo Xuân ra nói chuyện riêng" nên là "ghé tiệm nói nhỏ với Xuân", vì lúc đó Xuân đang trông tiệm một mình.
-- [GÃY] phần 1, dòng 10, câu sau: "Tức là số thì đẹp, chỉ lỗi mỗi bản màu." Đùa vào màu tóc, là đùa ngoại hình (R7, "KHÔNG ĐƯỢC"). Câu "tóc không được đen" là của truyện, giữ được. Sửa: "Tức là số đẹp, nhưng chưa trọn gói." (Bản người nghe có tính đây là một chỗ cười; đổi câu vẫn giữ được nhịp.)
-- [CỨNG] phần 1, dòng 10–11 (c009, c134): kể xem tướng trước, rồi "Ông còn đọc hẳn một câu: tiếng tăm rậy khắp giang sơn". Truyện (ch.1) đọc câu quẻ trước, xem tướng sau. Sửa: "Trước đó ông còn đọc hẳn một câu".
-- [CỨNG] phần 2, dòng 8 (c024): "Rồi nó bắt đền: ông khen tương lai tôi khá lắm". Truyện (ch.2): Xuân kể khổ với viên quản ("Lão kêu tương lai con khá lắm…"), ông thầy cũng đáp viên quản. Sửa: "Rồi nó kể khổ với viên quản: lão khen tương lai con khá lắm…".
-- [CỨNG] phần 6, dòng 10 (c095): câu đếm 1.872 lần "biết rồi" đặt sau cáo phó, phường kèn. Truyện (ch.15): đếm trong mấy ngày nhốn nháo, trước khi cụ tổ mất. Sửa: "Riêng mấy hôm cụ còn ốm, thằng bồi đã đếm được…".
-- [CỨNG] phần 6, dòng 15 (c080): "nay cảm ơn rối rít". Truyện: cụ bà "cảm động hết sức" và nói "may mà ông Xuân đã nghĩ hộ tôi". Sửa: "nay cảm động hết sức".
-- [CỨNG] phần 8, dòng 15–16 (c124, c126): tin Bắc đẩu kể trước lời cụ Hồng khen. Truyện (ch.20): cụ Hồng khen "thua một cách đắc thắng" với cụ bà trước, quan hầu báo tin sau, rồi cụ mới tuyên bố gả Tuyết. Sửa: đưa câu khen lên trước dòng 15.
-- [CỨNG] phần 8, dòng 21 (c120, c138): "nó biết kể một trận thua thành một sự hy sinh". Truyện: ông bầu mào đầu và nhắc, Xuân nói theo (dòng 9–10 đã kể đúng). Sửa: "nó với ông bầu biết kể…".
+- [CỨNG] phần 6, dòng 3 (c073): "Xuân đang giận, lại nhớ món tiền thuê". Truyện (ch.14): lúc vợ chồng ông phán vào, Xuân "sắp nguôi giận, đắc chí"; thấy họ thì nó chợt nghĩ đến năm đồng. Sửa: "Xuân đang được đà, lại nhớ món tiền thuê".
+- [CỨNG] phần 6, dòng 5 (c074): "Chắc lúc ấy ai cũng trông vào quan đốc". Đây là việc có trong truyện mà lại nói như đoán. Truyện (ch.14): cụ bà "kêu van với Xuân" xin chạy chữa ngay, nhiều người nói giúp. Sửa: "Cả nhà quay sang van quan đốc cứu cụ." (research c074 chưa ghi ý này, nên bổ sung).
+- [CỨNG] phần 8, dòng 2 (c012, c092): "ba mươi ba lần cả gia tài của Xuân hôm vào bóp". Truyện không nói Xuân ngoài mấy xu đó không còn gì; research c012 ghi rõ điểm này. Sửa: "ba mươi ba lần số tiền trong người Xuân hôm vào bóp".
 
 ## Đã soi, không tính lỗi
 
-- Đám tang (phần 6): không có câu nào đùa trên cái chết, chỉ đùa hành vi người sống, đúng lựa chọn đã ghi trong `decision-log.md`.
-- Hai câu "cái này mình không bịa" (phần 2 dòng 5, phần 8 dòng 18): chi tiết ngay đó đều có trong truyện.
-- Các phép "mình tính ra" (9 xu, hai mươi lần, ba mươi ba lần) đúng và có nói dè.
-- Có nêu tên Vũ Trọng Phụng. Không dùng bản dịch nào.
-- Phần 5, dòng 16 (thành tình nhân với bà Phó): ch.13 đã có lời Xuân ám chỉ, giữ được.
+- Phần 8, "Vạn tuế lần này không ai bị bắt": ch.20 không kể ai bị bắt; đám đông hô xong còn đứng "bùi ngùi và cảm động". Giữ được.
+- Phần 3, "rể nhà Văn Minh": đúng. Ch.15 gọi cụ Hồng là "ông bố vợ" của ông phán. Bảng nhân vật và c038 trong research ghi "cháu rể cụ Hồng" là lệch (ông là cháu rể của cụ tổ); kịch bản không theo chỗ lệch đó.
+- Phần 3, chữ A và chữ U trên biển hiệu: khớp ch.4.
+- Đám tang (phần 6): không có câu nào đùa trên cái chết, chỉ đùa hành vi người sống, đúng `decision-log.md` mục 4.
+- Hai câu "cái này mình không bịa" (phần 2 dòng 5, phần 8 dòng 18): chi tiết ngay đó có trong truyện. Câu ở phần 8 đã dò lại ch.20.
+- Các phép "mình tính ra" (9 xu, hai mươi lần, ba mươi ba lần) tính đúng và có nói là mình tính.
+- Phần 8, "chung thủy" thay cho chữ trong truyện: đã chốt ở `decision-log.md` mục 10, không đổi ý câu chúc.
+- Có nêu tên Vũ Trọng Phụng. Không dùng bản dịch nào. Người kể không phải khung Kẻ xấu tự kể, không có người thật bị đặt lời.
 
 ## Đã đóng
 
-(chưa có)
+- [GÃY] phần 8, thứ tự séc và lúc vua Xiêm lôi bản đồ: đã kể đủ séc hai, séc ba; khớp ch.20.
+- [GÃY] phần 3, quan hệ của ông phán và chỗ nói chuyện: nay là "rể nhà Văn Minh", "ghé tiệm nói nhỏ".
+- [GÃY] phần 1, đùa vào màu tóc: nay là "số đẹp, nhưng chưa trọn gói".
+- [CỨNG] phần 1, thứ tự câu quẻ và xem tướng: đã thêm "Trước đó".
+- [CỨNG] phần 2, Xuân "bắt đền" ông thầy: nay kể khổ với ông quản.
+- [CỨNG] phần 6, thời điểm đếm 1.872 câu: đã thêm "mấy hôm cụ còn ốm".
+- [CỨNG] phần 6, "cảm ơn rối rít": nay là "cảm động hết sức".
+- [CỨNG] phần 8, thứ tự lời khen của cụ Hồng và tin Bắc đẩu: đã đảo lại.
+- [CỨNG] phần 8, "nó biết kể một trận thua": nay là "nó với ông bầu".
 
 ## Lịch sử
 
 | Vòng | Mã kịch bản | Gãy | Cứng |
 |---|---|---|---|
 | 1 | 3ec17e20 | 3 | 6 |
+| 2 | 833d560c | 0 | 3 |
 
-Chưa qua cổng (R11.3 cần Gãy 0, Cứng tối đa 3).
+Phần đối chiếu với truyện nằm trong mức qua cổng (R11.3: Gãy 0, Cứng tối đa 3). Cổng chung còn tính cả bài chấm khác.
 
 ## Đếm
 
-Đếm theo cách chia câu và nhãn của `script-trace.md`; soi lại thì không đổi loại câu nào:
+Đếm theo dòng trong `script-trace.md`. Một câu đổi loại: phần 6 câu "Chắc lúc ấy ai cũng trông vào quan đốc", người viết ghi là đoán, đối chiếu thì là theo truyện.
 
 | Loại | Số câu |
 |---|---|
-| Theo truyện | 145 |
-| Theo truyện có chêm đùa | 15 |
+| Theo truyện | 146 |
+| Theo truyện có chêm đùa | 14 |
 | Đùa thêm thuần | 2 |
-| Câu chuyển | 13 |
+| Câu chuyển | 12 |
 | Ý kiến | 3 |
-| Tổng | 178 |
+| Tổng | 177 |
 
-- Số câu đùa (có chêm hoặc thuần): 17. Câu buồn cười vốn là của truyện không tính vào đây.
-- Số câu đã mở lại bản gốc: khoảng 160 (145 + 15). So theo đoạn truyện, không dò từng chữ, và PDF không được đọc hết mọi trang; chi tiết nằm ở trang chưa đọc thì dựa vào research.
-- Chương đọc trọn hoặc phần lớn: 1–8, 10, 12–15, 18–20. Chương đọc một phần: 9, 11, 16, 17.
+- Số câu theo truyện (kể cả câu có chêm đùa): 160. Số câu đùa (chêm hoặc thuần): 16. Câu buồn cười vốn là của truyện không tính là câu đùa.
+- Số câu đã mở lại bản gốc ở vòng này: khoảng 65, chủ yếu phần 6, phần 8, đầu phần 7 và các câu mới sửa. Đã đọc ch.14, ch.15, ch.20 và một phần ch.4, ch.16.
+- Các câu còn lại không đổi so với vòng 1, lần này chỉ so với research và dựa vào lần dò của vòng 1.
