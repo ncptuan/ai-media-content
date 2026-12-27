@@ -228,3 +228,12 @@
 - Vấn đề: chữ đỏ ngoài hai chỗ đùa đã ghi trong `script-trace.md`.
   Phương án: (a) chỉ dùng hai chỗ đó; (b) thêm "rank mơ ước" ở câu 3.
   Chọn (b). Lý do: là câu đùa trên hình, đúng màu đỏ, không dễ bị hiểu là tình tiết trong truyện.
+
+## 27/12/2026, chia cảnh phần 6 (chạy tự động)
+
+- Vấn đề: vẽ cảnh cụ tổ ngã và mất thế nào.
+  Phương án: (a) vẽ cụ tổ nhắm mắt, nghiêng dần, rồi người nhà cúi đầu; (b) không vẽ cụ tổ, chỉ để chữ.
+  Chọn (a). Lý do: hình theo lời mà vẫn nghiêm; không chữ đỏ, không tiếng động, nhạc tắt, không vẽ người đã mất (R7).
+- Vấn đề: chữ đỏ ở câu "mới hôm nào định nhổ vào mặt, nay cảm động".
+  Phương án: (a) "quay xe cực gắt"; (b) không thêm chữ đỏ.
+  Chọn (a). Lý do: `script-trace.md` ghi câu này có đùa thêm; câu đùa nhắm vào thái độ người sống, không chạm tới cái chết.
