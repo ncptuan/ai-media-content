@@ -102,3 +102,26 @@
 - **Phương án:** (a) giữ tên gốc và thêm vào `pronounce.json`; (b) viết theo cách đọc ngay trong lời; (c) bỏ tên.
 - **Chọn:** (b) cho "Vích-to Ban" và "Sác-lô"; (c) cho ông thợ may Typn (gọi là "ông thợ may"), sân Rollandes Varreau.
 - **Lý do:** bớt tên mới cho người nghe. Các tên viết theo cách đọc chưa thử giọng máy.
+
+## 27/12/2026 – Áp review vòng 1
+
+### 15. Góp ý cần chi tiết research không có
+
+- **Vấn đề:** hai câu gợi ý thêm việc research không ghi: "cả nhà quay sang chờ quan đốc cứu" và "mặt vua Xiêm sầm lại".
+- **Phương án:** (a) dùng nguyên; (b) bỏ chi tiết đó hoặc báo là đoán.
+- **Chọn:** (b). Phần 6 viết "Chắc lúc ấy ai cũng trông vào quan đốc"; phần 8 bỏ chuyện mặt vua.
+- **Lý do:** R2.1, R2.3.
+
+### 16. Ông phán là gì trong nhà Văn Minh
+
+- **Vấn đề:** bài đối chiếu đề xuất "con rể cụ Hồng", nhưng tới phần 3 người nghe chưa biết cụ Hồng.
+- **Phương án:** (a) "con rể cụ Hồng"; (b) "rể nhà Văn Minh".
+- **Chọn:** (b).
+- **Lý do:** vẫn đúng quan hệ bài đối chiếu nêu, không thêm tên mới (R12.3). Research c038 không ghi quan hệ này, căn cứ là bài đối chiếu.
+
+### 17. Kịch bản vượt 2.700 tiếng sau khi sửa
+
+- **Vấn đề:** các chỗ giải nghĩa và sửa cho đúng truyện làm kịch bản thành 2.732 tiếng, khoảng 12,1 phút (R12.1: khoảng 1.800 đến 2.700).
+- **Phương án:** (a) để vậy; (b) cắt thêm 32 tiếng.
+- **Chọn:** (a).
+- **Lý do:** vượt khoảng 1%. Cắt thêm phải bỏ câu chưa bị góp ý, dễ làm mất chỗ cài hoặc chỗ cười. Chủ kênh xem khi duyệt.

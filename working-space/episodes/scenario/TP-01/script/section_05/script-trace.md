@@ -1,7 +1,7 @@
 | dòng.câu | loại | mã | ghi chú |
 |---|---|---|---|
 | 1.1 | theo truyện | c057 |  |
-| 2.1 | theo truyện | c004, c046, c057 |  |
+| 2.1 | theo truyện | c046, c057 |  |
 | 3.1 | theo truyện | c058 |  |
 | 3.2 | theo truyện | c058 |  |
 | 4.1 | theo truyện | c061 |  |

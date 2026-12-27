@@ -16,7 +16,7 @@
 | 8.1 | theo truyện | c010 |  |
 | 9.1 | theo truyện | c010, c013 |  |
 | 10.1 | theo truyện | c009 |  |
-| 10.2 | đùa thêm |  | đùa: lỗi bản màu |
+| 10.2 | đùa thêm |  | đùa: số chưa trọn gói |
 | 11.1 | theo truyện | c134 |  |
 | 11.2 | theo truyện + đùa thêm | c010, c134 | đùa: đặt cạnh câu quẻ |
 | 12.1 | theo truyện | c015 |  |

@@ -11,7 +11,7 @@
 | 7.1 | theo truyện | c023 |  |
 | 7.2 | theo truyện | c023 |  |
 | 7.3 | đùa thêm |  | đùa: luật sư (không có trong truyện) |
-| 8.1 | theo truyện | c024 |  |
+| 8.1 | theo truyện | c024, c026 |  |
 | 9.1 | theo truyện | c025 |  |
 | 10.1 | theo truyện | c026 |  |
 | 11.1 | theo truyện | c027, c012 | số suy ra, lời kể nói dè: mình tính ra |
@@ -19,4 +19,3 @@
 | 12.1 | theo truyện | c006, c028 |  |
 | 13.1 | theo truyện | c028 |  |
 | 14.1 | theo truyện | c029 |  |
-| 14.2 | theo truyện + đùa thêm | c029 | đùa: tiệm ăn |

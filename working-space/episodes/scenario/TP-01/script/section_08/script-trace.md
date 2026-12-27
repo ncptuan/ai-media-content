@@ -3,7 +3,8 @@
 | 1.1 | theo truyện | c091 |  |
 | 2.1 | theo truyện | c092, c012 | số suy ra, lời kể nói dè: mình tính ra |
 | 3.1 | theo truyện | c112 |  |
-| 3.2 | theo truyện | c114 |  |
+| 3.2 | theo truyện | c113 |  |
+| 3.3 | theo truyện | c114 |  |
 | 4.1 | theo truyện | c115 |  |
 | 4.2 | theo truyện | c139 |  |
 | 5.1 | theo truyện | c116 |  |
@@ -19,8 +20,8 @@
 | 13.1 | theo truyện | c123 |  |
 | 13.2 | theo truyện | c123 |  |
 | 14.1 | theo truyện + đùa thêm | c123, c090 | đùa: gọi lại lời mật thám |
-| 15.1 | theo truyện | c124 |  |
-| 16.1 | theo truyện | c126 |  |
+| 15.1 | theo truyện | c126 |  |
+| 16.1 | theo truyện | c124 |  |
 | 16.2 | theo truyện | c127 |  |
 | 17.1 | theo truyện | c129 |  |
 | 18.1 | chuyển | c129 |  |
