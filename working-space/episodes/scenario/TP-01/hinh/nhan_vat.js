@@ -14,7 +14,7 @@ Object.assign(THE, {
   chi_tay:  { tt: [[-118, -350], [-196, -380]], tp: [[108, -272], [54, -216]], dau: -.06, nga: -.03, cao: 0 },   // chỉ mặt (về phía trái)
   cam_loa:  { tt: [[-108, -312], [-70, -398]], tp: [[96, -310], [34, -396]], dau: -.08, nga: -.04, cao: 0 },
   cam:      { tt: [[-88, -268], [-36, -268]], tp: [[88, -268], [36, -268]], dau: .03, nga: 0, cao: 0 },          // ôm, bưng trước ngực
-  gio_mot:  { tt: [[-74, -290], [-72, -212]], tp: [[112, -330], [120, -420]], dau: -.04, nga: 0, cao: 0 },       // giơ dù, giơ vật (tay phải)
+  gio_mot:  { tt: [[-74, -290], [-72, -212]], tp: [[126, -318], [162, -404]], dau: -.04, nga: 0, cao: 0 },       // giơ dù, giơ vật (tay phải)
   dua_ra:   { tt: [[-74, -290], [-72, -212]], tp: [[108, -296], [176, -300]], dau: .03, nga: .03, cao: 0 },      // đưa tiền, đưa giấy (về phía phải)
   cui_nhat: { tt: [[-86, -250], [-104, -150]], tp: [[86, -250], [70, -170]], dau: .16, nga: .2, cao: 26 },       // nhặt banh
 });
@@ -55,7 +55,15 @@ const huy_hieu = () => { dot(-28, -318, 8); stroke([[-34, -332], [-22, -332]], 4
 const D1 = { da: '#D9A273', dad: '#BF8557' }, D2 = { da: '#E3B88F', dad: '#C9986E' }, D3 = { da: '#EBC5A0', dad: '#D3A67F' };
 const DEN = { mau_toc: '#33302F', mau_tocd: '#1F1D1D' }, BAC = { mau_toc: '#E4E0D6', mau_tocd: '#C9C3B5' };
 const nam = (o) => ({ ...D2, ...DEN, toc: 'muot', chan: 1, tay_ao: 1, giay: '#4A4440', ...o });
-const ao_dai = (o) => nam({ vay: 1, quan: '#EFEAD9', ...o });
+// áo dài đàn ông: không dùng vay (xoè như váy), chỉ thêm tà thẳng từ eo xuống và hàng khuy chéo
+const ta_ao = (m, d, them) => t => {
+  fillOnly([[-58, -246], [60, -246], [73, -122], [-73, -122]], m);
+  fillOnly([[-58, -246], [-39, -246], [-51, -122], [-73, -122]], d, { boil: .4 });
+  stroke([[-59, -240], [-73, -122], [73, -122], [61, -240]], 7); stroke([[2, -196], [2, -124]], 4);
+  stroke(spline([[0, -368], [30, -348], [48, -318], [50, -250]], false), 4);
+  if (them) them(t);
+};
+const ao_dai = (o) => nam({ quan: '#EFEAD9', ...o, than: ta_ao(o.ao, o.aod, o.than) });
 const nu = (o) => ({ ...D3, ...DEN, toc: 'bui', vay: 1, mi: 1, ma: 1, giay: '#5B4D42', ...o });
 
 // ---- Xuân: tóc đỏ vuốt là dấu nhận suốt tập
@@ -99,6 +107,11 @@ export const QUAN_HAU = nam({ ao: '#2F4156', aod: '#22303F', quan: '#2F4156', do
 export const HOI_VIEN = ao_dai({ toc: 'khan', ao: '#74606E', aod: '#5C4B57', doi: nhieu(kinh, ria('#6E675A')) });   // Hội Khai trí Tiến đức
 export const SU = ao_dai({ toc: 'troc', ao: '#9A6B45', aod: '#7C5434' });   // chỉ ngồi trên xe đưa đám, không đùa
 export const DAN = nam({ toc: 'moi', ao: '#CFC4AB', aod: '#B3A88F', quan: '#8D8577' });   // người làm nền (thợ đóng biển, người qua đường)
+
+export const ONG_CAM = nam({ ...D3, mau_toc: '#8C6A46', mau_tocd: '#6E5236', ao: '#E7D9C3', aod: '#CBBB9F', quan: '#CBBB9F', beo: 1.14, doi: nhieu(mu_kepi('#2F4156'), ria('#8C6A46')), than: huy_hieu });   // sếp sở cẩm (phần 2)
+export const VO_PHAN = nu({ toc: 'uon', ao: '#B5715E', aod: '#955A4A' });   // vợ ông phán (phần 6)
+export const PHUOC = { ...XUAN_NHO, toc: 'moi', ...DEN, ao: '#B7C9B0', aod: '#98AD91', quan: '#6E675A', giay: '#5B4D42', va: 0 };   // cậu Phước, vẽ s .75; đứng yên, không đùa
+export const VUA_TA = ao_dai({ toc: 'khan', ao: '#D9B64A', aod: '#BA9833' });   // vua nước nhà (phần 7): khăn, áo dài vàng, không đùa
 
 // ---- vẽ một người. kieu.beo / gay / cao: bề ngang, bề cao của dáng.
 export function dien({ kieu, x, y, s = 1, quay = 1, cam, ...o }) {

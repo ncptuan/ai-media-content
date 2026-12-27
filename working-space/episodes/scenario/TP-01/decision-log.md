@@ -148,3 +148,19 @@
 - **Phương án:** (a) để vậy; (b) cắt khoảng 80 tiếng.
 - **Chọn:** (a).
 - **Lý do:** phần thêm là giải nghĩa và sửa lỗi đã nêu; cắt câu chưa bị góp ý dễ mất chỗ cài. Chủ kênh xem khi duyệt.
+
+## 27/12/2026 – Bảng hình
+
+### 21. Áo dài đàn ông
+
+- **Vấn đề:** đang vẽ bằng dáng váy xoè, trông như váy phụ nữ.
+- **Phương án:** (a) giữ nguyên; (b) sửa công cụ; (c) vẽ thêm tà thẳng trong `nhan_vat.js`.
+- **Chọn:** (c).
+- **Lý do:** đúng dáng áo mà không sửa file của công cụ.
+
+### 22. Những thứ không vẽ
+
+- **Vấn đề:** cô đầm thay váy, cảnh trẻ bị đánh, người đã mất, quan tài.
+- **Phương án:** (a) vẽ kín đáo; (b) không vẽ.
+- **Chọn:** (b).
+- **Lý do:** dàn ý yêu cầu kể kín và không đùa (R7).

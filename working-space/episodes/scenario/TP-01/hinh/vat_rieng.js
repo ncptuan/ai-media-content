@@ -70,6 +70,14 @@ export function cuon_giay(x, y, mo = 0) {   // "bản đồ" của vua Xiêm: ch
   for (const q of [-1, 1]) shape(rr(x + q * (130 * mo + 14) - 16, y - 82, 32, 164, 14), { fill: '#D9C48E', lw: 6 });
 }
 
+export function qua_sau(x, y, s = 1) { push(); translate(x, y); scale(s); for (const [a, b] of [[-26, 0], [18, 6], [-2, -30]]) shape(ell(a, b, 24, 22), { fill: '#A8A862', lw: 5 }); stroke([[-2, -52], [8, -72]], 5); pop(); }
+export function con_ca(x, y, s = 1) { push(); translate(x, y); scale(s); shape(spline([[-70, 0], [-30, -30], [30, -22], [52, 0], [30, 22], [-30, 30]]), { fill: '#A9B7BC', lw: 6 }); shape([[48, 0], [92, -30], [84, 0], [92, 30]], { fill: '#8C9AA0', lw: 5 }); dot(-40, -6, 6); pop(); }
+export function xe_dam_ma(x, y, s = 1) {   // xe tang có mui; không vẽ quan tài hay người mất
+  push(); translate(x, y); scale(s); for (const q of [-140, 140]) stroke([[q, -130], [q, -280]], 9);
+  shape([[-200, -270], [0, -350], [200, -270]], { fill: '#D8D3C6', lw: 7 }); shape(rect(-180, -270, 360, 34), { fill: '#F4F1E8', lw: 6 });
+  shape(rr(-190, -140, 380, 70, 12), { fill: '#77706A', lw: 7 }); for (const q of [-120, 120]) { shape(ell(q, -54, 54, 54), { fill: '#EFE8D6', lw: 9 }); dot(q, -54, 10); } pop();
+}
+
 // ======== nơi chốn ========
 export function via_he(t) {   // vỉa hè gần sân quần: tường thấp, cây sấu
   dat(); stroke([[140, 800], [1780, 800]], 5, L); for (let x = 180; x < 1760; x += 96) stroke([[x, 800], [x, 880]], 3, L);
@@ -130,4 +138,15 @@ export function so_mat_tham() {   // phòng giữ người, sàn gỗ
 export function khan_dai(t, ho = 0) {   // khán đài sân Rollandes Varreau, ở phía sau người chơi
   nhat(rect(150, 190, 1620, 40), '#DCC9B0'); text('ROLLANDES VARREAU', 960, 172, { font: F(58), fill: XAM });
   for (let h = 0; h < 3; h++) { nhat(rect(170, 340 + h * 90, 1580, 22), '#DDD3BC', 4); for (let i = 0; i < 24; i++) { const x = 210 + i * 65 + (h % 2) * 30, y = 312 + h * 90 - ho * 16 * Math.abs(Math.sin(t * 9 + i * 1.7 + h)); nhat(ell(x, y, 19, 22), ['#D8CDB4', '#CFC4AB', '#E2D2C4'][(i + h) % 3], 4); if (ho > .3 && (i + h) % 2) stroke([[x - 16, y + 24], [x - 30, y - 30]], 6, L); } }
+}
+export function rap_hat() {   // cửa rạp hát (phần 1, c004)
+  dat(); nhat(rect(560, 250, 800, 630), '#E4DBC6'); nhat([[530, 250], [960, 110], [1390, 250]], '#DCC9B0'); text('RẠP HÁT', 960, 350, { font: F(80), fill: XAM });
+  nhat(rect(830, 560, 260, 320), '#C9A9A0'); stroke([[960, 560], [960, 880]], 5, L); for (const x of [610, 1170]) nhat(rect(x, 460, 140, 220), '#FBF7EA', 4);
+}
+export function toa_tau(t) {   // trong toa xe lửa: cửa sổ, cảnh chạy lùi (phần 1, c004)
+  dat('#D9CFB8'); for (const x of [260, 780, 1300]) { nhat(rr(x, 280, 360, 300, 30), '#D3E0DE'); for (let i = 0; i < 3; i++) { const v = x + 30 + ((i * 130 - t * 160) % 300 + 300) % 300; stroke([[v, 500], [v + 26, 500]], 6, L); } }
+  stroke([[140, 650], [1780, 650]], 7, L); for (const x of [330, 1590]) nhat(rr(x - 120, 690, 240, 150, 24), '#D9C3A4');
+}
+export function cong_bop() {   // cổng sở cẩm, chỗ ông quản tiễn khách (phần 2)
+  dat(); for (const x of [620, 1300]) nhat(rect(x - 45, 300, 90, 580), '#DDD3BC'); nhat(rr(560, 200, 800, 110, 10), '#EAE2CC'); text('SỞ CẨM', 960, 282, { font: F(76), fill: XAM });
 }
