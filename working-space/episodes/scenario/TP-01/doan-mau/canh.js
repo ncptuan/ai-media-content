@@ -1,4 +1,4 @@
-// Cảnh của đoạn mẫu 32 giây (4 câu mở đầu TP-02). Mốc giờ lấy từ chữ được đọc, không gõ số giây tay.
+// Cảnh của đoạn mẫu 32 giây (4 câu mở đầu TP-01). Mốc giờ lấy từ chữ được đọc, không gõ số giây tay.
 import { back, clamp, ss, eo } from '/core/lib.js';
 import { push, pop, translate, rotate, scale, shape, fillOnly, stroke, rect, spline, rr } from '/styles/scifi-toon/demo/toon.js';
 import { chu, chuDo, net, bong, MUC, DO, NHAT } from './giay.js';

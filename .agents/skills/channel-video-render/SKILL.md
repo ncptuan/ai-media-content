@@ -1,6 +1,6 @@
 ---
 name: channel-video-render
-description: Thu giọng rồi dựng video ngang cho mọi phần của một tập từ kịch bản và canh.js. Dùng khi chủ kênh gửi mã tập như 'TP-02' và nói 'thu giọng', 'render video', 'dựng video', 'dựng phần 2'. Không chia cảnh (dùng channel-video-plan), không ghép cả tập (dùng channel-publish-long-video).
+description: Thu giọng rồi dựng video ngang cho mọi phần của một tập từ kịch bản và canh.js. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'thu giọng', 'render video', 'dựng video', 'dựng phần 2'. Không chia cảnh (dùng channel-video-plan), không ghép cả tập (dùng channel-publish-long-video).
 ---
 
 # Thu giọng và dựng

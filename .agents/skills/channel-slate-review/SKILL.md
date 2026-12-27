@@ -1,6 +1,6 @@
 ---
 name: channel-slate-review
-description: Mở lại bản gốc để kiểm và sửa file research đã có của một tập. Dùng khi chủ kênh gửi mã tập kèm 'review', gửi đường dẫn 'deep-research/TP-02.md', hoặc nói 'review và sửa research', 'kiểm lại research này'. Tập chưa có file research thì dùng channel-slate-research.
+description: Mở lại bản gốc để kiểm và sửa file research đã có của một tập. Dùng khi chủ kênh gửi mã tập kèm 'review', gửi đường dẫn 'deep-research/TP-01.md', hoặc nói 'review và sửa research', 'kiểm lại research này'. Tập chưa có file research thì dùng channel-slate-research.
 ---
 
 # Kiểm file research

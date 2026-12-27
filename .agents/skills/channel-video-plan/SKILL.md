@@ -1,6 +1,6 @@
 ---
 name: channel-video-plan
-description: Chia cảnh cho từng phần của tập kể chuyện hài, gồm nhân vật, nét mặt, bối cảnh, chữ trên hình, tiếng động, viết ra canh.js. Dùng khi chủ kênh gửi mã tập như 'TP-02' và nói 'chia cảnh', 'lập kế hoạch dựng', 'vẽ cảnh', 'storyboard'. Làm được trước khi thu giọng. Không dựng video (dùng channel-video-render), không sửa lời kể.
+description: Chia cảnh cho từng phần của tập kể chuyện hài, gồm nhân vật, nét mặt, bối cảnh, chữ trên hình, tiếng động, viết ra canh.js. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'chia cảnh', 'lập kế hoạch dựng', 'vẽ cảnh', 'storyboard'. Làm được trước khi thu giọng. Không dựng video (dùng channel-video-render), không sửa lời kể.
 ---
 
 # Chia cảnh
@@ -11,7 +11,7 @@ Kết quả mỗi phần: `script/section_NN/{canh.js, am.json, plan.md}`; cả 
 
 - `working-space/rules/channel-rules.md`: R4, R6, R7, R9.4, R10.
 - `working-space/tools/render/toon/readme.md`, và các file `nguoi.js`, `do_vat.js`, `giay.js` cạnh nó: đó là những thứ gọi được.
-- **Mẫu đã duyệt:** `working-space/episodes/scenario/TP-02/doan-mau/{canh.js, am.json}`.
+- **Mẫu đã duyệt:** `working-space/episodes/scenario/TP-01/doan-mau/{canh.js, am.json}`.
 - Kịch bản đã qua cổng, `script-trace.md` (câu nào theo truyện, câu nào đùa), `outline.md` (mục Hình cần), research (tả ngoại hình, nơi chốn), `shorts.json`.
 
 ## Bước 1. Bảng hình của tập

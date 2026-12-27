@@ -19,6 +19,6 @@ def test_cac_moc():
 
 def test_ghi_lai_thay_dong_cu(tmp_path):
     f = tmp_path / "k.md"; a = lambda i, x: ["ghi", i, "--dang", "2027-01-01", "--do", "2027-01-20", "--hien-thi", "9000", "--bam", "4.1", "--xem", x, "--giu", "38", "--bang", str(f)]
-    assert main(a("TP-03", "10")) == main(a("TP-02", "20")) == main(a("TP-03", "30")) == 0
-    assert [(x["ID"], x["Xem"]) for x in doc(f)] == [("TP-02", "20"), ("TP-03", "30")]
+    assert main(a("TP-02", "10")) == main(a("TP-01", "20")) == main(a("TP-02", "30")) == 0
+    assert [(x["ID"], x["Xem"]) for x in doc(f)] == [("TP-01", "20"), ("TP-02", "30")]
     assert main(a("TP-3x", "1")) == 2

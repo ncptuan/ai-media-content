@@ -3,8 +3,8 @@
 
 Thứ in ra đây nằm trong log GitHub, nên không in lời của Claude. Nhật ký đầy đủ ghi vào file riêng.
 
-    run_step.py write TP-02        in lời giao việc, để tự chạy bước đó bằng tay
-    run_step.py scenes TP-02 03
+    run_step.py write TP-01        in lời giao việc, để tự chạy bước đó bằng tay
+    run_step.py scenes TP-01 03
 """
 from __future__ import annotations
 

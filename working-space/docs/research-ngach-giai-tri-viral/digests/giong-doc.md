@@ -10,9 +10,9 @@
 
 | File | Giọng | Dài | Nhịp (tiếng/phút) | Rõ chữ | Dùng để kiếm tiền |
 |---|---|---|---|---|---|
-| [1_adam-bua.mp3](../../../tools/voice/test/TP-02-nghe-thu/1_adam-bua.mp3) | Adam bựa, nam Bắc | 2:12 | 235 | 98,1% | **Chưa rõ**, trang của model chưa có tên giọng này |
-| [2_pham-tuyen.mp3](../../../tools/voice/test/TP-02-nghe-thu/2_pham-tuyen.mp3) | Phạm Tuyên, nam Bắc, trầm | 2:05 | 248 | 98,5% | Được, theo tác giả |
-| [3_ngoc-huyen.mp3](../../../tools/voice/test/TP-02-nghe-thu/3_ngoc-huyen.mp3) | Ngọc Huyền, nữ Bắc | 1:59 | 262 | 97,6% | Được, theo tác giả |
+| [1_adam-bua.mp3](../../../tools/voice/test/TP-01-nghe-thu/1_adam-bua.mp3) | Adam bựa, nam Bắc | 2:12 | 235 | 98,1% | **Chưa rõ**, trang của model chưa có tên giọng này |
+| [2_pham-tuyen.mp3](../../../tools/voice/test/TP-01-nghe-thu/2_pham-tuyen.mp3) | Phạm Tuyên, nam Bắc, trầm | 2:05 | 248 | 98,5% | Được, theo tác giả |
+| [3_ngoc-huyen.mp3](../../../tools/voice/test/TP-01-nghe-thu/3_ngoc-huyen.mp3) | Ngọc Huyền, nữ Bắc | 1:59 | 262 | 97,6% | Được, theo tác giả |
 
 Nhịp không tính quãng nghỉ giữa các câu. Âm lượng ba file bằng nhau, nên bản nào nghe hay hơn thì không phải vì to hơn. Các file nằm trong thư mục git bỏ qua, chỉ có trên máy này.
 
@@ -20,7 +20,7 @@ Nhịp không tính quãng nghỉ giữa các câu. Âm lượng ba file bằng 
 
 ## 2. Cả 25 giọng, nếu sau này muốn đổi
 
-[4_ca-25-giong_hai-cau-dau.mp3](../../../tools/voice/test/TP-02-nghe-thu/4_ca-25-giong_hai-cau-dau.mp3), dài 6:21. Mỗi giọng xưng số và tên rồi đọc hai câu đầu. ★ là giọng tác giả tuyển. "Kiểu" là cách tác giả xếp loại.
+[4_ca-25-giong_hai-cau-dau.mp3](../../../tools/voice/test/TP-01-nghe-thu/4_ca-25-giong_hai-cau-dau.mp3), dài 6:21. Mỗi giọng xưng số và tên rồi đọc hai câu đầu. ★ là giọng tác giả tuyển. "Kiểu" là cách tác giả xếp loại.
 
 | Phút | Giọng | Giới, miền | Kiểu | Tiếng/phút | Rõ chữ |
 |---|---|---|---|---|---|
@@ -110,7 +110,7 @@ Bộ OmniVoice trong Voicebox có lõi biết tiếng Việt, nhưng [giấy ph�
 
 ## 6. Việc còn lại với giọng này
 
-1. **Trước khi viết trọn tập 1:** cho 3 đến 5 người nghe [bản giọng Phạm Tuyên](../../../tools/voice/test/TP-02-nghe-thu/2_pham-tuyen.mp3), theo [cách thử này](../../../episodes/scenario/TP-02/nghe-thu/ghi-chu.md#thử-thế-nào).
+1. **Trước khi viết trọn tập 1:** cho 3 đến 5 người nghe [bản giọng Phạm Tuyên](../../../tools/voice/test/TP-01-nghe-thu/2_pham-tuyen.mp3), theo [cách thử này](../../../episodes/scenario/TP-01/nghe-thu/ghi-chu.md#thử-thế-nào).
 2. **Khi viết kịch bản:** tránh chữ "goá".
 3. **Nối giọng vào [công cụ giọng của repo](../../../tools/voice/readme.md):** xong 27/12/2026, dùng `--engine vieneu`.
 4. **Khi đăng:** ghi trong mô tả "Giọng đọc tạo bằng máy (VieNeu-TTS)". Đừng ghi "giọng Phạm Tuyên", vì người xem dễ tưởng là nhạc sĩ Phạm Tuyên.

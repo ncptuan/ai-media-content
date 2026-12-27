@@ -1,4 +1,4 @@
-# TP-02 – Xuân Tóc Đỏ leo rank (chạy thử)
+# TP-01 – Xuân Tóc Đỏ leo rank (chạy thử)
 **Khung:** Leo hạng
 **Câu hỏi lớn:** Vì sao thua một trận quần vợt mà thành vĩ nhân?
 

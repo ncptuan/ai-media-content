@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       tap:
-        description: "Mã tập (TP-02) hoặc tên truyện. Để trống: máy tự chọn"
+        description: "Mã tập (TP-01) hoặc tên truyện. Để trống: máy tự chọn"
         default: ""
       stop_after:
         description: "Dừng sau bước này"

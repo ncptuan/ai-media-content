@@ -7,8 +7,8 @@ from chon_tap import chon, doc_bang, main
 BANG = """x
 | ID | # | Câu chuyện | Khung kể | Lưu ý | Status | Link |
 |---|---|---|---|---|---|---|
-| TP-08 | 7 | Khỉ | Leo hạng | | ✅ xong | |
-| TP-09 | 8 | Loki | Một câu "vì sao" | | {st} | |
+| TP-07 | 7 | Khỉ | Leo hạng | | ✅ xong | |
+| TP-08 | 8 | Loki | Một câu "vì sao" | | {st} | |
 
 ## Ghi chú
 """
@@ -44,14 +44,14 @@ def test_ghi_dung_bang_va_chon_tay(tmp_path):
     p = tmp_path / "p.md"; p.write_text(BANG.format(st="✅ xong")); u = tmp_path / "u.json"; u.write_text(json.dumps([y("Trạng Quỳnh", d=2), y("B")]))
     assert main([str(u), "--planning", str(p), "--chon", "quỳnh", "--ghi"]) == 0
     r = doc_bang(p.read_text())[0]
-    assert (r[-1]["ID"], r[-1]["Câu chuyện"], r[-1]["Status"]) == ("TP-10", "Trạng Quỳnh", "⬜ chưa làm") and len(r) == 3 and "## Ghi chú" in p.read_text()
+    assert (r[-1]["ID"], r[-1]["Câu chuyện"], r[-1]["Status"]) == ("TP-09", "Trạng Quỳnh", "⬜ chưa làm") and len(r) == 3 and "## Ghi chú" in p.read_text()
 
 
 def test_hang_cho_con_du(tmp_path):
-    p = tmp_path / "p.md"; t = BANG.format(st="⬜ chưa làm"); d = '| TP-09 | 8 | Loki | Một câu "vì sao" | | ⬜ chưa làm | |\n'; p.write_text(t.replace(d, d * 3))
+    p = tmp_path / "p.md"; t = BANG.format(st="⬜ chưa làm"); d = '| TP-08 | 8 | Loki | Một câu "vì sao" | | ⬜ chưa làm | |\n'; p.write_text(t.replace(d, d * 3))
     assert main(["--con-hang", "--planning", str(p)]) == 3
     p.write_text(t); assert main(["--con-hang", "--planning", str(p)]) == 0
 
 
 def test_dung_bang_that_cua_repo():
-    assert [r["ID"] for r in doc_bang((GOC / "working-space/channel_planning/phrase_01_planning.md").read_text())[0]][:8] == [f"TP-{i:02d}" for i in range(2, 10)]
+    assert [r["ID"] for r in doc_bang((GOC / "working-space/channel_planning/phrase_01_planning.md").read_text())[0]][:8] == [f"TP-{i:02d}" for i in range(1, 9)]

@@ -24,34 +24,34 @@ def test_dien_moc_chay_lai_duoc():
 @pytest.fixture
 def tap(tmp_path, monkeypatch):
     """Một tập đã qua giai đoạn 1, trong thư mục riêng."""
-    ws = tmp_path / "working-space"; d = ws / "episodes/scenario/TP-02"; (d / "auto").mkdir(parents=True); (d / "script/section_01").mkdir(parents=True)
+    ws = tmp_path / "working-space"; d = ws / "episodes/scenario/TP-01"; (d / "auto").mkdir(parents=True); (d / "script/section_01").mkdir(parents=True)
     (d / "script/section_01/script.vi.txt").write_text("a")
-    (ws / "publish/media/TP-02/long").mkdir(parents=True); (ws / "publish/media/TP-02/long/description.txt").write_text("x")
-    (ws / "channel_planning").mkdir(); (ws / "channel_planning/p.md").write_text("| ID | Câu chuyện | Status |\n|---|---|---|\n| TP-02 | Xuân | ✍️ có kịch bản |\n")
+    (ws / "publish/media/TP-01/long").mkdir(parents=True); (ws / "publish/media/TP-01/long/description.txt").write_text("x")
+    (ws / "channel_planning").mkdir(); (ws / "channel_planning/p.md").write_text("| ID | Câu chuyện | Status |\n|---|---|---|\n| TP-01 | Xuân | ✍️ có kịch bản |\n")
     (ws / "channel_planning/auto-workflow.config.json").write_text(json.dumps({"planning_files": ["working-space/channel_planning/p.md"]}))
     (tmp_path / ".agents").symlink_to(GOC / ".agents")
     monkeypatch.setattr(stage2, "ROOT", tmp_path); monkeypatch.setattr(stage2, "WS", ws)
     def ghi(**k):
-        s = {"done": {"pack": {}}, "gate": {"dat": True, "kich_ban": checks.script_id(tmp_path, "TP-02")}} | k
+        s = {"done": {"pack": {}}, "gate": {"dat": True, "kich_ban": checks.script_id(tmp_path, "TP-01")}} | k
         (d / "auto/stage1.json").write_text(json.dumps(s))
     ghi(); return d, ghi, ws / "channel_planning/p.md"
 
 
 def test_vi_sao_chua_duoc_dung(tap):
     d, ghi, bang = tap
-    assert stage2.why_not("TP-02") == ""
+    assert stage2.why_not("TP-01") == ""
     assert "mã không đúng" in stage2.why_not("../x") and "không có trong bảng" in stage2.why_not("TP-99")
-    ghi(dry_run=True); assert "chạy thử" in stage2.why_not("TP-02") and stage2.why_not("TP-02", thu=True) == ""
-    ghi(done={}); assert "chưa xong" in stage2.why_not("TP-02")
-    ghi(); (d / "script/section_01/script.vi.txt").write_text("b"); assert "lời đã đổi" in stage2.why_not("TP-02")
-    ghi(); bang.write_text(bang.read_text().replace("✍️ có kịch bản", "✅ xong")); assert "đã được duyệt" in stage2.why_not("TP-02") and stage2.why_not("TP-02", again=True) == ""
+    ghi(dry_run=True); assert "chạy thử" in stage2.why_not("TP-01") and stage2.why_not("TP-01", thu=True) == ""
+    ghi(done={}); assert "chưa xong" in stage2.why_not("TP-01")
+    ghi(); (d / "script/section_01/script.vi.txt").write_text("b"); assert "lời đã đổi" in stage2.why_not("TP-01")
+    ghi(); bang.write_text(bang.read_text().replace("✍️ có kịch bản", "✅ xong")); assert "đã được duyệt" in stage2.why_not("TP-01") and stage2.why_not("TP-01", again=True) == ""
 
 
 def test_bao_cao_noi_ro_cho_hong_va_cho_can_nghe(tap):
     note = {"voice": {"02": {"doubt": "5 (dân)"}}, "times": {"giọng": 9}, "long": "9.1 phút", "shorts": ["short_01: a"]}
-    ten, than = stage2.report("TP-02", "Xuân", note, {"long": "https://x"}, "auto/TP-02-video", False)
+    ten, than = stage2.report("TP-01", "Xuân", note, {"long": "https://x"}, "auto/TP-01-video", False)
     assert ten.startswith("[NGHE KỸ]") and "phần 2, dòng 5 (dân)" in than and "https://x" in than
-    ten, than = stage2.report("TP-02", "Xuân", note | {"broken": "kiểm hình: section_01"}, {}, "b", False)
+    ten, than = stage2.report("TP-01", "Xuân", note | {"broken": "kiểm hình: section_01"}, {}, "b", False)
     assert ten.startswith("[DỞ DANG]") and "Đừng merge" in than and "9.1 phút" not in than
 
 
@@ -72,13 +72,13 @@ def test_khoa_khac_khong_toi_claude(monkeypatch):
 def test_moi_buoc_goi_skill_co_that_va_co_phep_kiem():
     for ten, b in run_step.STEPS.items():
         assert (GOC / ".agents/skills" / b["skill"] / "SKILL.md").is_file() and ten in checks.CHECKS
-        assert "{" not in run_step.prompt(ten, "TP-02", "01")
+        assert "{" not in run_step.prompt(ten, "TP-01", "01")
     assert "claude-opus-5-6" in run_step.command("write", "x", {"model": "m", "effort": "e", "rieng": {"write": {"model": "claude-opus-5-6"}}})
 
 
 def test_doi_trang_thai():
-    bang = "| ID | Câu chuyện | Status | Link |\n|---|---|---|---|\n| TP-02 | a | ⬜ | |\n| TP-03 | b | ⬜ | x |"
-    assert set_status.set_status(bang, "TP-03", "✅ xong").splitlines()[2:] == ["| TP-02 | a | ⬜ | |", "| TP-03 | b | ✅ xong | x |"]
+    bang = "| ID | Câu chuyện | Status | Link |\n|---|---|---|---|\n| TP-01 | a | ⬜ | |\n| TP-02 | b | ⬜ | x |"
+    assert set_status.set_status(bang, "TP-02", "✅ xong").splitlines()[2:] == ["| TP-01 | a | ⬜ | |", "| TP-02 | b | ✅ xong | x |"]
 
 
 def test_workflow_goi_dung_file_va_ghim_action():

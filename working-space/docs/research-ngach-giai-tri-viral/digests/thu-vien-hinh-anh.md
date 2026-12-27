@@ -1,6 +1,6 @@
 # Thư viện hình ảnh: Lemo-Opuscar giúp được gì
 
-Ghi ngày 26/12/2026, sau khi đọc tài liệu và mã trong `~/lemo-opuscar` (commit `439b98a`, trùng bản ghim ở [lemo.pin](../../../tools/ci/lemo.pin)). Đã vẽ thử một khung hình tĩnh cùng ngày: [khung-thu-2.jpg](../../../episodes/scenario/TP-02/hinh-thu/khung-thu-2.jpg), chủ kênh đã duyệt làm kiểu hình cho cả 8 tập. Chưa thử chuyển động.
+Ghi ngày 26/12/2026, sau khi đọc tài liệu và mã trong `~/lemo-opuscar` (commit `439b98a`, trùng bản ghim ở [lemo.pin](../../../tools/ci/lemo.pin)). Đã vẽ thử một khung hình tĩnh cùng ngày: [khung-thu-2.jpg](../../../episodes/scenario/TP-01/hinh-thu/khung-thu-2.jpg), chủ kênh đã duyệt làm kiểu hình cho cả 8 tập. Chưa thử chuyển động.
 
 ## Kết luận
 

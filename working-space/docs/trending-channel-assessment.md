@@ -1,6 +1,6 @@
 # Đánh giá: dùng lại repo này cho kênh bình luận sự kiện đang hot
 
-> **Ghi chú 2026-12-26:** chủ kênh đã duyệt thử hướng khác trong 8 tập: kể lại chuyện ai cũng biết bằng giọng hài, xem [research-ngach-giai-tri-viral.md](research-ngach-giai-tri-viral/research-ngach-giai-tri-viral.md). Hướng bình luận trong tài liệu này, gồm tập TP-01, **tạm hoãn** cho tới khi chấm xong 8 tập thử.
+> **Ghi chú 2026-12-26:** chủ kênh đã duyệt thử hướng khác trong 8 tập: kể lại chuyện ai cũng biết bằng giọng hài, xem [research-ngach-giai-tri-viral.md](research-ngach-giai-tri-viral/research-ngach-giai-tri-viral.md). Hướng bình luận trong tài liệu này, gồm tập thử về AI và việc làm, **tạm hoãn** cho tới khi chấm xong 8 tập thử.
 
 Ngày lập: 2026-12-22. Trạng thái: **đánh giá và kế hoạch, chưa sửa gì trong repo.**
 Viết cho: chủ kênh. Các điểm về sử học, kinh tế dưới đây chỉ là **gợi ý hướng tìm**, chưa kiểm chứng; khi làm tập thật phải qua research có nguồn như luật kênh yêu cầu.

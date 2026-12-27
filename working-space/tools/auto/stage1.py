@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Giai đoạn 1: từ một dòng planning tới Pull Request có đủ lời kể, chia cảnh, tiêu đề và ảnh bìa. Giai đoạn duy nhất dùng Claude.
 
-    stage1.py [--tap TP-02 | --tap "tên truyện"] [--only-find] [--dry-run] [--no-remote]
+    stage1.py [--tap TP-01 | --tap "tên truyện"] [--only-find] [--dry-run] [--no-remote]
               [--stop-after BƯỚC] [--redo BƯỚC,BƯỚC] [--di-tiep]
 
 Không ghi --tap: hàng chờ còn dưới 3 tập thì tìm tập mới trước, rồi làm tập ⬜ đầu tiên.

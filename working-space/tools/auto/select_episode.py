@@ -5,7 +5,7 @@ Quy tắc: đọc các file planning theo thứ tự (trong file cấu hình), t
 lấy dòng đầu tiên có cột Status bắt đầu bằng "⬜" (chưa làm). Dòng "⏸ tạm hoãn" và mọi trạng thái khác bị bỏ qua.
 
 Dùng:
-  select_episode.py [--config FILE] [--planning-file FILE ...] [--episode TP-06] [--root DIR]
+  select_episode.py [--config FILE] [--planning-file FILE ...] [--episode TP-05] [--root DIR]
     --config         JSON {"planning_files": ["đường/dẫn/phrase_01_planning.md", ...]} (mặc định
                      working-space/channel_planning/auto-workflow.config.json)
     --planning-file  chỉ định file planning (lặp lại được), bỏ qua --config

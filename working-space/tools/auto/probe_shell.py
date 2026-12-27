@@ -39,7 +39,7 @@ def look() -> None:
 # tên, câu lệnh, điều phải có trong kết quả
 COMMANDS = [
     ("uv run", "uv run .agents/skills/channel-script-planning-review/scripts/check_outline.py tests/auto/tap_mau/tap/outline.md --research tests/auto/tap_mau/research.md", "ok: 2"),
-    ("python3", "python3 working-space/tools/auto/select_episode.py --episode TP-02", '"TP-02"'),
+    ("python3", "python3 working-space/tools/auto/select_episode.py --episode TP-01", '"TP-01"'),
     ("ghi file trong repo", "mkdir -p working-space/.probe && cp CLAUDE.md working-space/.probe/a.md && ls working-space/.probe", "a.md"),
     ("ghi file ở /tmp", "mkdir -p /tmp/dart-probe && cp CLAUDE.md /tmp/dart-probe/a.md && ls /tmp/dart-probe", "a.md"),
     ("mở trang vẽ", f"python3 working-space/tools/render/toon/dung.py {SECTION} kiem", "0 lỗi"),

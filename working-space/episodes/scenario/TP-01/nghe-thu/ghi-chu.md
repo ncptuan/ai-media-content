@@ -1,10 +1,10 @@
-# TP-02 – Nháp nghe thử: đoạn mở đầu "Xuân Tóc Đỏ leo rank"
+# TP-01 – Nháp nghe thử: đoạn mở đầu "Xuân Tóc Đỏ leo rank"
 
 > Nháp viết ngày 2026-12-26 để thử duyên kể, **chưa phải kịch bản**: chưa có research, chưa có outline, chưa ai review. Tập này là tập 1 trong đợt thử 8 tập, xem [báo cáo, mục 10](../../../../docs/research-ngach-giai-tri-viral/research-ngach-giai-tri-viral.md).
 
 **Bản 2, viết lại ngày 27/12/2026** theo giọng trẻ, kiểu mạng, lịch sự ([luật R7](../../../../rules/channel-rules.md)).
 
-Lời đọc: [script.vi.txt](script.vi.txt), 17 dòng. Nghe: [5_giong-tre.mp3](../../../../tools/voice/test/TP-02-nghe-thu/5_giong-tre.mp3), dài 2:22. Bản 1 giữ ở [script-ban-1.vi.txt](script-ban-1.vi.txt) để so.
+Lời đọc: [script.vi.txt](script.vi.txt), 17 dòng. Nghe: [5_giong-tre.mp3](../../../../tools/voice/test/TP-01-nghe-thu/5_giong-tre.mp3), dài 2:22. Bản 1 giữ ở [script-ban-1.vi.txt](script-ban-1.vi.txt) để so.
 
 ## Thử thế nào
 

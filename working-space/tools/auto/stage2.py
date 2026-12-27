@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Giai đoạn 2: từ lời đã duyệt tới Pull Request có video. Không gọi Claude.
 
-    stage2.py prep [--tap TP-02 | --since COMMIT] [--again]      tập nào được dựng
-    stage2.py make TP-02 [--doc-lai "2:5,7 3:11"] [--thu]        thu giọng, dựng, ghép, cắt Shorts, điền mốc chương, kiểm
-    stage2.py finish TP-02 [--no-remote] [--thu]                 cất video lên R2, commit chữ, mở Pull Request
-    stage2.py get TP-02                                          trên máy bạn: tải video về đúng chỗ
+    stage2.py prep [--tap TP-01 | --since COMMIT] [--again]      tập nào được dựng
+    stage2.py make TP-01 [--doc-lai "2:5,7 3:11"] [--thu]        thu giọng, dựng, ghép, cắt Shorts, điền mốc chương, kiểm
+    stage2.py finish TP-01 [--no-remote] [--thu]                 cất video lên R2, commit chữ, mở Pull Request
+    stage2.py get TP-01                                          trên máy bạn: tải video về đúng chỗ
 
 --doc-lai: phần:dòng,dòng cần đọc lại. --thu: tập mẫu hai phần, không đòi R2.
 Phần nào không đổi thì `make` bỏ qua, nên chạy lại sau khi hỏng là đi tiếp. mp3 và mp4 không vào git.

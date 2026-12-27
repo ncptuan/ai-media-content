@@ -1,6 +1,6 @@
 ---
 name: channel-publish-long-video
-description: Ghép các phần đã dựng của một tập thành video YouTube ngang và đo mốc chương. Dùng khi chủ kênh gửi mã tập như 'TP-02' và nói 'xuất video dài', 'ghép video', 'dựng bản YouTube'. Không làm Shorts (dùng channel-publish-short-video), không dựng từng phần (dùng channel-video-render).
+description: Ghép các phần đã dựng của một tập thành video YouTube ngang và đo mốc chương. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'xuất video dài', 'ghép video', 'dựng bản YouTube'. Không làm Shorts (dùng channel-publish-short-video), không dựng từng phần (dùng channel-video-render).
 ---
 
 # Ghép video dài

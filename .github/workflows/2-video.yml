@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tap:
-        description: "Mã tập, ví dụ TP-02"
+        description: "Mã tập, ví dụ TP-01"
         required: true
       doc_lai:
         description: "Dòng cần đọc lại, dạng phần:dòng. Ví dụ 2:5,7 3:11"

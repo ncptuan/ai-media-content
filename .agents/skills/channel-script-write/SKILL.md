@@ -1,6 +1,6 @@
 ---
 name: channel-script-write
-description: Viết lời kể hài cho mọi phần của một tập từ dàn ý đã duyệt, thành file sẵn sàng thu giọng. Dùng khi chủ kênh gửi mã tập như 'TP-02' và nói 'viết kịch bản', 'viết lời', 'viết hết các phần'. Cần outline.md từ channel-script-planning. Không dùng để chấm (channel-script-viewer-review, channel-script-honesty-check) hay sửa theo góp ý (channel-script-apply-review).
+description: Viết lời kể hài cho mọi phần của một tập từ dàn ý đã duyệt, thành file sẵn sàng thu giọng. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'viết kịch bản', 'viết lời', 'viết hết các phần'. Cần outline.md từ channel-script-planning. Không dùng để chấm (channel-script-viewer-review, channel-script-honesty-check) hay sửa theo góp ý (channel-script-apply-review).
 ---
 
 # Viết kịch bản
@@ -11,7 +11,7 @@ description: Viết lời kể hài cho mọi phần của một tập từ dàn
 
 1. `working-space/rules/channel-rules.md`: R2, R5, R7, R8, R12. Luật thắng khi đụng với file này.
 2. `outline.md` của tập (thiếu, hoặc chưa có bảng sẵn sàng, thì dừng) và `working-space/channel_planning/deep-research/{ID}.md`.
-3. **Giọng mẫu:** `working-space/episodes/scenario/TP-02/nghe-thu/script.vi.txt`. Học nhịp và thái độ, không chép câu đùa.
+3. **Giọng mẫu:** `working-space/episodes/scenario/TP-01/nghe-thu/script.vi.txt`. Học nhịp và thái độ, không chép câu đùa.
 4. Kịch bản của hai tập gần nhất, để không lặp (R12.7).
 5. `working-space/tools/voice/tu_tranh.json`: chữ giọng máy đọc sai.
 

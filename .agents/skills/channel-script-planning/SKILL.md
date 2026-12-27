@@ -1,6 +1,6 @@
 ---
 name: channel-script-planning
-description: Lập dàn ý một tập kể chuyện hài từ file research, gồm khung kể, câu hỏi lớn, các phần, chỗ cười, khúc làm Shorts. Dùng khi chủ kênh gửi mã tập như 'TP-02' và nói 'lập dàn ý', 'lập outline', 'chia phần', 'chuẩn bị viết kịch bản'. Không viết lời kể (dùng channel-script-write), không duyệt dàn ý có sẵn (dùng channel-script-planning-review).
+description: Lập dàn ý một tập kể chuyện hài từ file research, gồm khung kể, câu hỏi lớn, các phần, chỗ cười, khúc làm Shorts. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'lập dàn ý', 'lập outline', 'chia phần', 'chuẩn bị viết kịch bản'. Không viết lời kể (dùng channel-script-write), không duyệt dàn ý có sẵn (dùng channel-script-planning-review).
 ---
 
 # Lập dàn ý
@@ -30,7 +30,7 @@ Kết quả là `working-space/episodes/scenario/{ID}/outline.md`. Người vi�
 ## Dạng file
 
 ```
-# TP-02 – Tên tập
+# TP-01 – Tên tập
 **Khung:** Leo hạng
 **Câu hỏi lớn:** ...
 **Mở bằng:** ... (c12)

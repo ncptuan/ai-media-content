@@ -219,7 +219,7 @@ Chấm khi cả 8 tập đã đăng đủ 14 ngày. Các mức này do mình đ�
 
 **Chưa bắt đầu bước nào.** Kênh đang ở bước lên kế hoạch: chưa viết kịch bản, chưa dựng, chưa sửa công cụ. Các bước dưới đây chạy khi bạn bảo bắt đầu.
 
-1. **Thử duyên kể trước khi dựng gì.** Đã có sẵn đoạn mở đầu tập 1, hai phút, đọc bằng giọng đã chọn: [cách thử](../../episodes/scenario/TP-02/nghe-thu/ghi-chu.md). Cho 3 đến 5 người nghe; nếu dưới 3 trong 5 người muốn nghe tiếp thì sửa giọng kể trước. Đây là phép thử rẻ nhất cho nỗi lo lớn nhất.
+1. **Thử duyên kể trước khi dựng gì.** Đã có sẵn đoạn mở đầu tập 1, hai phút, đọc bằng giọng đã chọn: [cách thử](../../episodes/scenario/TP-01/nghe-thu/ghi-chu.md). Cho 3 đến 5 người nghe; nếu dưới 3 trong 5 người muốn nghe tiếp thì sửa giọng kể trước. Đây là phép thử rẻ nhất cho nỗi lo lớn nhất.
 2. **Làm khung ngang và bộ nhân vật, nối giọng vào công cụ.** Kiểu hình theo khung thử 2 đã duyệt. Xong thì viết và dựng tập 1.
 3. **Đăng 8 tập.** Chưa viết lại luật kênh và các skill cho tới khi thử xong; chỗ nào làm khác luật cũ thì ghi lại trong từng tập.
 4. **Gắn link sách của truyện đang kể ngay từ tập 1.** Khi có vài tập ổn định trên khoảng 30.000 view (mức mình ước) thì chào nhà sách, game, điện thoại.
@@ -233,7 +233,7 @@ Chấm khi cả 8 tập đã đăng đủ 14 ngày. Các mức này do mình đ�
 
 | Việc | Bạn trả lời | Kéo theo |
 |---|---|---|
-| Đổi hướng kênh | Có, theo kiểu thử 8 tập | TP-01 tạm hoãn, 8 tập thử là TP-02 đến TP-09 trong [bảng tập](../../channel_planning/phrase_01_planning.md) |
+| Đổi hướng kênh | Có, theo kiểu thử 8 tập | Hướng bình luận tạm hoãn, 8 tập thử là TP-01 đến TP-08 trong [bảng tập](../../channel_planning/phrase_01_planning.md) |
 | Giọng | Phạm Tuyên, của VieNeu-TTS. Voicebox thì chưa đọc được tiếng Việt | Ghi rõ giọng máy trong mô tả; kịch bản tránh chữ "goá" (mục 6) |
 | Bước hiện tại | Chỉ lên kế hoạch | Chưa viết kịch bản, chưa dựng, chưa sửa công cụ |
 | Cõi âm, tín ngưỡng dân gian | Chưa làm | Không có trong 8 tập thử |
@@ -250,7 +250,7 @@ Chấm khi cả 8 tập đã đăng đủ 14 ngày. Các mức này do mình đ�
 | Nhân vật có nói không | Không nhép miệng; chỉ có giọng kể trên hình (bạn đề xuất) | |
 | Link bán sách trong mô tả | Có, chỉ với sách của chính truyện đang kể | R1.4 |
 | Lời tự nghĩ ra cho nhân vật ở khung "Kẻ xấu tự kể" | Được, với điều kiện nói rõ là phóng tác ngay đầu tập | R2.1 |
-| Kiểu hình của kênh | Như [khung thử 2](../../episodes/scenario/TP-02/hinh-thu/khung-thu-2.jpg), cho cả 8 tập: nền giấy, nhân vật hoạt hình màu nhạt, bối cảnh vẽ mờ, chữ đen theo truyện, chữ đỏ là đùa thêm | |
+| Kiểu hình của kênh | Như [khung thử 2](../../episodes/scenario/TP-01/hinh-thu/khung-thu-2.jpg), cho cả 8 tập: nền giấy, nhân vật hoạt hình màu nhạt, bối cảnh vẽ mờ, chữ đen theo truyện, chữ đỏ là đùa thêm | |
 
 Không còn việc nào chờ bạn quyết trước khi làm tập 1. Bước tiếp theo là mục 10.4, khi bạn bảo bắt đầu.
 

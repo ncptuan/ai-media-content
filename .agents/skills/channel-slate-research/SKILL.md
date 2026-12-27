@@ -1,6 +1,6 @@
 ---
 name: channel-slate-research
-description: Đọc bản gốc của một truyện và ghi thành file research có dẫn chỗ, để viết kịch bản hài mà không sai truyện. Dùng khi chủ kênh gửi mã tập như 'TP-02' và nói 'research TP-02', 'làm research cho id này', 'đọc truyện gốc'. Không dùng để kiểm file đã có (dùng channel-slate-review).
+description: Đọc bản gốc của một truyện và ghi thành file research có dẫn chỗ, để viết kịch bản hài mà không sai truyện. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'research TP-01', 'làm research cho id này', 'đọc truyện gốc'. Không dùng để kiểm file đã có (dùng channel-slate-review).
 ---
 
 # Đọc truyện gốc

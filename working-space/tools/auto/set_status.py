@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Đổi cột Status của một tập trong bảng planning (markdown).
 
-Dùng: set_status.py FILE.md TP-03 "✍️ có kịch bản"
+Dùng: set_status.py FILE.md TP-02 "✍️ có kịch bản"
 Chỉ đổi đúng ô Status của dòng có ID khớp; các ô khác giữ nguyên. Mã thoát 2 nếu không thấy ID.
 """
 import re

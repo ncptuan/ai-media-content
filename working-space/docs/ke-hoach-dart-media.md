@@ -14,10 +14,10 @@ Cập nhật: 27/12/2026. **Trạng thái: xong chặng 1 (luật), 2 (công c�
 
 | Phần | Quyết định |
 |---|---|
-| Hướng | Kể lại chuyện ai cũng biết bằng giọng hài, thử 8 tập. TP-01 tạm hoãn |
+| Hướng | Kể lại chuyện ai cũng biết bằng giọng hài, thử 8 tập. |
 | Ba khung kể | Leo hạng; Kẻ xấu tự kể; Một câu "vì sao". Không dùng một khung hai tập liền |
 | Giọng | Phạm Tuyên (VieNeu-TTS). Người kể chỉ là giọng, không có hình |
-| Hình | Như [khung thử 2](../episodes/scenario/TP-02/hinh-thu/khung-thu-2.jpg). Nhân vật không nhép miệng. Chữ đen theo truyện, chữ đỏ là đùa thêm |
+| Hình | Như [khung thử 2](../episodes/scenario/TP-01/hinh-thu/khung-thu-2.jpg). Nhân vật không nhép miệng. Chữ đen theo truyện, chữ đỏ là đùa thêm |
 | Khung hình | Video ngang 8 đến 12 phút, kèm 2 đến 3 Shorts |
 | Kiếm tiền | Link sách của truyện đang kể, trong mô tả |
 | Giọng văn | Trẻ, kiểu mạng, nhưng lịch sự. Đoạn khổ thì kể nghiêm túc |
@@ -32,14 +32,14 @@ Cập nhật: 27/12/2026. **Trạng thái: xong chặng 1 (luật), 2 (công c�
 
 | Mã | Tập | Khung |
 |---|---|---|
-| TP-02 | Xuân Tóc Đỏ leo rank | Leo hạng |
-| TP-03 | Vì sao Zeus phải lật ghế của cha mình | Vì sao |
-| TP-04 | Bá Kiến kể lại chuyện Chí Phèo | Kẻ xấu tự kể |
-| TP-05 | Hòa Thân leo rank | Leo hạng |
-| TP-06 | Vì sao thợ mộc nào cũng nhắc tên Lỗ Ban | Vì sao |
-| TP-07 | Dì ghẻ kể lại chuyện Tấm Cám | Kẻ xấu tự kể |
-| TP-08 | Tôn Ngộ Không: từ giữ ngựa lên Tề Thiên Đại Thánh | Leo hạng |
-| TP-09 | Vì sao cả Asgard ghét Loki mà không ai đuổi được | Vì sao |
+| TP-01 | Xuân Tóc Đỏ leo rank | Leo hạng |
+| TP-02 | Vì sao Zeus phải lật ghế của cha mình | Vì sao |
+| TP-03 | Bá Kiến kể lại chuyện Chí Phèo | Kẻ xấu tự kể |
+| TP-04 | Hòa Thân leo rank | Leo hạng |
+| TP-05 | Vì sao thợ mộc nào cũng nhắc tên Lỗ Ban | Vì sao |
+| TP-06 | Dì ghẻ kể lại chuyện Tấm Cám | Kẻ xấu tự kể |
+| TP-07 | Tôn Ngộ Không: từ giữ ngựa lên Tề Thiên Đại Thánh | Leo hạng |
+| TP-08 | Vì sao cả Asgard ghét Loki mà không ai đuổi được | Vì sao |
 
 ## 3. Sau 8 tập
 
@@ -59,7 +59,7 @@ Nếu mỗi video dưới khoảng 1.000 lượt hiển thị thì chưa kết l
 
 **Hai cách chạy:**
 
-- **Tự động:** GitHub chạy mỗi tuần một lần. Còn từ 3 tập chưa làm trong hàng chờ thì dừng ngay, không tốn gì. Ít hơn thì tìm, chấm và tự thêm tập mới, mã từ TP-10.
+- **Tự động:** GitHub chạy mỗi tuần một lần. Còn từ 3 tập chưa làm trong hàng chờ thì dừng ngay, không tốn gì. Ít hơn thì tìm, chấm và tự thêm tập mới, mã từ TP-09.
 - **Bằng tay:** bấm "Run workflow" trên GitHub để tìm ngay, kể cả từ điện thoại. Muốn làm đúng một truyện thì gõ tên truyện hoặc mã tập; máy bỏ qua thứ hạng nhưng vẫn kiểm bộ lọc và báo nếu trượt.
 
 Truyện ai cũng biết không nguội như tin tức, nên không cần tìm hằng ngày.
@@ -138,7 +138,7 @@ Mốc 14/20 là mình đặt, chưa có số nào kiểm chứng. Vì vậy bạ
 | 16 | Đo kết quả | `channel-record-results` | ✅ mới | Bạn dán 4 số, máy ghi bảng và chấm theo mục 3 |
 | 17 | Chạy tự động cả chuỗi | [`tools/auto`](../tools/auto/readme.md), 4 workflow | 🔧 | Viết lại theo hai giai đoạn, chạy khô xong trên máy. Chưa chạy trên GitHub |
 
-**Tóm lại:** đủ bước từ tìm tập tới gói đăng, chạy bằng tay được. Phần chạy tự động (bước 17) đã viết, còn phải thử trên GitHub. Đã thử cả chuỗi script trên hai đoạn ngắn của TP-02 ngày 27/12/2026; phần do Claude viết và chấm thì tập 1 mới là lần thử thật.
+**Tóm lại:** đủ bước từ tìm tập tới gói đăng, chạy bằng tay được. Phần chạy tự động (bước 17) đã viết, còn phải thử trên GitHub. Đã thử cả chuỗi script trên hai đoạn ngắn của TP-01 ngày 27/12/2026; phần do Claude viết và chấm thì tập 1 mới là lần thử thật.
 
 **Luật kênh** và các skill đều đã là bản mới từ 27/12/2026. Hai skill thu ảnh bằng chứng giữ lại để tra, có ghi là không dùng.
 
@@ -149,8 +149,8 @@ Mốc 14/20 là mình đặt, chưa có số nào kiểm chứng. Vì vậy bạ
 | 1. Luật | Viết luật ngắn cho truyện hài, thay các phần của kênh đồng hồ mà skill đang đọc | **Xong 27/12/2026:** [luật 2.0.0](../rules/channel-rules.md) có hiệu lực |
 | 2. Công cụ | Nối giọng VieNeu; trang ngang; bộ nhân vật, nét mặt, bối cảnh; nhạc nền; cắt Shorts dọc | Dựng được một đoạn mẫu 30 giây từ đoạn mở đầu tập 1, bạn xem và đồng ý. **Xong, bạn duyệt 27/12/2026** |
 | 3. Skill | Sửa bước 2, 4 đến 6, 9 đến 14 ở mục 5; viết mới `channel-find-episodes`; làm bảng ghi kết quả | Mỗi skill chạy thử được trên một đoạn ngắn. **Xong 27/12/2026** phần script; phần Claude viết và chấm thử thật ở chặng 5 |
-| 4. GitHub | Lấy khung hai giai đoạn của kênh tiếng Anh, sửa cho kênh này; thêm workflow tìm tập; thử giọng và dựng hình trên máy chủ GitHub | Chạy khô (không gọi Claude) đi hết chuỗi không lỗi. **Đạt trên máy chủ kênh 27/12/2026; trên GitHub chưa thử** |
-| 5. **Tập 1 qua workflow** | Chạy thật TP-02 từ đầu đến gói đăng. Sai bước nào sửa bước đó, chạy lại từ đúng bước đó | Có video bạn đồng ý đăng, và danh sách những gì đã sửa |
+| 4. GitHub | Lấy khung hai giai đoạn của kênh tiếng Anh, sửa cho kênh này; thêm workflow tìm tập; thử giọng và dựng hình trên máy chủ GitHub | Chạy khô (không gọi Claude) đi hết chuỗi không lỗi. **Xong 27/12/2026**, đạt cả trên GitHub |
+| 5. **Tập 1 qua workflow** | Chạy thật TP-01 từ đầu đến gói đăng. Sai bước nào sửa bước đó, chạy lại từ đúng bước đó | Có video bạn đồng ý đăng, và danh sách những gì đã sửa |
 | 6. Tập 2 trở đi | Bật lịch chạy hằng tuần | Tập 2 xong mà bạn chỉ phải duyệt lời và duyệt video |
 
 **Chuỗi hoàn chỉnh:**
@@ -162,13 +162,13 @@ máy tìm và chọn tập (hoặc bạn chọn tay)
 → bạn đăng → bạn dán 4 số → máy dùng số đó cho lần tìm tập sau
 ```
 
-Tám tập thử giữ nguyên thứ tự đã chốt. Máy tự chọn chỉ bắt đầu từ TP-10.
+Tám tập thử giữ nguyên thứ tự đã chốt. Máy tự chọn chỉ bắt đầu từ TP-09.
 
 **Giữ cho cách làm này không thành phí công:**
 
 - **Làm mỏng trước.** Mỗi bước chỉ cần đủ để tập 1 đi qua; chưa làm các trường hợp hiếm.
 - **Dễ sai nhất là kịch bản và hình,** vì chưa có tập nào làm mẫu. Hai skill này coi là bản nháp cho tới khi xong tập 1.
-- **Nghe thử vẫn chạy song song.** Đoạn mở đầu đã viết lại theo giọng trẻ. Bạn cho 3 đến 5 người nghe [đoạn mở đầu](../episodes/scenario/TP-02/nghe-thu/ghi-chu.md) trong lúc mình làm chặng 1 và 2. Kết quả cần có trước chặng 3, vì nó quyết định skill viết kịch bản theo giọng kể nào.
+- **Nghe thử vẫn chạy song song.** Đoạn mở đầu đã viết lại theo giọng trẻ. Bạn cho 3 đến 5 người nghe [đoạn mở đầu](../episodes/scenario/TP-01/nghe-thu/ghi-chu.md) trong lúc mình làm chặng 1 và 2. Kết quả cần có trước chặng 3, vì nó quyết định skill viết kịch bản theo giọng kể nào.
 
 **Học từ kênh tiếng Anh** (repo `ai_postcast_english_learning`, đã chạy thật trên GitHub với A2-03; đọc ngày 27/12/2026):
 
@@ -183,11 +183,11 @@ Tám tập thử giữ nguyên thứ tự đã chốt. Máy tự chọn chỉ b�
 - Chạy khô trên máy bạn, với Claude giả, kho git giả và tập mẫu hai phần: đi từ dòng planning tới video dài, một Short và PR, không lỗi. Thử cả các ca hỏng: hết hạn mức giữa chừng, kịch bản không qua cổng, kết quả sai, bước lỗi hai lần, bạn sửa tay lời, bạn gửi góp ý, hết tập trong hàng chờ.
 - Lệnh của các skill chạy được trong Claude Code thật (nối vào API giả).
 
-**Chưa biết, phải chạy `Thử máy chủ` trên GitHub mới rõ:**
+**Kết quả `Thử máy chủ` trên GitHub (27/12/2026, lần chạy 52058326953): đạt, 7 phút 44 giây.**
 
-- VieNeu, bước nghe lại và công cụ vẽ có chạy trên máy Linux của GitHub không.
-- Mất bao lâu. Trên máy bạn, tập mẫu dài 57 giây tốn 812 giây CPU, nên một tập 10 phút khoảng 2 giờ rưỡi CPU. Máy GitHub cho repo riêng tư ít nhân hơn nhiều, mình đoán 2 đến 4 giờ mỗi tập. Giới hạn một lần chạy là 6 giờ.
-- Nếu máy GitHub không chạy nổi, giai đoạn 2 chạy được trên máy bạn bằng đúng lệnh đó; giai đoạn 1 vẫn ở GitHub.
+- Giọng VieNeu, bước nghe lại, công cụ vẽ, ghép video và Short đều chạy được trên máy GitHub. Lần chạy trước đó hỏng vì bước cài bỏ sót file vẽ `toon.js`, đã sửa.
+- Tập mẫu 59 giây: giọng 123 giây, dựng 111 giây, video dài 25 giây, một Short 60 giây. Suy ra một tập 10 phút khoảng 1 giờ, chưa đo thật. Giới hạn một lần chạy là 6 giờ.
+- **Chưa thử trên GitHub:** gọi Claude thật, cất file lên R2, đẩy nhánh và mở PR. Chặng 5 sẽ thử các phần này.
 
 Hạn mức Claude cho một tập chỉ biết khi chạy thật ở chặng 5.
 

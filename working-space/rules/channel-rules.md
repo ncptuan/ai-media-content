@@ -150,7 +150,7 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 
 ## R10. Hình và kỹ thuật
 
-1. Kiểu hình theo [khung thử 2](../episodes/scenario/TP-02/hinh-thu/khung-thu-2.jpg): nền giấy, nét mực đậm, màu nhạt, chữ viết tay.
+1. Kiểu hình theo [khung thử 2](../episodes/scenario/TP-01/hinh-thu/khung-thu-2.jpg): nền giấy, nét mực đậm, màu nhạt, chữ viết tay.
 2. Video chính 1920×1080, 30 fps. Shorts 1080×1920, dựng lại bố cục cho khung dọc, không cắt hai bên khung ngang. Âm lượng −14 LUFS, true peak ≤ −1 dB. Nhạc và tiếng động nhỏ hơn giọng.
 3. Font phải đủ dấu tiếng Việt (đang dùng Patrick Hand).
 4. Dựng lại lần hai phải ra đúng hình lần một: không dùng ngẫu nhiên không cố định.

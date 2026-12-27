@@ -20,10 +20,10 @@ Còn PR `auto/...` chưa merge thì lịch không mở tập mới.
 ## Chạy trên máy
 
 ```sh
-python3 working-space/tools/auto/stage1.py --dry-run --no-remote --tap TP-02      # trên một bản clone sạch
-python3 working-space/tools/auto/stage2.py make TP-02 --thu                      # sau lệnh trên: giọng và video thật của tập mẫu
-python3 working-space/tools/auto/stage2.py get TP-02                             # tải video từ R2
-python3 working-space/tools/auto/run_step.py write TP-02                         # xem lời giao việc của một bước
+python3 working-space/tools/auto/stage1.py --dry-run --no-remote --tap TP-01      # trên một bản clone sạch
+python3 working-space/tools/auto/stage2.py make TP-01 --thu                      # sau lệnh trên: giọng và video thật của tập mẫu
+python3 working-space/tools/auto/stage2.py get TP-01                             # tải video từ R2
+python3 working-space/tools/auto/run_step.py write TP-01                         # xem lời giao việc của một bước
 ```
 
 `stage1.py` đổi nhánh và trả lại file ngoài phạm vi, nên nó từ chối chạy khi thư mục còn thay đổi chưa commit.

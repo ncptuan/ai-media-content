@@ -1,4 +1,4 @@
-# TP-02 research (chạy thử)
+# TP-01 research (chạy thử)
 ## Chi tiết
 | id | chi tiết | nhãn | chỗ trong nguồn | trích ngắn | dùng được gì |
 |---|---|---|---|---|---|

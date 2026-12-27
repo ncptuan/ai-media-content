@@ -1,6 +1,6 @@
 ---
 name: channel-publish-pack
-description: Làm gói đăng YouTube của một tập, gồm tiêu đề, mô tả, ảnh bìa vẽ tay, tiêu đề Shorts. Dùng khi chủ kênh gửi mã tập như 'TP-02' và nói 'chuẩn bị đăng', 'làm ảnh bìa', 'viết tiêu đề và mô tả', 'gói đăng'. Không dựng video. Không bao giờ tự đăng.
+description: Làm gói đăng YouTube của một tập, gồm tiêu đề, mô tả, ảnh bìa vẽ tay, tiêu đề Shorts. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'chuẩn bị đăng', 'làm ảnh bìa', 'viết tiêu đề và mô tả', 'gói đăng'. Không dựng video. Không bao giờ tự đăng.
 ---
 
 # Gói đăng

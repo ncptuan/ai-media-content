@@ -7,7 +7,7 @@ Từ giọng đã đọc và một file cảnh, dựng ra video ngang 1920x1080 
 Chạy từ `working-space/`:
 
 ```sh
-D=episodes/scenario/TP-02/doan-mau
+D=episodes/scenario/TP-01/doan-mau
 python3 tools/render/toon/dung.py $D anh                          # bảng ảnh kiểm, 2 giây một ảnh
 python3 tools/render/toon/dung.py $D anh 7.4 22.9 --doc           # ảnh tại giây chỉ định, khung dọc
 python3 tools/render/toon/dung.py $D video                        # video ngang có tiếng

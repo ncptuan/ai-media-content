@@ -1,6 +1,6 @@
 # Nguồn và giấy phép
 
-Áp dụng cho các tập kể chuyện hài (TP-02 trở đi).
+Áp dụng cho các tập kể chuyện hài (TP-01 trở đi).
 
 | Thứ dùng | Nguồn | Giấy phép |
 |---|---|---|

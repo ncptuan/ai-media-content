@@ -1,6 +1,6 @@
 ---
 name: channel-publish-short-video
-description: Cắt 2 đến 3 khúc buồn cười của một tập thành Shorts dọc, hình xếp lại cho khung dọc. Dùng khi chủ kênh gửi mã tập như 'TP-02' và nói 'làm Shorts', 'xuất short', 'cắt video dọc'. Không ghép video dài (dùng channel-publish-long-video).
+description: Cắt 2 đến 3 khúc buồn cười của một tập thành Shorts dọc, hình xếp lại cho khung dọc. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'làm Shorts', 'xuất short', 'cắt video dọc'. Không ghép video dài (dùng channel-publish-long-video).
 ---
 
 # Làm Shorts

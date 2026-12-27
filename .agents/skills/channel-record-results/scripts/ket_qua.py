@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ghi và chấm số liệu YouTube Studio của từng tập.
 
-  ket_qua.py ghi TP-02 --dang 2027-01-10 --do 2027-01-24 --hien-thi 21000 --bam 4.1 --xem 6200 --giu 38 [--ghi-chu "..."]
+  ket_qua.py ghi TP-01 --dang 2027-01-10 --do 2027-01-24 --hien-thi 21000 --bam 4.1 --xem 6200 --giu 38 [--ghi-chu "..."]
   ket_qua.py cham        chấm theo mốc của kế hoạch, mục 3
 Bảng: working-space/channel_planning/ket_qua.md. Ghi lại cùng tập thì thay dòng cũ.
 """

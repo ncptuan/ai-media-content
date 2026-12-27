@@ -1,6 +1,6 @@
 ---
 name: channel-evidence-review
-description: 'KHÔNG DÙNG cho kênh kể chuyện hài (TP-02 trở đi): hình đều tự vẽ. Chỉ giữ để tra cách kiểm ảnh bằng chứng của kênh cũ. Chạy khi chủ kênh gọi đúng tên skill này.'
+description: 'KHÔNG DÙNG cho kênh kể chuyện hài (TP-01 trở đi): hình đều tự vẽ. Chỉ giữ để tra cách kiểm ảnh bằng chứng của kênh cũ. Chạy khi chủ kênh gọi đúng tên skill này.'
 ---
 
 # Evidence review

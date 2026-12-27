@@ -35,15 +35,15 @@ jobs:
         run: uv run --no-project --with pytest,pyyaml,numpy,scipy,soundfile python -m pytest -q tests
       - name: Chạy khô giai đoạn 1
         if: ${{ !cancelled() }}   # một bước hỏng thì vẫn chạy tiếp, để một lần chạy thấy hết lỗi
-        run: python3 -B working-space/tools/auto/stage1.py --dry-run --no-remote --tap TP-02
+        run: python3 -B working-space/tools/auto/stage1.py --dry-run --no-remote --tap TP-01
       - name: Chạy giai đoạn 2 với giọng và video thật
         run: |
-          python3 -B working-space/tools/auto/stage2.py make TP-02 --thu
-          python3 -B working-space/tools/auto/stage2.py finish TP-02 --thu --no-remote
+          python3 -B working-space/tools/auto/stage2.py make TP-01 --thu
+          python3 -B working-space/tools/auto/stage2.py finish TP-01 --thu --no-remote
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: video-thu
-          path: working-space/publish/media/TP-02/**/*.mp4
+          path: working-space/publish/media/TP-01/**/*.mp4
           retention-days: 7
           if-no-files-found: ignore
