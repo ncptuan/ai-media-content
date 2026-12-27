@@ -273,3 +273,15 @@
 - Vấn đề: Tuyết, vợ ông thợ may và vợ ông phán cùng một kiểu tóc, chỉ khác màu áo.
   Phương án: (a) giữ nguyên; (b) đổi tóc hai người vợ, giữ Tuyết.
   Chọn (b): búi trên đỉnh đầu và tóc tết. Lý do: R4.1; Tuyết xuất hiện nhiều và có trong Shorts.
+
+## 27/12/2026, gói đăng trước khi dựng (chạy tự động)
+
+- Vấn đề: chọn tiêu đề video dài.
+  Phương án: (a) "Xuân Tóc Đỏ thua trận mà được hô vạn tuế"; (b) "Từ nhặt banh lên vĩ nhân: đường leo rank của Xuân Tóc Đỏ"; (c) "Số Đỏ: Xuân Tóc Đỏ leo rank kiểu gì mà ảo vậy?".
+  Chọn (a). Lý do: nêu điều vô lý có thật, có tên nhân vật, không lộ đáp án; (b), (c) để dự phòng.
+- Vấn đề: ảnh bìa.
+  Phương án: (a) mặt Xuân đắc ý, bảng tỉ số 7–9, chữ "vĩ nhân?!"; (b) Xuân với huy chương.
+  Chọn (a). Lý do: nhìn là thấy đã thua, chữ không lặp tiêu đề; huy chương trong truyện mới là tin báo.
+- Vấn đề: tiêu đề khúc Shorts trận đấu.
+  Phương án: (a) nhắc lệnh phải thua; (b) nhắc chữ "mi".
+  Chọn (b). Lý do: không lộ đáp án của câu hỏi lớn ngay ở tiêu đề.

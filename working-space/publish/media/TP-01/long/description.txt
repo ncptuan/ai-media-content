@@ -1,0 +1,22 @@
+Xuân Tóc Đỏ thua một trận quần vợt, bị la ó, vậy mà một lúc sau vẫn đám đông ấy hô "sự đại bại vạn tuế". Vì sao thua một trận mà thành vĩ nhân?
+
+Đường leo rank của một thằng nhặt banh trong truyện Số Đỏ, kể lại như đang buôn chuyện. Phần đùa là của người kể, không phải của tác giả.
+
+[MỐC CHƯƠNG]
+
+Truyện gốc: Số Đỏ, Vũ Trọng Phụng
+Bản đã đọc (bản số hoá, ghi theo bản Nhã Nam 2003): https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/2/530/UserFiles/SachMoi.Net-so-do-vu-trong-phung.pdf
+Chương 1 đọc thêm: https://isach.info/story.php?story=so_do__vu_trong_phung&chapter=0001
+
+Mua sách: [BẠN ĐIỀN LINK]
+Kênh có thể nhận hoa hồng khi bạn mua qua link này.
+
+Giọng đọc tạo bằng máy (VieNeu-TTS)
+
+Công cụ và font:
+- Mã vẽ và xuất video: Lemo-Opuscar (MIT) https://github.com/lemomo-ai/lemo-opuscar
+- Giọng đọc: VieNeu-TTS, bản v3 Turbo (Apache-2.0, theo tác giả ghi) https://github.com/pnnbao97/VieNeu-TTS
+- Font: Patrick Hand (SIL OFL 1.1) https://fonts.google.com/specimen/Patrick+Hand
+- Nhạc nền tự tổng hợp; tiếng động tự tổng hợp, một phần dùng mã của Lemo-Opuscar (MIT)
+
+#SoDo #XuanTocDo #VuTrongPhung #KeChuyen #DartMedia
