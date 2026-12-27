@@ -300,3 +300,12 @@
 - Vấn đề: ý cuối mới thêm ở câu 23 ("một hào tiền bói thì đã nằm bên ông thầy") chưa có hình.
   Phương án: (a) giữ cảnh hai tờ giấy tới hết; (b) thêm một cảnh ngắn: đồng xu nằm cạnh ông thầy số.
   Chọn (b). Lý do: phần 2 mở bằng việc đòi lại tiền bói, người xem cần thấy đồng tiền đang ở đâu. Chữ đen vì theo truyện.
+
+## 27/12/2026, rà lại chia cảnh phần 2 cả hai khung (chạy tự động)
+
+- Vấn đề: câu cuối mới ("việc bà Phó vừa hứa là việc gì thì chưa ai hay") chưa có hình riêng.
+  Phương án: (a) giữ cảnh cổng bóp; (b) thêm cảnh trên phố, bà Phó và Xuân, tờ giấy "VIỆC LÀM ? ? ?".
+  Chọn (b). Lý do: câu treo cuối phần cần hình mới (R6.5, R12.6); tờ giấy chỉ là dấu hỏi, không thêm tình tiết.
+- Vấn đề: vài chữ đỏ ở cuối câu bị chuyển cảnh trước khi kịp đọc.
+  Phương án: (a) cho chữ hiện sớm hơn; (b) cho cảnh sau vào giữa câu kế tiếp.
+  Chọn (b) cho cảnh phòng giam, luật sư và câu cuối. Lý do: chữ hiện sớm thì lộ câu cười (R6.7).
