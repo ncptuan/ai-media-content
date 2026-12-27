@@ -125,3 +125,26 @@
 - **Phương án:** (a) để vậy; (b) cắt thêm 32 tiếng.
 - **Chọn:** (a).
 - **Lý do:** vượt khoảng 1%. Cắt thêm phải bỏ câu chưa bị góp ý, dễ làm mất chỗ cài hoặc chỗ cười. Chủ kênh xem khi duyệt.
+
+## 27/12/2026 – Áp review vòng 2
+
+### 18. Cụ bà van quan đốc cứu cụ tổ (thay phần liên quan của mục 15)
+
+- **Vấn đề:** bài đối chiếu vòng 2 đã đọc ch.14 và xác nhận cụ bà kêu van Xuân, nên câu "Chắc lúc ấy..." là nói việc có trong truyện như đoán. Research c074 chưa ghi ý này.
+- **Phương án:** (a) giữ câu đoán; (b) viết thành việc trong truyện, căn cứ bài đối chiếu; (c) bỏ câu.
+- **Chọn:** (b).
+- **Lý do:** bài đối chiếu được ưu tiên và đã mở bản gốc; bỏ câu thì việc Xuân thú thật không có nguyên cớ. Phiên này không tự đọc lại ch.14. Research c074 nên bổ sung.
+
+### 19. Vài chỗ viết khác câu "Thay:" của người nghe
+
+- **Bộ Ngây thơ:** không dùng "tang thì tang" để không đùa trên đám tang (R7); viết "vẫn còn ngây thơ, đúng như tên bộ đồ".
+- **Giải quần vợt:** đặt ở câu đón hai vua để không chen ngang câu đùa về ông bầu; không nói giải mở riêng để đón vua vì research không ghi.
+- **Diễn văn:** bỏ chữ "cho người" vì nghe không rõ là ai; dùng "Ta phải tránh cho mi nạn chiến tranh" theo c138.
+- **Tự điển:** thêm câu "từng chê nó hạ lưu, giờ lại xin nó từ vựng", không đọc câu chửi.
+
+### 20. Độ dài sau vòng 2
+
+- **Vấn đề:** 2.783 tiếng, khoảng 12,3 phút, vượt mức thường 2.700 khoảng 3% (R12.1).
+- **Phương án:** (a) để vậy; (b) cắt khoảng 80 tiếng.
+- **Chọn:** (a).
+- **Lý do:** phần thêm là giải nghĩa và sửa lỗi đã nêu; cắt câu chưa bị góp ý dễ mất chỗ cài. Chủ kênh xem khi duyệt.

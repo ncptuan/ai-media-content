@@ -20,4 +20,5 @@
 | 14.1 | theo truyện + đùa thêm | c054 | đùa: cấp bằng mồm |
 | 14.2 | theo truyện | c054 |  |
 | 15.1 | theo truyện | c137 |  |
+| 15.2 | theo truyện | c137 |  |
 | 16.1 | theo truyện | c137 |  |

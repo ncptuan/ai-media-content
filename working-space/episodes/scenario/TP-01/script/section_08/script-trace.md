@@ -15,6 +15,7 @@
 | 9.1 | theo truyện | c120 |  |
 | 10.1 | theo truyện | c138 |  |
 | 10.2 | theo truyện | c138 |  |
+| 10.3 | theo truyện | c138 |  |
 | 11.1 | theo truyện | c121 |  |
 | 12.1 | theo truyện | c122 |  |
 | 13.1 | theo truyện | c123 |  |
@@ -25,6 +26,7 @@
 | 16.2 | theo truyện | c127 |  |
 | 17.1 | theo truyện | c129 |  |
 | 18.1 | chuyển | c129 |  |
+| 18.2 | theo truyện + đùa thêm | c129 | đùa: hạ lưu thành từ vựng (lời chê "hạ lưu" ở phần 5) |
 | 19.1 | theo truyện | c130 |  |
 | 19.2 | theo truyện + đùa thêm | c130, c013 | đùa: một hào |
 | 20.1 | theo truyện | c131 |  |

@@ -6,7 +6,7 @@
 | 3.1 | theo truyện | c073 |  |
 | 3.2 | theo truyện | c073 |  |
 | 4.1 | theo truyện | c074 |  |
-| 5.1 | đùa thêm |  | đoán, đã báo "chắc", không phải câu đùa |
+| 5.1 | theo truyện | c074 | cụ bà van Xuân cứu: theo doi-chieu.md (ch.14), dòng research chưa ghi |
 | 5.2 | theo truyện | c074 |  |
 | 6.1 | theo truyện | c074, c075 |  |
 | 7.1 | chuyển |  |  |

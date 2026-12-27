@@ -2,8 +2,7 @@
 |---|---|---|---|
 | 1.1 | theo truyện | c057 |  |
 | 2.1 | theo truyện | c046, c057 |  |
-| 3.1 | theo truyện | c058 |  |
-| 3.2 | theo truyện | c058 |  |
+| 3.1 | theo truyện | c058 | khách sạn của ông chủ từng thuê Xuân thổi loa |
 | 4.1 | theo truyện | c061 |  |
 | 5.1 | theo truyện + đùa thêm | c061 | đùa: dẫn vào |
 | 5.2 | theo truyện | c061 |  |
@@ -20,3 +19,4 @@
 | 15.1 | theo truyện | c068 |  |
 | 16.1 | theo truyện | c128 |  |
 | 17.1 | theo truyện | c070 |  |
+| 17.2 | theo truyện + đùa thêm | c035 | đùa: đặt chức giám đốc cạnh việc phủi bụi |

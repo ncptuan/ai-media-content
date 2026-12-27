@@ -70,6 +70,10 @@
    "dat": false,
    "gay": 1,
    "cung": 12
+  },
+  "apply-2": {
+   "turns": 28,
+   "secs": 105
   }
  },
  "failed": {},
