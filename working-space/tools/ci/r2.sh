@@ -3,7 +3,7 @@
 #
 # Khoá: đọc từ biến môi trường R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET.
 #   Trên runner: workflow truyền từ GitHub Secrets.
-#   Trên máy: tự nạp file ~/.config/dart-media/r2.env nếu có (đổi đường dẫn bằng R2_ENV_FILE).
+#   Trên máy: tự nạp file ~/.config/ai-media-content/r2.env nếu có (đổi đường dẫn bằng R2_ENV_FILE).
 # Không dùng file cấu hình rclone, không in khoá ra màn hình.
 #
 # Dùng:
@@ -19,7 +19,7 @@
 #   sh r2.sh exists <đường_dẫn_trên_R2>   mã 0 có, 1 không có, 2 lỗi
 set -eu
 
-ENV_FILE=${R2_ENV_FILE:-$HOME/.config/dart-media/r2.env}
+ENV_FILE=${R2_ENV_FILE:-$HOME/.config/ai-media-content/r2.env}
 if [ -z "${R2_ACCOUNT_ID:-}" ] && [ -f "$ENV_FILE" ]; then set -a; . "$ENV_FILE"; set +a; fi
 for v in R2_ACCOUNT_ID R2_ACCESS_KEY_ID R2_SECRET_ACCESS_KEY R2_BUCKET; do
   eval "val=\${$v:-}"
