@@ -57,3 +57,31 @@
 - **Vấn đề:** bản số hoá có lỗi gõ, chưa đối chiếu bản in.
 - **Phương án:** (a) không trích câu nào; (b) trích ngắn vài câu, dò lại với bản PDF ở bước viết.
 - **Chọn:** (b). Việc đối chiếu với bản in giấy vẫn chưa làm.
+
+## 27/12/2026 – Duyệt dàn ý
+
+### 9. Bài diễn văn mượn chuyện chiến tranh và hoà bình
+
+- **Vấn đề:** đáp án của tập nằm ở bài diễn văn, mà nội dung của nó là chính trị (R1.6 không làm chính trị).
+- **Phương án:** (a) chỉ nói Xuân diễn thuyết giỏi, không nói nói gì; (b) kể một ý chính "thua là hy sinh để giữ hoà bình", nói là "trong truyện", không đùa về chiến tranh, không nhắc Hội Quốc liên hay nước Pháp.
+- **Chọn:** (b).
+- **Lý do:** (a) thì người nghe không hiểu vì sao đám đông đổi phe. Đây là việc trong tiểu thuyết, không phải bàn chính trị đời nay.
+
+### 10. Hai chỗ nói tới "trinh" (c099, c131)
+
+- **Phương án:** (a) bỏ cả hai; (b) giữ, nói lại bằng chữ "đoan chính" và "chung thủy"; (c) trích nguyên văn.
+- **Chọn:** (b).
+- **Lý do:** cả hai đều trả một chỗ cài. Tuyết 18 tuổi nên không trích.
+
+### 11. Bỏ bớt chỗ cười trùng kiểu (c064, c101)
+
+- **Phương án:** (a) giữ hết 5 lần "học lỏm rồi đem nói"; (b) giữ 3 lần (c036, c045, c061), bỏ diễn văn tiệc khánh thành và màn mắng tình địch bằng bài học lỏm.
+- **Chọn:** (b).
+- **Lý do:** R7 đặt mức 3 lần một kiểu đùa. Phần 5 và 7 cũng đang chật.
+
+### 12. Đọc lại bản gốc
+
+- **Vấn đề:** cần kiểm bài diễn văn, chương 6 và chương 14. Lệnh tải PDF bằng shell bị từ chối.
+- **Phương án:** (a) dừng, chỉ dùng research đang có; (b) đọc cùng địa chỉ đó bằng công cụ đọc web.
+- **Chọn:** (b). Không chạy lại lệnh bị từ chối.
+- **Lý do:** đúng nguồn research đã dùng, chỉ đọc. Nếu chủ kênh không muốn tải file này thì xem lại c138 đến c141.
