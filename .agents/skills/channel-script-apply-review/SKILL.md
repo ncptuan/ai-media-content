@@ -5,7 +5,7 @@ description: Áp góp ý trong evaluation/ hoặc của chủ kênh vào kịch 
 
 # Áp góp ý
 
-Đọc R2, R7, R12 trong `working-space/rules/channel-rules.md`, `evaluation/nguoi-nghe.md` và `evaluation/doi-chieu.md` của tập (và ý kiến chủ kênh nếu có). Chỉ sửa `script.vi.txt`, `script-trace.md`, `shorts.json` và `working-space/tools/voice/pronounce.json`.
+Đọc R2, R7, R12 trong `working-space/rules/channel-rules.md`, `evaluation/nguoi-nghe.md` và `evaluation/doi-chieu.md` của tập (và ý kiến chủ kênh nếu có). Chỉ sửa `script.vi.txt`, `script-trace.md` và `working-space/tools/voice/pronounce.json`.
 
 ## Thứ tự ưu tiên khi góp ý đụng nhau
 
@@ -18,7 +18,7 @@ Chủ kênh, rồi `doi-chieu.md`, rồi `nguoi-nghe.md`. Không bỏ một câu
 - Tìm chỗ sửa bằng câu trích, không bằng số dòng.
 - Đọc lại hai câu trước và hai câu sau: câu đùa còn có câu dẫn không, đại từ còn trỏ đúng người không.
 - Đừng làm phẳng: sửa cho an toàn mà mất chỗ cười thì tìm cách khác. Cắt cả câu thường tốt hơn thêm lời rào.
-- Câu nào đổi thì cập nhật dòng tương ứng trong `script-trace.md`. Thêm hay bớt câu thì soát lại số câu trong `shorts.json`.
+- Câu nào đổi thì cập nhật dòng tương ứng trong `script-trace.md`.
 - Góp ý cần chi tiết research không có: không tự thêm, ghi vào danh sách thiếu.
 
 ## Kiểm và qua cổng

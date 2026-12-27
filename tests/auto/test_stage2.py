@@ -48,7 +48,7 @@ def test_vi_sao_chua_duoc_dung(tap):
 
 
 def test_bao_cao_noi_ro_cho_hong_va_cho_can_nghe(tap):
-    note = {"voice": {"02": {"doubt": "5 (dân)"}}, "times": {"giọng": 9}, "long": "9.1 phút", "shorts": ["short_01: a"]}
+    note = {"voice": {"02": {"doubt": "5 (dân)"}}, "times": {"giọng": 9}, "long": "9.1 phút", "tiktok": ["phan_01: a"]}
     ten, than = stage2.report("TP-01", "Xuân", note, {"long": "https://x"}, "auto/TP-01-video", False)
     assert ten.startswith("[NGHE KỸ]") and "phần 2, dòng 5 (dân)" in than and "https://x" in than
     ten, than = stage2.report("TP-01", "Xuân", note | {"broken": "kiểm hình: section_01"}, {}, "b", False)

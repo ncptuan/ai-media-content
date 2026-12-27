@@ -233,7 +233,7 @@ class Episode(Runner):
 
     def pack(self) -> None:
         done = self.state["done"]
-        words = self.digest(*[s / "script.vi.txt" for s in checks.sections(self.root, self.id)], self.tap / "shorts.json")
+        words = self.digest(*[s / "script.vi.txt" for s in checks.sections(self.root, self.id)])
         if "pack" in done and done["pack"].get("loi") != words:
             done.pop("pack")
         self.do("pack", "pack", note=self.state.get("notes", {}).get("goi-dang", ""))

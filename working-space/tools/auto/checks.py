@@ -129,21 +129,18 @@ def scenes(root, ident, part="", thu=False):
     json.loads((s / "am.json").read_text(encoding="utf-8"))
     dung = root / "working-space/tools/render/toon/dung.py"
     tool(root, dung, s, "kiem")
-    f = tap(root, ident) / "shorts.json"
-    for k in json.loads(f.read_text(encoding="utf-8")) if f.is_file() else []:
-        if k["phan"] == s.name:
-            tool(root, dung, s, "kiem", "--doc", "--tu", *cut(root, s, k))
+    tool(root, dung, s, "kiem", "--doc", "--phan", banner(root, ident, s))   # bản TikTok dựng trọn phần
 
 
-def cut(root: Path, s: Path, k: dict) -> tuple[str, str, str]:
-    """Giây đầu và giây cuối của một khúc Shorts, tính như build_shorts.py."""
-    sys.path[:0] = [str(skill(root, "channel-publish-short-video", "")), str(root / "working-space/tools/render/toon")]
+def banner(root: Path, ident: str, s: Path) -> str:
+    """Chữ trên cùng của bản dọc, tính như build_tiktok.py."""
+    before = list(sys.path)
+    sys.path.insert(0, str(skill(root, "channel-publish-tiktok", "")))
     try:
-        from build_shorts import du_lieu, khuc
-        a, b = khuc(du_lieu(s), k["tu_cau"], k["den_cau"])
+        from build_tiktok import nhan_phan
+        return nhan_phan(tap(root, ident), s)
     finally:
-        del sys.path[:2]
-    return str(a), "--den", str(b)
+        sys.path[:] = before
 
 
 def scenes_review(root, ident, part="", thu=False):

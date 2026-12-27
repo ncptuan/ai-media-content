@@ -11,7 +11,7 @@ D=episodes/scenario/TP-01/doan-mau
 python3 tools/render/toon/dung.py $D anh                          # bảng ảnh kiểm, 2 giây một ảnh
 python3 tools/render/toon/dung.py $D anh 7.4 22.9 --doc           # ảnh tại giây chỉ định, khung dọc
 python3 tools/render/toon/dung.py $D video                        # video ngang có tiếng
-python3 tools/render/toon/dung.py $D video --doc --tu 8.2 --den 15.4   # cắt một khúc làm Shorts
+python3 tools/render/toon/dung.py $D video --doc --tu 8.2 --den 15.4   # dựng riêng một khúc
 ```
 
 Kết quả nằm trong `<đoạn>/build/`, không commit. Xem bảng ảnh trước khi dựng video.

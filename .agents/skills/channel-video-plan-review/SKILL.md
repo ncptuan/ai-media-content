@@ -7,8 +7,8 @@ description: Duyệt và sửa phần chia cảnh của một tập bằng cách
 
 Bạn không phải người vẽ. Đọc R4, R6, R7, R9.4, R10 trong `working-space/rules/channel-rules.md`, `plan.md`, `canh.js`, `am.json`, `script.vi.txt`, `script-trace.md`, rồi **nhìn hình trước khi đọc giải thích**.
 
-1. `python3 working-space/tools/render/toon/dung.py <section> kiem`, và thêm `--doc` cho khúc Shorts.
-2. `... dung.py <section> anh`, mở bảng ảnh. Chỗ nghi thì xuất đúng giây đó và mở ảnh to: `... anh 7.4 22.9`.
+1. `python3 working-space/tools/render/toon/dung.py <section> kiem`, rồi chạy lại với `--doc --phan "Phần N/M"` cho bản TikTok.
+2. `... dung.py <section> anh` và `anh --doc --phan "Phần N/M"`, mở cả hai bảng ảnh. Chỗ nghi thì xuất đúng giây đó và mở ảnh to: `... anh 7.4 22.9`.
 
 ## Tìm gì
 

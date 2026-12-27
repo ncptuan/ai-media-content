@@ -39,6 +39,8 @@ python3 .agents/skills/channel-video-render/scripts/render_tap.py <thư mục t�
 
 Phần không đổi thì được bỏ qua. Một phút video mất khoảng hơn một phút để dựng trên máy chủ kênh.
 
+Bản dọc từng phần cho TikTok do `channel-publish-tiktok` dựng.
+
 ## 4. Xem lại
 
 Với mỗi phần, mở một khung ở 1 giây đầu, giữa, và cuối của **video đã dựng** (`ffmpeg -ss <giây> -i video-ngang.mp4 -frames:v 1 <ảnh>`). Khung cuối không được đang viết dở chữ. Bạn không nghe được, nên nói rõ với chủ kênh là phần tiếng chưa ai nghe: họ cần nghe các dòng giọng bị báo lệch và chỗ nhạc tắt trước câu cười.

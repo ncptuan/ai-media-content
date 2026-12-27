@@ -4,12 +4,13 @@
   dung.py <đoạn> kiem [--doc]             máy kiểm chữ: quá dài, quá nhỏ, tràn khung, đè nhau, hình đứng im
   dung.py <đoạn> anh [giây ...] [--doc]   ảnh kiểm (không ghi giây: 2 giây một ảnh, kèm bảng ảnh)
   dung.py <đoạn> video [--doc]            video hoàn chỉnh có tiếng
-  dung.py <đoạn> video --doc --tu 8.2 --den 23.6   cắt một khúc làm Shorts dọc
+  dung.py <đoạn> video --doc --tu 8.2 --den 23.6   dựng riêng một khúc
   dung.py <thư mục có bia.js> bia         ảnh bìa 1280x720 (bia.jpg)
 Đoạn = thư mục có canh.js, words.json, voice.mp3, voice-parts/timing.json; am.json nếu có nhạc và tiếng động.
 Chưa thu giọng thì kiem và anh vẫn chạy được từ script.vi.txt, với mốc giờ ước lượng.
 Hình dùng chung cả tập để ở <tập>/hinh/*.js. Kết quả nằm trong <đoạn>/build/ (không commit). Thư viện: LEMO_DIR, mặc định ~/lemo-opuscar.
 """
+from urllib.parse import quote
 import argparse, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 
@@ -77,7 +78,7 @@ def loi_hinh(k: dict) -> tuple[list[str], list[str]]:
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("doan", type=Path); p.add_argument("viec", choices=["kiem", "anh", "video", "bia"]); p.add_argument("giay", nargs="*")
-    p.add_argument("--doc", action="store_true", help="khung dọc 1080x1920 cho Shorts")
+    p.add_argument("--doc", action="store_true", help="khung dọc 1080x1920 cho TikTok"); p.add_argument("--phan", default="", help="chữ trên cùng của khung dọc, ví dụ 'Phần 3/8'")
     p.add_argument("--tu", type=float, default=0, help="cắt khúc: từ giây"); p.add_argument("--den", type=float, default=0, help="cắt khúc: tới giây")
     p.add_argument("--workers", default="3")
     a = p.parse_args()
@@ -109,7 +110,7 @@ def main():
         print("Chưa có giọng: mốc giờ là ước lượng", file=sys.stderr)
     if khuc and not 0 <= a.tu < (a.den or d["dai"]) <= d["dai"]:
         sys.exit(f"Khúc cắt phải nằm trong 0 tới {d['dai']} giây")
-    qs = "&".join((["doc=1"] if a.doc else []) + ([f"tu={a.tu}", f"den={a.den or d['dai']}"] if khuc else [])); q = ["--q", qs] if qs else []
+    qs = "&".join((["doc=1"] if a.doc else []) + ([f"phan={quote(a.phan)}"] if a.doc and a.phan else []) + ([f"tu={a.tu}", f"den={a.den or d['dai']}"] if khuc else [])); q = ["--q", qs] if qs else []
     if a.viec == "kiem":
         r = subprocess.run(["node", str(DAY / "kiem.mjs"), str(trang), co, qs], capture_output=True, text=True, env={**os.environ, "LEMO_DIR": str(LEMO)})
         dong = next((x for x in r.stdout.splitlines() if x.startswith("KIEM ")), None)

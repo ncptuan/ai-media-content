@@ -1,6 +1,6 @@
 # Luật kênh Dart Media: kể lại chuyện ai cũng biết, giọng hài
 
-> **Phiên bản 2.0.0, chủ kênh duyệt ngày 27/12/2026.** Thay luật kênh đồng hồ (bản 1.4.0, còn trong lịch sử git).
+> **Phiên bản 2.1.0, chủ kênh duyệt ngày 27/12/2026.** Thay luật kênh đồng hồ (bản 1.4.0, còn trong lịch sử git). Bản 2.1.0: bỏ Shorts cắt khúc hay; mỗi phần đăng riêng trên TikTok, cả tập đăng YouTube (R10.2, R12.2, R12.6).
 > **Dành cho:** chủ kênh và mọi agent làm bất kỳ bước nào.
 > Số R1 đến R12 giữ như cũ vì skill và công cụ đang gọi theo số.
 
@@ -28,7 +28,7 @@
 | Kẻ xấu tự kể | Nhân vật phản diện kể lại theo ý mình | Nghe hắn chối tới đâu |
 | Vì sao | Một câu hỏi, trả lời bằng cả câu chuyện | Muốn biết đáp án |
 
-4. Link bán sách được đặt trong mô tả, chỉ với sách của chính truyện đang kể. Lời kể **KHÔNG ĐƯỢC** dừng lại để bán hàng.
+4. Link bán sách được đặt trong mô tả, chỉ với sách của chính truyện đang kể. Lời kể **KHÔNG ĐƯỢC** dừng lại để bán hàng. Caption TikTok không đặt link.
 5. **Người xem chính:** khoảng 16 đến 30 tuổi (*), quen nói kiểu trên mạng. Chủ kênh đoán ít người xem ngoài 40 tuổi; mốc 16 đến 30 là mức tạm đặt, xem lại bằng số độ tuổi trong YouTube Studio sau vài tập.
 6. **Không làm:** chính trị, tôn giáo, cõi âm và bùa chú, chữa bệnh, vụ án đang điều tra, đời tư người đang sống.
 7. **KHÔNG ĐƯỢC** đùa về vua, anh hùng, danh nhân, vị thánh Việt Nam. Đùa về nhân vật trong truyện thì được, đùa về tác giả thì không.
@@ -43,6 +43,7 @@
 4. **"Cái này mình không bịa"** chỉ nói khi chi tiết đó có thật trong bản gốc. Dùng sai một lần là mất tác dụng cả kênh.
 5. **Khung Kẻ xấu tự kể** được cho nhân vật nói lời tự nghĩ ra, với ba điều kiện:
    - Trong 30 giây đầu, lời kể nói rõ đây là phóng tác. Mô tả video cũng ghi.
+   - Người xem TikTok có thể chỉ thấy một phần, nên mỗi bản dọc có chữ "phóng tác" trên hình và trong caption.
    - Việc xảy ra vẫn đúng truyện. Chỉ lời biện hộ và cách nhìn là tự nghĩ.
    - Trước khi hết tập, người xem phải biết truyện gốc kể khác ở đâu.
 6. **Người có thật** (như Hòa Thân): sự việc theo nguồn sử. Giai thoại thì nói là giai thoại, phim thì nói là phim. **KHÔNG ĐƯỢC** đặt lời vào miệng người thật mà không báo là đùa.
@@ -142,7 +143,7 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 ## R9. Bản quyền và ghi nguồn
 
 1. Chỉ kể truyện dân gian, truyện cổ, hoặc tác giả đã mất quá 50 năm. Bản dịch cũng có bản quyền riêng: **KHÔNG ĐƯỢC** đọc nguyên văn bản dịch còn được bảo hộ, chỉ kể lại bằng lời mình.
-2. Luôn nêu tên tác giả trong lời kể và trong mô tả. Quyền bảo vệ sự toàn vẹn của tác phẩm không hết hạn, nên **KHÔNG ĐƯỢC** để người xem tưởng phần đùa là của tác giả.
+2. Luôn nêu tên tác giả trong lời kể và trong mô tả, kể cả caption của từng phần trên TikTok. Quyền bảo vệ sự toàn vẹn của tác phẩm không hết hạn, nên **KHÔNG ĐƯỢC** để người xem tưởng phần đùa là của tác giả.
 3. Trích nguyên văn thì ngắn, và chỉ khi câu gốc tự nó đã hay.
 4. **KHÔNG ĐƯỢC** vẽ giống nhân vật phim, truyện tranh, trò chơi (Loki của Marvel, Tôn Ngộ Không trong phim, Ngụy Anh Lạc). Vẽ theo mô tả trong truyện gốc.
 5. Nhạc, tiếng động, font: chỉ dùng thứ có giấy phép cho video kiếm tiền, ghi vào `CREDITS` kèm link giấy phép.
@@ -151,7 +152,7 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 ## R10. Hình và kỹ thuật
 
 1. Kiểu hình theo [khung thử 2](../episodes/scenario/TP-01/hinh-thu/khung-thu-2.jpg): nền giấy, nét mực đậm, màu nhạt, chữ viết tay.
-2. Video chính 1920×1080, 30 fps. Shorts 1080×1920, dựng lại bố cục cho khung dọc, không cắt hai bên khung ngang. Âm lượng −14 LUFS, true peak ≤ −1 dB. Nhạc và tiếng động nhỏ hơn giọng.
+2. Video YouTube 1920×1080, 30 fps, ghép đủ mọi phần. Mỗi phần thêm một bản TikTok 1080×1920 trọn phần, dựng lại bố cục cho khung dọc, không cắt hai bên khung ngang, trên cùng có chữ "Phần N/M". Âm lượng −14 LUFS, true peak ≤ −1 dB. Nhạc và tiếng động nhỏ hơn giọng.
 3. Font phải đủ dấu tiếng Việt (đang dùng Patrick Hand).
 4. Dựng lại lần hai phải ra đúng hình lần một: không dùng ngẫu nhiên không cố định.
 5. `CREDITS` liệt kê font, giọng, nhạc, mã của bên thứ ba kèm giấy phép.
@@ -179,7 +180,7 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 
 **1. Độ dài.** Một tập 8 đến 12 phút, khoảng 1.800 đến 2.700 tiếng theo tốc độ giọng đang dùng (466 tiếng trong 2 phút 5 giây). Hết chuyện thì dừng, không kéo cho đủ.
 
-**2. Bố cục.** Một tập chia 5 đến 8 phần (*), mỗi phần là một thư mục `section_NN`, dựng và sửa riêng được.
+**2. Bố cục.** Một tập chia 5 đến 8 phần (*), mỗi phần là một thư mục `section_NN`, dựng và sửa riêng được. Mỗi phần cũng là một tập nhỏ trên TikTok, dài khoảng 1 đến 2,5 phút (*).
 
 | Phần | Việc |
 |---|---|
@@ -195,7 +196,12 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 
 **5. Đừng giả định người xem nhớ truyện.** Ai cũng biết tên, ít người nhớ tình tiết. Người chưa đọc bao giờ vẫn phải theo được.
 
-**6. Shorts.** Mỗi tập có 2 đến 3 khúc 30 đến 60 giây tự đứng được: có mở, có cười, có kết, không cần xem cả tập. Đánh dấu ngay lúc viết, không đợi dựng xong mới tìm.
+**6. Mỗi phần xem riêng vẫn hiểu.** Lời dùng chung cho video YouTube và bản TikTok, nên:
+
+- Câu đầu của phần cho biết đang kể ai, đang ở đâu trên đường truyện, bằng nửa câu gắn vào việc mới. Người lướt tới phần này đầu tiên vẫn theo được; người xem liền trên YouTube không thấy lặp.
+- **KHÔNG ĐƯỢC** mở phần bằng chữ dựa hẳn vào phần trước ("Việc làm ấy", "Rồi bà ấy") mà không nói "ấy" là gì.
+- Câu cuối để lại một việc chưa xong, khiến người ta muốn nghe phần sau. Không bịa để treo (R2), không nói "theo dõi để xem phần sau".
+- Phần cuối kết theo bảng trên.
 
 **7. Không đi theo khuôn.** Hai tập liền **KHÔNG ĐƯỢC** giống nhau ở câu mở, kiểu kết và câu đùa chính. Trước khi viết, đọc kịch bản của hai tập gần nhất.
 
@@ -211,7 +217,7 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 - [ ] Lời trẻ nhưng lịch sự: không chửi thề, không hạ nhục ai
 - [ ] Nêu tên tác giả
 - [ ] Không có chữ giọng máy đọc sai
-- [ ] Đã đánh dấu 2 đến 3 khúc làm Shorts
+- [ ] Từng phần xem riêng vẫn hiểu; câu mở và câu kết đạt R12.6
 - [ ] Khác hai tập gần nhất
 
 ## Khác gì luật kênh đồng hồ
@@ -225,8 +231,8 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 | R6 ý kiến phải nói "theo mình" | Chỉ phải báo khi câu đùa dễ bị tưởng là tình tiết thật |
 | R7 hài là phụ | Hài là chính |
 | R8 giọng ElevenLabs | Giọng VieNeu |
-| R10.2 khung dọc | Khung ngang, Shorts dựng riêng |
-| R12 chương 3 đến 5 phút cho TikTok | Một tập 8 đến 12 phút cho YouTube |
+| R10.2 khung dọc | Khung ngang cho YouTube, khung dọc từng phần cho TikTok |
+| R12 chương 3 đến 5 phút cho TikTok | Phần khoảng 1 đến 2,5 phút cho TikTok, ghép thành tập 8 đến 12 phút cho YouTube |
 | R12.7 ảnh đồng hồ | Bỏ; số R12.7 nay là luật chống khuôn |
 
 Các skill đã theo luật này từ 27/12/2026. `tools/auto` cũng đã theo. Các công cụ dựng cũ (`page.html`, `build_part.py`) còn theo nghĩa cũ.

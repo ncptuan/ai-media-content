@@ -60,7 +60,6 @@ def run(root: Path, step: str, ident: str, claude: dict, transcript: Path, part:
     elif step == "outline":
         chep("tap/outline.md", tap / "outline.md")
     elif step == "write":
-        chep("tap/shorts.json", tap / "shorts.json")
         for s in sorted((MAU / "tap/script").iterdir()):
             for ten in ("script.vi.txt", "script-trace.md"):
                 chep(f"tap/script/{s.name}/{ten}", tap / f"script/{s.name}/{ten}")

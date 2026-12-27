@@ -47,6 +47,9 @@ Narrator: [wry] Đồn phạt Xuân một đồng tám. Trong túi có chín xu.
 - Số viết bằng chữ. Không dấu ngoặc kép. Lời nhân vật viết sau dấu hai chấm.
 - Tên nước ngoài: viết theo cách đọc được, hoặc giữ tên gốc và thêm vào `working-space/tools/voice/pronounce.json`. Không sửa mục đã có.
 - Phần 1: chi tiết vô lý trước, câu hỏi lớn trong 30 giây đầu, nêu tên truyện và tác giả ngay sau đó.
+- Từ phần 2: câu đầu gắn nửa câu nhắc ai, ở bước nào vào việc mới ("Xuân, thằng nhặt banh vừa được giải cứu khỏi bóp, ..."), theo `Mở lại` trong dàn ý. Đừng tóm tắt phần trước thành một đoạn.
+- Trừ phần cuối: câu cuối để một việc chưa xong, theo `Treo` trong dàn ý. Không nói "theo dõi phần sau".
+- Đọc lại từng phần như người chưa nghe phần nào: ai, đang làm gì, vì sao đáng xem.
 - Phần cuối: đáp án, trả các chi tiết đã cài, ý kiến, một câu hỏi cho người xem. Mời xem tập sau tối đa một câu.
 
 ## File nguồn: `script/section_NN/script-trace.md`
@@ -61,12 +64,8 @@ Narrator: [wry] Đồn phạt Xuân một đồng tám. Trong túi có chín xu.
 
 Mỗi câu một dòng. `loại`: `theo truyện`, `đùa thêm`, `ý kiến`, `chuyển`, ghép bằng ` + ` khi một câu có cả hai. Bước vẽ hình dựa vào đây để chọn chữ đen hay chữ đỏ.
 
-## File Shorts: `shorts.json` ở thư mục tập
-
-`[{"ten": "...", "phan": "section_02", "tu_cau": 3, "den_cau": 9, "vi_sao": "..."}]`. `tu_cau`, `den_cau` là số thứ tự câu tính từ đầu phần, đếm từ 1. Câu đầu của khúc phải hiểu được khi chưa nghe gì trước đó.
-
 ## Xong khi
 
 `python3 .agents/skills/channel-script-write/scripts/check_script.py working-space/episodes/scenario/{ID}` hết LỖI (tập chạy thử vài phần thì thêm `--thu`). Mỗi dòng XEM: sửa hoặc nói vì sao để vậy.
 
-Đủ mọi phần thì đổi Status của tập thành `✍️ có kịch bản`. Ghi `LOG.md`. Báo chủ kênh: số phần, số tiếng, các khúc Shorts, câu nào bạn thấy chưa chắc duyên. Không tự chấm bài mình: bước chấm là phiên khác (R11.1).
+Đủ mọi phần thì đổi Status của tập thành `✍️ có kịch bản`. Ghi `LOG.md`. Báo chủ kênh: số phần, số tiếng, câu mở và câu kết của từng phần, câu nào bạn thấy chưa chắc duyên. Không tự chấm bài mình: bước chấm là phiên khác (R11.1).
