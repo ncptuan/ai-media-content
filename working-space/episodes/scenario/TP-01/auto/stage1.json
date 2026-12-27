@@ -9,6 +9,10 @@
   "research-review": {
    "turns": 30,
    "secs": 182
+  },
+  "outline": {
+   "turns": 15,
+   "secs": 113
   }
  },
  "failed": {},
