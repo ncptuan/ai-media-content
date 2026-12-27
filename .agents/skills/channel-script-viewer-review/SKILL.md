@@ -20,7 +20,11 @@ Ghi ngay trong lúc đọc, theo số phần và dòng:
 
 Đọc xong, không nhìn lại, kể lại truyện trong 5 câu. Kể sai hoặc thiếu chỗ nào thì chỗ đó chưa rõ.
 
-## Lượt 2: xếp lỗi
+## Lượt 2: nghe từng phần riêng
+
+Mỗi phần còn được đăng riêng trên TikTok. Với từng phần, giả như đó là thứ duy nhất bạn thấy: câu đầu có cho biết đang kể ai, chuyện gì không; có phải biết phần trước mới hiểu không; câu cuối có khiến bạn muốn nghe tiếp không. Phải biết phần trước mới hiểu là [GÃY]; câu kết cụt, không gợi gì là [CỨNG].
+
+## Lượt 3: xếp lỗi
 
 - **[GÃY]** người nghe không hiểu chuyện gì đang xảy ra; câu hỏi lớn không có trong 30 giây đầu hoặc không được trả lời; hứa mà không trả; đùa trên nỗi khổ; hạ nhục ai đó; phải nhìn hình mới hiểu.
 - **[CỨNG]** nhạt, dài dòng, giọng báo cáo, kể tóm tắt liền ba câu, từ lóng gượng, câu đùa rơi, giải thích câu đùa, hai câu đùa liền mà truyện đứng yên.

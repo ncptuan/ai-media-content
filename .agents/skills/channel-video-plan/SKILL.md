@@ -12,7 +12,7 @@ Kết quả mỗi phần: `script/section_NN/{canh.js, am.json, plan.md}`; cả 
 - `working-space/rules/channel-rules.md`: R4, R6, R7, R9.4, R10.
 - `working-space/tools/render/toon/readme.md`, và các file `nguoi.js`, `do_vat.js`, `giay.js` cạnh nó: đó là những thứ gọi được.
 - **Mẫu đã duyệt:** `working-space/episodes/scenario/TP-01/doan-mau/{canh.js, am.json}`.
-- Kịch bản đã qua cổng, `script-trace.md` (câu nào theo truyện, câu nào đùa), `outline.md` (mục Hình cần), research (tả ngoại hình, nơi chốn), `shorts.json`.
+- Kịch bản đã qua cổng, `script-trace.md` (câu nào theo truyện, câu nào đùa), `outline.md` (mục Hình cần), research (tả ngoại hình, nơi chốn).
 
 ## Bước 1. Bảng hình của tập
 
@@ -47,7 +47,7 @@ Không tìm được thì giữ cảnh cũ và chỉ đổi nét mặt; đừng 
 - Không quá 5 giây mà hình không có gì mới. 3 giây đầu của phần phải có nhân vật hoặc tình huống.
 - Đoạn khổ: ít chuyển động, không chữ đỏ, không tiếng động vui.
 - Nhân vật không nhép miệng, không có người kể trên hình.
-- **Khung dọc:** cảnh nằm trong khúc Shorts phải có `doc: [tâm ngang, độ phóng]` và dùng `o(ngang, dọc)` để đặt chữ, đồ vật.
+- **Khung dọc:** mọi phần đều có bản TikTok trọn phần, nên **mọi cảnh** phải có `doc: [tâm ngang, độ phóng]` và dùng `o(ngang, dọc)` để đặt chữ, đồ vật. Dải trên cùng (y dưới 300) dành cho chữ "Phần N/M"; 20% phía dưới và mép phải bị TikTok che.
 
 `am.json`: `tat_nhac` cho mỗi câu cười chính và cho cả đoạn khổ; `tieng` ở chỗ có va chạm, đồ vật xuất hiện, số bật lên. Hai tiếng cách nhau ít nhất nửa giây.
 
@@ -58,7 +58,8 @@ Không tìm được thì giữ cảnh cũ và chỉ đổi nét mặt; đừng 
 ```sh
 python3 working-space/tools/render/toon/dung.py <section> kiem     # hết LỖI; mỗi XEM sửa hoặc nói vì sao
 python3 working-space/tools/render/toon/dung.py <section> anh      # mở build/bang-ngang.jpg và NHÌN
-python3 working-space/tools/render/toon/dung.py <section> kiem --doc --tu a --den b    # khúc Shorts
+python3 working-space/tools/render/toon/dung.py <section> kiem --doc --phan "Phần 3/8"  # bản TikTok, cũng hết LỖI
+python3 working-space/tools/render/toon/dung.py <section> anh --doc --phan "Phần 3/8"   # mở build/bang-doc.jpg và NHÌN
 ```
 
 Chưa có giọng thì hai lệnh này tự ước lượng mốc giờ. Khi nhìn bảng ảnh, tìm: người bị đồ vật che mặt, chân lơ lửng, tay cầm không trúng, chữ đè lên mặt, hai cảnh liền giống hệt nhau. Thấy là sửa.

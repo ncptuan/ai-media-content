@@ -18,7 +18,7 @@ Cập nhật: 27/12/2026. **Trạng thái: xong chặng 1 (luật), 2 (công c�
 | Ba khung kể | Leo hạng; Kẻ xấu tự kể; Một câu "vì sao". Không dùng một khung hai tập liền |
 | Giọng | Phạm Tuyên (VieNeu-TTS). Người kể chỉ là giọng, không có hình |
 | Hình | Như [khung thử 2](../episodes/scenario/TP-01/hinh-thu/khung-thu-2.jpg). Nhân vật không nhép miệng. Chữ đen theo truyện, chữ đỏ là đùa thêm |
-| Khung hình | Video ngang 8 đến 12 phút, kèm 2 đến 3 Shorts |
+| Khung hình | YouTube: video ngang 8 đến 12 phút, đủ mọi phần. TikTok: mỗi phần một video dọc, 1 đến 2,5 phút (chốt 27/12/2026, thay Shorts cắt khúc hay) |
 | Kiếm tiền | Link sách của truyện đang kể, trong mô tả |
 | Giọng văn | Trẻ, kiểu mạng, nhưng lịch sự. Đoạn khổ thì kể nghiêm túc |
 | Nhạc nền | Có, để nhỏ, tắt hẳn ngay trước câu cười. Nhạc phải có giấy phép rõ |
@@ -132,7 +132,7 @@ Mốc 14/20 là mình đặt, chưa có số nào kiểm chứng. Vì vậy bạ
 | 10 | Vẽ và dựng | [công cụ dựng](../tools/render/toon/readme.md), `channel-video-render` | ✅ sửa xong | Mỗi tập vẫn phải vẽ thêm nhân vật và bối cảnh riêng |
 | 11 | Nhạc và tiếng động | `am_thanh.py` trong công cụ dựng | 🔧 | Đã có nhạc và 9 tiếng động tự tổng hợp, nhạc tắt trước câu cười. Mới có một điệu, cả tập dài sẽ cần thêm |
 | 12 | Video dài | `channel-publish-long-video` | ✅ sửa xong | Ghép thử hai phần, đúng độ dài và âm lượng |
-| 13 | Shorts | `channel-publish-short-video` | ✅ sửa xong | Khúc cắt chọn từ lúc viết kịch bản |
+| 13 | Bản TikTok | `channel-publish-tiktok` | ✅ sửa xong | Mỗi phần một video dọc, không còn chọn khúc cắt |
 | 14 | Tiêu đề, mô tả, ảnh bìa | `channel-publish-pack` | ✅ sửa xong | Ảnh bìa vẽ bằng nhân vật của tập. Link sách bạn điền |
 | 15 | Đăng | Không có | Làm tay | Bạn bấm đăng. Nên giữ như vậy |
 | 16 | Đo kết quả | `channel-record-results` | ✅ mới | Bạn dán 4 số, máy ghi bảng và chấm theo mục 3 |
@@ -158,7 +158,7 @@ Mốc 14/20 là mình đặt, chưa có số nào kiểm chứng. Vì vậy bạ
 ```
 máy tìm và chọn tập (hoặc bạn chọn tay)
 → đọc truyện gốc → dàn ý → kịch bản → kiểm → chia cảnh → tiêu đề, ảnh bìa → [BẠN DUYỆT LỜI]
-→ giọng → dựng → video dài, Shorts → [BẠN DUYỆT VIDEO]
+→ giọng → dựng → video dài, bản TikTok từng phần → [BẠN DUYỆT VIDEO]
 → bạn đăng → bạn dán 4 số → máy dùng số đó cho lần tìm tập sau
 ```
 

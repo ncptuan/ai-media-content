@@ -87,7 +87,7 @@ jobs:
         run: |
           tap="working-space/episodes/scenario/$ID"
           git checkout -q HEAD -- "$tap" ":(exclude)$tap/script/*/words.json" ":(exclude)$tap/script/*/voice-parts/*" ":(exclude)$tap/auto/stage2.json"
-      - name: Thu giọng, dựng, ghép, cắt Shorts
+      - name: Thu giọng, dựng, ghép, làm bản TikTok
         id: make
         continue-on-error: true
         env:

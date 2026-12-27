@@ -90,3 +90,4 @@ created: 2026-12-26T10:51
 - (event) 27/12/2026: chủ kênh duyệt đoạn mẫu, chốt chặng 2; chặng 3 viết lại các skill channel-*, thêm channel-find-episodes và channel-record-results, thử chuỗi script trên hai đoạn ngắn TP-02
 - (event) Chặng 4 (GitHub) viết xong 2026-12-27: 4 workflow, hai giai đoạn, chạy khô trên máy không lỗi; chưa chạy trên GitHub
 - (decision) Chủ kênh bỏ tập bình luận TP-01 và dời mã 27/12/2026: TP-02…TP-09 thành TP-01…TP-08; các dòng phía trên sổ này dùng mã cũ
+- (decision) Chủ kênh chốt 27/12/2026: bỏ Shorts cắt khúc hay; mỗi phần là một tập TikTok, cả tập đăng YouTube (luật 2.1.0)

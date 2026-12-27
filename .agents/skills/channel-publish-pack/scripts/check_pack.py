@@ -26,6 +26,19 @@ def kiem_mo_ta(d: str, moc: list[dict] | None, phong_tac: bool) -> list[str]:
     return loi
 
 
+def kiem_caption(d: str, i: int, n: int, phong_tac: bool) -> list[str]:
+    """Caption TikTok của một phần: người xem có thể chỉ thấy phần này."""
+    loi = []
+    if len(d) > 2200: loi.append(f"{len(d)} ký tự, TikTok cho tối đa 2200")
+    if f"Phần {i}/{n}" not in d: loi.append(f"thiếu `Phần {i}/{n}`")
+    if "Giọng đọc tạo bằng máy (VieNeu-TTS)" not in d: loi.append("thiếu câu ghi giọng máy (R8.2)")
+    if re.search("phạm tuyên", d, re.I): loi.append("nhắc tên Phạm Tuyên (R8.2)")
+    if not re.search(r"^Truyện gốc:\s*\S", d, re.M): loi.append("thiếu dòng `Truyện gốc:` có tên truyện và tác giả (R9.2)")
+    if re.search(r"https?://", d): loi.append("không đặt link trong caption, link sách chỉ ở mô tả YouTube (R1.4)")
+    if phong_tac and "phóng tác" not in d.lower(): loi.append("tập Kẻ xấu tự kể mà caption không ghi phóng tác (R2.5)")
+    return loi
+
+
 def main() -> int:
     truoc = "--truoc-dung" in sys.argv; ts = [x for x in sys.argv[1:] if x != "--truoc-dung"]
     if len(ts) != 1: sys.exit(__doc__)
@@ -39,15 +52,18 @@ def main() -> int:
     ten(out / "long/title.txt"); m = "null" if truoc else doc(out / "long/moc.json"); d = doc(out / "long/description.txt")
     ol = (tap / "outline.md").read_text() if (tap / "outline.md").exists() else ""
     khung = re.search(r"Khung:\**\s*(.+)", ol)
-    if d and m: loi += kiem_mo_ta(d, json.loads(m), bool(khung and "kẻ xấu" in khung.group(1).lower()))
+    ke_xau = bool(khung and "kẻ xấu" in khung.group(1).lower())
+    if d and m: loi += kiem_mo_ta(d, json.loads(m), ke_xau)
     b = out / "bia/bia.jpg"
     if not b.exists(): loi.append("thiếu bia/bia.jpg")
     else:
         co = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(b)], capture_output=True, text=True).stdout.strip()
         if co != "1280,720": loi.append(f"ảnh bìa {co}, cần 1280,720")
         if b.stat().st_size > 2_000_000: loi.append("ảnh bìa trên 2 MB")
-    f = tap / "shorts.json"
-    for i, _ in enumerate(json.loads(f.read_text()) if f.exists() else [], 1): ten(out / f"short/short_{i:02d}/title.txt")
+    phan = sorted((tap / "script").glob("section_[0-9][0-9]"))
+    for i, s in enumerate(phan, 1):
+        f = out / f"tiktok/phan_{s.name[-2:]}/caption.txt"; c = doc(f)
+        if c: loi += [f"{f.relative_to(out)}: {x}" for x in kiem_caption(c, i, len(phan), ke_xau)]
     for x in loi: print("LỖI ", x)
     for x in re.findall(r"\[[^\]\n]*BẠN ĐIỀN[^\]\n]*\]", d): print("CHỜ BẠN ", x)
     print(f"{len(loi)} lỗi"); return 1 if loi else 0

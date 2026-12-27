@@ -1,11 +1,11 @@
 ---
 name: channel-publish-pack
-description: Làm gói đăng YouTube của một tập, gồm tiêu đề, mô tả, ảnh bìa vẽ tay, tiêu đề Shorts. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'chuẩn bị đăng', 'làm ảnh bìa', 'viết tiêu đề và mô tả', 'gói đăng'. Không dựng video. Không bao giờ tự đăng.
+description: Làm gói đăng của một tập, gồm tiêu đề, mô tả, ảnh bìa vẽ tay cho YouTube và caption TikTok của từng phần. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'chuẩn bị đăng', 'làm ảnh bìa', 'viết tiêu đề và mô tả', 'gói đăng'. Không dựng video. Không bao giờ tự đăng.
 ---
 
 # Gói đăng
 
-Kết quả nằm trong `working-space/publish/media/{ID}/`: `long/title.txt`, `long/description.txt`, `bia/bia.js`, `bia/bia.jpg`, `short/short_NN/title.txt`, `README.md`.
+Kết quả nằm trong `working-space/publish/media/{ID}/`: `long/title.txt`, `long/description.txt`, `bia/bia.js`, `bia/bia.jpg`, `tiktok/phan_NN/caption.txt`, `README.md`.
 
 Đọc R1.4, R2, R8.2, R9 trong `working-space/rules/channel-rules.md`, `outline.md`, các `script.vi.txt`, `long/moc.json` nếu đã dựng, research (tác giả, bản đã theo), `CREDITS.md` ở gốc repo.
 
@@ -37,10 +37,22 @@ Theo thứ tự, dưới 5000 ký tự:
 7. Công cụ và font theo `CREDITS.md`.
 8. Tối đa 5 hashtag.
 
-Shorts: mỗi khúc một tiêu đề riêng, không chép tiêu đề video dài.
+## Caption TikTok
+
+Mỗi phần một file `tiktok/phan_NN/caption.txt` (NN trùng `section_NN`), dưới 2200 ký tự, không có link:
+
+```
+<một câu móc của riêng phần này, không lộ câu cười và không lộ đáp án>
+<tên truyện hoặc nhân vật> · Phần 3/8
+Truyện gốc: <tên truyện>, <tác giả>
+Giọng đọc tạo bằng máy (VieNeu-TTS)
+#... (tối đa 5)
+```
+
+Khung Kẻ xấu tự kể thì thêm một dòng nói đây là phóng tác. Video dọc dựng ở giai đoạn sau, chữ "Phần N/M" trên hình do công cụ tự thêm.
 
 ## Xong khi
 
-`python3 .agents/skills/channel-publish-pack/scripts/check_pack.py {ID}` thoát 0 (chưa dựng video thì thêm `--truoc-dung`). `README.md` ghi việc còn lại cho chủ kênh: các chỗ CHỜ BẠN, tiêu đề dự phòng, thứ tự đăng Shorts, và nhắc bật khai báo nội dung tạo bằng AI trong YouTube Studio nếu trang đăng hỏi.
+`python3 .agents/skills/channel-publish-pack/scripts/check_pack.py {ID}` thoát 0 (chưa dựng video thì thêm `--truoc-dung`). `README.md` ghi việc còn lại cho chủ kênh: các chỗ CHỜ BẠN, tiêu đề dự phòng, nhịp đăng các phần TikTok theo thứ tự, và nhắc bật khai báo nội dung tạo bằng AI trong YouTube Studio nếu trang đăng hỏi.
 
 Chủ kênh duyệt video và gói đăng rồi mới đổi Status thành `✅ xong`. Chủ kênh tự bấm đăng.

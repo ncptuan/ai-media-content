@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Kiểm máy kịch bản của một tập: check_script.py <thư mục tập> [--thu]
 
---thu: tập chạy thử, chỉ có vài phần, nên không đòi đủ độ dài, số phần và số Shorts.
+--thu: tập chạy thử, chỉ có vài phần, nên không xét độ dài cả tập, số phần và độ dài từng phần.
 In LỖI (phải sửa) và XEM (nên xem lại). Thoát 1 khi còn LỖI, 2 khi thiếu file.
 """
 import argparse, json, re, sys
@@ -16,6 +16,7 @@ DONG = re.compile(r"^Narrator: \[(" + "|".join(THE) + r")\] [^\[\]]+?(\s*\[beat\
 CAM = ["cụ thể là", "đáng chú ý", "có thể thấy rằng", "trong bối cảnh", "như bạn thấy", "nhìn vào", "trên hình", "trên màn hình", "như hình", "đoạn này buồn cười"]
 LONG = ["flex", "red flag", "quay xe", "cạn lời", "ảo thật", "drama", "căng", "chữa lành", "gánh team", "gánh cả team"]
 LOAI = {"theo truyện", "đùa thêm", "ý kiến", "chuyển"}
+NOI = r"(rồi|thế là|sau đó|lúc đó|đúng lúc ấy|việc (làm )?ấy|chuyện ấy|nhưng|còn|vậy là)\b"   # câu mở dựa vào phần trước
 
 
 def bang(text: str, cot: str) -> list[dict]:
@@ -81,17 +82,13 @@ def main(argv=None) -> int:
     for c in LONG:
         if co_chu(c, loi_doc) > 2: xem.append(f"\"{c}\" dùng {co_chu(c, loi_doc)} lần, tối đa 2 (R7)")
     if co_chu("mình không bịa", loi_doc) > 2: loi.append("\"mình không bịa\" quá 2 lần (R7)")
-    f = tap / "shorts.json"
-    khuc = json.loads(f.read_text()) if f.exists() else []
     if not a.thu:
         if not 1800 <= tong <= 2700: xem.append(f"cả tập {tong} tiếng, mức thường là 1.800 đến 2.700 (R12.1)")
         if not 5 <= len(phan) <= 8: xem.append(f"{len(phan)} phần, mức thường là 5 đến 8 (R12.2)")
-        if not 2 <= len(khuc) <= 3: loi.append(f"shorts.json có {len(khuc)} khúc, cần 2 đến 3 (R12.6)")
-    for k in khuc:
-        c = gio.get(k.get("phan"), {}).get("cau", []); x, y = k.get("tu_cau", 0), k.get("den_cau", 0)
-        if not 1 <= x < y <= len(c): loi.append(f"Shorts \"{k.get('ten')}\": câu {x} đến {y} không nằm trong {k.get('phan')}"); continue
-        d = c[y - 1]["tu"][-1]["het"] - c[x - 1]["t"]
-        if not 27 <= d <= 63: loi.append(f"Shorts \"{k['ten']}\": ước tính {d:.0f} giây, cần 30 đến 60 (R12.6)")
+        for n, g in gio.items():
+            if not 60 <= g["dai"] <= 150: xem.append(f"{n}: khoảng {g['dai']:.0f} giây, mỗi phần nên 60 đến 150 (R12.2)")
+    for n, g in list(gio.items())[1:]:
+        if g["cau"] and re.match(NOI, g["cau"][0]["loi"].strip(), re.I): xem.append(f"{n}: câu mở \"{g['cau'][0]['loi'][:40]}\" dựa vào phần trước, người xem riêng phần này có hiểu không (R12.6)")
     for x in loi: print("LỖI ", x)
     for x in xem: print("XEM ", x)
     print(f"{len(phan)} phần, {tong} tiếng, khoảng {sum(g['dai'] for g in gio.values()) / 60:.1f} phút; {len(loi)} lỗi, {len(xem)} chỗ nên xem"); return 1 if loi else 0

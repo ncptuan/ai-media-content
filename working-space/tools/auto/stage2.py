@@ -2,7 +2,7 @@
 """Giai đoạn 2: từ lời đã duyệt tới Pull Request có video. Không gọi Claude.
 
     stage2.py prep [--tap TP-01 | --since COMMIT] [--again]      tập nào được dựng
-    stage2.py make TP-01 [--doc-lai "2:5,7 3:11"] [--thu]        thu giọng, dựng, ghép, cắt Shorts, điền mốc chương, kiểm
+    stage2.py make TP-01 [--doc-lai "2:5,7 3:11"] [--thu]        thu giọng, dựng, ghép, làm bản TikTok, điền mốc chương, kiểm
     stage2.py finish TP-01 [--no-remote] [--thu]                 cất video lên R2, commit chữ, mở Pull Request
     stage2.py get TP-01                                          trên máy bạn: tải video về đúng chỗ
 
@@ -164,11 +164,11 @@ def look(ident: str) -> None:
         raise Broken("hình lệch khi khớp với giọng thật:\n" + "\n".join(wrong))
 
 
-def sheet(video: Path, to: Path) -> None:
+def sheet(video: Path, to: Path, width: int = 480) -> None:
     """Bảng 12 khung trải đều video, để xem nhanh trong Pull Request."""
     to.parent.mkdir(parents=True, exist_ok=True)
     t = float(run("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video))
-    run("ffmpeg", "-y", "-v", "error", "-i", video, "-vf", f"fps=12/{t:.3f},scale=480:-2,tile=4x3", "-frames:v", "1", "-q:v", "4", to)
+    run("ffmpeg", "-y", "-v", "error", "-i", video, "-vf", f"fps=12/{t:.3f},scale={width}:-2,tile=4x3", "-frames:v", "1", "-q:v", "4", to)
 
 
 def make(a) -> int:
@@ -177,9 +177,9 @@ def make(a) -> int:
     ident, note, tap = a.id, load_note(a.id), checks.tap(ROOT, a.id)
     note.pop("broken", None)
 
-    def shorts():
-        out = run(sys.executable, checks.skill(ROOT, "channel-publish-short-video", "build_shorts.py"), ident)
-        note["shorts"] = re.findall(r"^short_\d+: .*$", out, re.M)
+    def tiktok():
+        out = run(sys.executable, checks.skill(ROOT, "channel-publish-tiktok", "build_tiktok.py"), ident)
+        note["tiktok"] = re.findall(r"^phan_\d+: .*$", out, re.M)
 
     def join():
         out = run(sys.executable, checks.skill(ROOT, "channel-publish-long-video", "build_long.py"), ident)
@@ -189,12 +189,12 @@ def make(a) -> int:
     def last():
         out = run(sys.executable, checks.skill(ROOT, "channel-publish-pack", "check_pack.py"), ident)
         note["wait"] = re.findall(r"^CHỜ BẠN\s+(.*)$", out, re.M)
-        for v in [out_dir(ident) / "long/video.mp4", *sorted(out_dir(ident).glob("short/short_*/video.mp4"))]:
-            sheet(v, tap / f"auto/xem-nhanh/{v.parent.name}.jpg")
+        for v in videos(ident):
+            sheet(v, tap / f"auto/xem-nhanh/{v.parent.name}.jpg", 270 if v.parent.parent.name == "tiktok" else 480)
 
     steps = [("giọng", lambda: voice(ident, note, rereads(a.doc_lai))), ("kiểm hình", lambda: look(ident)),
              ("dựng", lambda: run(sys.executable, checks.skill(ROOT, "channel-video-render", "render_tap.py"), tap)),
-             ("video dài", join), ("Shorts", shorts), ("kiểm gói đăng", last)]
+             ("video dài", join), ("TikTok", tiktok), ("kiểm gói đăng", last)]
     code = 0
     for name, step in steps:
         print(f"== {name}", flush=True)
@@ -215,7 +215,7 @@ def make(a) -> int:
 
 # ---------------------------------------------------------------- finish
 def videos(ident: str) -> list[Path]:
-    return [p for p in [out_dir(ident) / "long/video.mp4", *sorted(out_dir(ident).glob("short/short_*/video.mp4"))] if p.is_file()]
+    return [p for p in [out_dir(ident) / "long/video.mp4", *sorted(out_dir(ident).glob("tiktok/phan_*/video.mp4"))] if p.is_file()]
 
 
 def r2_name(ident: str, video: Path) -> str:
@@ -232,7 +232,7 @@ def report(ident: str, title: str, note: dict, links: dict[str, str], branch: st
                 f"Hình hỏng thì tạo `{rel}/owner-review.md` với mục `## hinh` trên nhánh mới từ main, ghi lại lỗi trên, chạy lại giai đoạn 1 với mã {ident}: máy sửa hình theo giọng đã thu."]
     if note.get("long") and not broken:
         out.append(f"- Video dài: {note['long']}")
-    out += [f"- {x}" for x in note.get("shorts", []) if not broken]
+    out += [f"- {x}" for x in note.get("tiktok", []) if not broken]
     if links:
         out += ["", "**Xem video** (link sống 7 ngày):", *[f"- [{n}]({u})" for n, u in links.items()], "",
                 f"Tải về máy: `python3 working-space/tools/auto/stage2.py get {ident}`"]

@@ -21,7 +21,7 @@ Bạn không phải người lập dàn ý này. Sửa ở dàn ý rẻ hơn nhi
 - **Giống tập trước** ở câu mở, kiểu kết, câu đùa chính.
 - **Khung Kẻ xấu tự kể** thiếu chỗ báo phóng tác hoặc thiếu chỗ nói truyện gốc kể khác.
 - **Ý kiến cuối** ai cũng gật thì không ai bình luận. Nhưng gây gổ cho có cũng không được.
-- **Shorts** cần xem cả tập mới hiểu.
+- **Phần xem riêng không hiểu** (R12.6): thiếu `Mở lại`, hoặc cuối phần không có gì treo.
 - Mã chi tiết dùng sai chỗ, hoặc nói quá điều research ghi. Nghi thì mở lại bản gốc.
 
 ## Sửa và chốt

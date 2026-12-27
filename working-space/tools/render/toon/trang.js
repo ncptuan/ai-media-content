@@ -1,10 +1,10 @@
 // Trang dựng: đọc data.json (mốc giờ từng chữ) và canh.js (các cảnh của đoạn), vẽ khung hình tại giây t.
-// Khung ngang 1920x1080; thêm ?doc=1 thì vẽ khung dọc 1080x1920 cho Shorts (bố cục riêng, không cắt khung ngang).
+// Khung ngang 1920x1080; thêm ?doc=1 thì vẽ khung dọc 1080x1920 cho TikTok, ?phan=... là chữ trên cùng (bố cục riêng, không cắt khung ngang).
 import { frame, init, push, pop, translate, scale } from '/styles/scifi-toon/demo/toon.js';
 import { clamp, ss } from '/core/lib.js';
-import { giay, SO } from './giay.js';
+import { giay, SO, chu as vietChu, XAM } from './giay.js';
 const Q = new URLSearchParams(location.search), LA_BIA = Q.get('bia') === '1', DOC = Q.get('doc') === '1';
-const TU = +(Q.get('tu') || 0), DEN = +(Q.get('den') || 0);   // chỉ dựng khúc từ giây TU tới giây DEN (cắt Shorts)
+const TU = +(Q.get('tu') || 0), DEN = +(Q.get('den') || 0), PHAN = Q.get('phan');   // chỉ dựng khúc từ giây TU tới giây DEN (xem riêng một khúc)
 export const W = DOC ? 1080 : 1920, H = DOC ? 1920 : 1080;
 const cv = document.getElementById('c'); cv.width = W; cv.height = H;
 const g = init(cv), DOI = .32;   // giây chuyển cảnh
@@ -41,6 +41,7 @@ window.render = t0 => {
     ve(ds[i - 1], -W * e);
     g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(nen, W * (1 - e), 0); ve(ds[i], W * (1 - e));
   } else ve(ds[i], 0);
+  if (DOC && PHAN) { g.setTransform(1, 0, 0, 1, 0, 0); vietChu(PHAN, W / 2, 230, 60, t, -9, { mau: XAM, giua: true, nay: true }); }
 };
 // Chạy lướt cả đoạn, trả về mọi chữ trên hình (lúc hiện, cỡ, khung bao) và những chữ đè nhau.
 window.KIEM = () => {

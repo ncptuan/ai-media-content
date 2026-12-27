@@ -22,7 +22,7 @@
   },
   "write": {
     "skill": "channel-script-write", "max_turns": 150,
-    "task": "Viết lời kể mọi phần của {ID}, kèm script-trace.md của từng phần và shorts.json."
+    "task": "Viết lời kể mọi phần của {ID}, kèm script-trace.md của từng phần. Mỗi phần còn được đăng riêng trên TikTok nên phải xem riêng vẫn hiểu (R12.6)."
   },
   "listen": {
     "skill": "channel-script-viewer-review", "max_turns": 60,
@@ -42,7 +42,7 @@
   },
   "scenes": {
     "skill": "channel-video-plan", "hinh": true, "max_turns": 150,
-    "task": "Làm Bước 2 và Bước 3 của skill cho đúng một phần: {TAP}/script/section_{NN} (canh.js, am.json, plan.md). Bảng hình và nhân vật chung đã có trong {TAP}/hinh: dùng lại, chỉ thêm khi thiếu, không đổi dáng nhân vật đã có. Không đụng tới canh.js của phần khác."
+    "task": "Làm Bước 2 và Bước 3 của skill cho đúng một phần: {TAP}/script/section_{NN} (canh.js, am.json, plan.md), đủ cả khung ngang và khung dọc. Bảng hình và nhân vật chung đã có trong {TAP}/hinh: dùng lại, chỉ thêm khi thiếu, không đổi dáng nhân vật đã có. Không đụng tới canh.js của phần khác."
   },
   "scenes-review": {
     "skill": "channel-video-plan-review", "hinh": true, "max_turns": 200,
@@ -50,6 +50,6 @@
   },
   "pack": {
     "skill": "channel-publish-pack", "hinh": true, "max_turns": 120,
-    "task": "Làm gói đăng của {ID} trước khi có video: tiêu đề, mô tả, ảnh bìa, tiêu đề từng Shorts theo {TAP}/shorts.json, README.md. Chưa có long/moc.json: ở chỗ mốc chương viết đúng một dòng `[MỐC CHƯƠNG]`, script điền sau khi dựng. Kiểm bằng check_pack.py {ID} --truoc-dung."
+    "task": "Làm gói đăng của {ID} trước khi có video: tiêu đề, mô tả, ảnh bìa, caption TikTok của từng phần, README.md. Chưa có long/moc.json: ở chỗ mốc chương viết đúng một dòng `[MỐC CHƯƠNG]`, script điền sau khi dựng. Kiểm bằng check_pack.py {ID} --truoc-dung."
   }
 }

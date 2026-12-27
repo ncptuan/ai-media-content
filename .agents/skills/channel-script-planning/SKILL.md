@@ -1,6 +1,6 @@
 ---
 name: channel-script-planning
-description: Lập dàn ý một tập kể chuyện hài từ file research, gồm khung kể, câu hỏi lớn, các phần, chỗ cười, khúc làm Shorts. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'lập dàn ý', 'lập outline', 'chia phần', 'chuẩn bị viết kịch bản'. Không viết lời kể (dùng channel-script-write), không duyệt dàn ý có sẵn (dùng channel-script-planning-review).
+description: Lập dàn ý một tập kể chuyện hài từ file research, gồm khung kể, câu hỏi lớn, các phần, chỗ cười. Dùng khi chủ kênh gửi mã tập như 'TP-01' và nói 'lập dàn ý', 'lập outline', 'chia phần', 'chuẩn bị viết kịch bản'. Không viết lời kể (dùng channel-script-write), không duyệt dàn ý có sẵn (dùng channel-script-planning-review).
 ---
 
 # Lập dàn ý
@@ -18,7 +18,7 @@ Kết quả là `working-space/episodes/scenario/{ID}/outline.md`. Người vi�
 
 1. **Câu hỏi lớn.** Một câu người lạ cũng tò mò, đáp án nằm trong truyện và chưa lộ ở đầu.
 2. **Chi tiết mở màn.** Chỗ vô lý mạnh nhất mà kể ra không làm lộ đáp án.
-3. **Các phần, 5 đến 8.** Mỗi phần có đúng một việc xảy ra làm nhân vật khác đi. Phần chỉ tả tình cảnh thì gộp vào phần khác. Theo khung:
+3. **Các phần, 5 đến 8.** Mỗi phần có đúng một việc xảy ra làm nhân vật khác đi. Phần chỉ tả tình cảnh thì gộp vào phần khác. Mỗi phần còn đăng riêng trên TikTok, dài khoảng 150 đến 550 tiếng và xem riêng vẫn hiểu (R12.6). Theo khung:
    - *Leo hạng:* mỗi phần một bậc; ghi rõ leo bằng cái gì. Có ít nhất một lần rớt.
    - *Kẻ xấu tự kể:* mỗi phần một lời chối, chối sau khó tin hơn chối trước. Ghi chỗ báo phóng tác (30 giây đầu) và chỗ nói truyện gốc kể khác ở đâu.
    - *Vì sao:* mỗi phần loại một đáp án dễ nghĩ hoặc thêm một mảnh của đáp án thật.
@@ -41,6 +41,7 @@ Kết quả là `working-space/episodes/scenario/{ID}/outline.md`. Người vi�
 
 ## Phần 1. Tên phần
 > **Trạng thái: sẵn sàng**
+- **Mở lại:** người lướt tới phần này đầu tiên cần biết gì, gói trong nửa câu
 - **Việc xảy ra:** ...
 - **Câu hỏi nhỏ:** ... (trả lời ở cuối phần này)
 - **Chi tiết dùng:** c01, c02, c05
@@ -48,9 +49,7 @@ Kết quả là `working-space/episodes/scenario/{ID}/outline.md`. Người vi�
 - **Chỗ lặng:** không có
 - **Hình cần:** nhân vật, nơi chốn, đồ vật mới xuất hiện
 - **Độ dài:** khoảng 300 tiếng
-
-## Khúc làm Shorts
-2 đến 3 khúc, mỗi khúc nằm gọn trong một phần: phần nào, mở bằng gì, cười ở đâu, kết bằng gì.
+- **Treo:** việc còn bỏ ngỏ ở cuối phần, khiến người ta muốn nghe phần sau
 
 ## Bảng sẵn sàng
 | Phần | Trạng thái | Còn thiếu / chú ý |
