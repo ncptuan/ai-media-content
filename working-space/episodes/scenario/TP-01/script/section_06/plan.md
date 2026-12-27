@@ -1,10 +1,10 @@
 # TP-01, phần 6: một câu nói và một đám tang – chia cảnh
 
-Khoảng 90 giây (ước lượng, chưa có giọng). 18 cảnh, câu 1 đến 23 đếm theo cách công cụ giọng tách câu. Phần này không có khúc Shorts nên chỉ có khung ngang. Câu 6–9 là đoạn lặng. Chữ đỏ chỉ ở câu 19.
+Khoảng 90 giây (ước lượng, chưa có giọng). 19 cảnh, câu 1 đến 23 đếm theo cách công cụ giọng tách câu. Có cả khung ngang và khung dọc (bản TikTok “Phần 6/8”), mọi cảnh đều xếp riêng cho khung dọc. Câu 6–9 là đoạn lặng. Chữ đỏ chỉ ở câu 19.
 
 | Câu | Lời rút gọn | Cảnh, nhân vật và nét mặt | Chữ trên hình (đen / **đỏ**) | Tiếng, nhạc |
 |---|---|---|---|---|
-| 1 | Bà Typn mách: người ta chê | Tiệm Âu Hoá; Xuân từ thường sang ngạc nhiên, sợ rồi giận; banh và loa hiện theo lời | người ta chê: / hạ lưu / vô học / nhặt banh / thổi loa bán thuốc | bụp, nảy |
+| 1 | Bà Typn mách: người ta chê | Tiệm Âu Hoá; Xuân đang đắc ý, rồi từ thường sang ngạc nhiên, sợ và giận; banh và loa hiện theo lời | Xuân Tóc Đỏ / giáo sư quần vợt / người ta chê: / hạ lưu / vô học / nhặt banh / thổi loa bán thuốc | bụp, nảy |
 | 2 | Cụ bà định nhổ vào mặt | Cụ bà hiện trong khung, chỉ tay, giận; Xuân giật mình rồi chống nạnh | cụ bà = vợ cụ Hồng / “nhổ vào mặt!” | nảy |
 | 3 | Xuân đến tận nhà đòi được nhổ | Nhà cụ Hồng; Xuân bước vào, giơ hai tay ăn vạ rồi chỉ mặt; cụ bà sợ | đến tận nhà / làm mình làm mẩy / “cứ ra mà nhổ!” | uỵch, tắt nhạc |
 | 4 | Vợ chồng ông phán bước vào | Hai người đi vào từ trái; cụ bà, cụ tổ đứng bên phải | vợ chồng ông phán | bụp |
@@ -22,11 +22,13 @@ Khoảng 90 giây (ước lượng, chưa có giọng). 18 cảnh, câu 1 đến
 | 20 | Tú Tân bắt tạo dáng | Tú Tân cầm máy ảnh chỉ đạo; ba người buồn mà vẫn tạo dáng; đèn loé | lúc hạ huyệt / cậu Tú Tân / “tạo dáng vào!” | bụp |
 | 21 | Ông phán được hứa vài nghìn | Chồng tiền; ông phán từ buồn sang đắc ý rồi rủ Xuân | được hứa: vài nghìn đồng / câu kia đáng tiền! / hùn vốn đi buôn? | xu |
 | 22 | Khóc hứt hứt, dúi 5 đồng | Ông phán khóc, đưa tờ tiền gấp; Xuân đơ rồi đắc ý | hứt… hứt… / tờ 5 đồng gấp tư | giấy |
-| 23 | Năm đồng còn nợ, trả đủ | Xuân giơ tờ tiền; tờ tính sổ | đưa trước: 5 đồng / còn nợ: 5 đồng / TRẢ ĐỦ | tắt nhạc |
+| 23 (đầu) | Năm đồng còn nợ, trả đủ | Xuân giơ tờ tiền; tờ tính sổ | đưa trước: 5 đồng / còn nợ: 5 đồng / TRẢ ĐỦ | tắt nhạc |
+| 23 (cuối) | Còn chuyện cô Tuyết chưa gỡ xong | Xuân và Tuyết đứng hai bên một mối tơ vò; Xuân ngạc nhiên rồi sợ, Tuyết buồn | cô Tuyết / thằng nhặt banh / chưa gỡ xong | nảy |
 
 ## Ghi chú
 
 - Dùng lại nhân vật, nơi chốn, đồ vật của `hinh/`; không thêm vào đó. Xe sư có người ngồi (cắt nửa dưới) vẽ ngay trong `canh.js`.
 - Không vẽ quan tài, huyệt, cụ tổ sau khi mất.
-- Hình còn yếu: cảnh cụ tổ ngã chỉ là nghiêng cả người; sáu xe sư nhỏ và bị Xuân, vòng hoa che một phần.
+- Khung dọc: sáu xe sư xếp hai hàng ba chiếc ở giữa; số câu đếm ghi “1872 câu” ngay trong khung số, không có nhãn riêng.
+- Hình còn yếu: cảnh cụ tổ ngã chỉ là nghiêng cả người; sáu xe sư nhỏ, ở khung ngang bị Xuân và cụ bà che một phần; cảnh vợ chồng ông phán ở khung dọc có năm người nên ai cũng nhỏ.
 - Mốc giờ đang là ước lượng. Thu giọng xong cần chạy lại `kiem` và `anh`.
