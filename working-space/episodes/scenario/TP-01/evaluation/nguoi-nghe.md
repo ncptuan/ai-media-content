@@ -1,11 +1,11 @@
-# TP-01 – Người nghe, vòng 2
-Kịch bản: 1187a8bd
+# TP-01 – Người nghe, vòng 3
+Kịch bản: 8f8a0825
 Ngày: 2026-12-27
 
 ## Kể lại trong 5 câu
 1. Xuân Tóc Đỏ mồ côi, sống lang thang rồi đi nhặt banh, được thầy số khen số đẹp thì mất việc, đi đòi tiền bói và bị giải về bóp.
-2. Bà Phó Đoan chuộc nó ra, gửi vào tiệm may Âu Hoá, ở đó ông phán thuê nó nói rằng ông bị mọc sừng.
-3. Nhờ Văn Minh nói dối là sinh viên trường thuốc và nhờ cụ tổ tình cờ khỏi bệnh, nó thành quan đốc, người yêu giả của Tuyết rồi giáo sư quần vợt.
+2. Bà Phó Đoan nộp phạt cho nó, gửi vào tiệm may Âu Hoá, ở đó ông phán thuê nó chỉ mặt nói rằng ông bị mọc sừng.
+3. Nhờ Văn Minh nói đỡ là sinh viên trường thuốc và nhờ cụ tổ tình cờ khỏi bệnh, nó thành quan đốc, rồi người yêu giả của Tuyết và giáo sư quần vợt.
 4. Nó nói câu mọc sừng, cụ tổ ngã xuống và ba hôm sau mất, con cháu đi đám ma tưng bừng, còn nó nhận nốt năm đồng.
 5. Nó gài truyền đơn cho hai nhà vô địch bị bắt, được đấu với nhà vô địch Xiêm, thua theo lệnh để tránh chiến tranh và được tung hô là vĩ nhân.
 
@@ -34,7 +34,7 @@ phần 8, dòng 19: một hào ấy, hoá ra rẻ.
 - [CỨNG] phần 5, dòng 3: đã bỏ tên Vích-to Ban.
 - [CỨNG] phần 5, dòng 17: đã có câu chốt về phủi bụi ma-nơ-canh.
 - [CỨNG] phần 6, dòng 10: đã nhắc tên cụ Hồng.
-- [CỨNG] phần 6, dòng 11: bộ Ngây thơ đã chơi với cái tên (phần giải thích thừa ghi thành lỗi mới ở trên).
+- [CỨNG] phần 6, dòng 11: bộ Ngây thơ đã chơi với cái tên (phần giải thích thừa còn mở ở trên).
 - [CỨNG] phần 7, dòng 7: đã báo trước giải quần vợt ở dòng 6.
 - [CỨNG] phần 8, dòng 10: lời tuyên bố đã thành lời Xuân nói trực tiếp.
 - [CỨNG] phần 8, dòng 17: câu đùa về từ vựng đã có chỗ bám.
@@ -44,3 +44,4 @@ phần 8, dòng 19: một hào ấy, hoá ra rẻ.
 |---|---|---|---|---|
 | 1 | 833d560c | 1 | 9 | 8 |
 | 2 | 1187a8bd | 0 | 1 | 8 |
+| 3 | 8f8a0825 | 0 | 1 | 8 |
