@@ -1,7 +1,7 @@
 // Đồ vật và nơi chốn riêng của TP-01. Nơi chốn vẽ nhạt (R4.3), mặt đất ở y = 944.
 // Đồ cầm tay: toạ độ là chỗ tay nắm, gọi trong cam/cam_sau của dien() thì dùng P.tt[1], P.tp[1].
 // Sân quần công, phòng giam, sách, huy chương, xu, đám đông, bục: lấy ở do_vat.js.
-import { push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, spline, rect, rr, noodle, dot, text } from '/styles/scifi-toon/demo/toon.js';
+import { g, getM, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, spline, rect, rr, noodle, dot, text } from '/styles/scifi-toon/demo/toon.js';
 import { NHAT, XAM } from './giay.js';
 
 const L = { line: NHAT }, F = c => `${c}px Hand`;
@@ -78,7 +78,25 @@ export function xe_dam_ma(x, y, s = 1) {   // xe tang có mui; không vẽ quan 
   shape(rr(-190, -140, 380, 70, 12), { fill: '#77706A', lw: 7 }); for (const q of [-120, 120]) { shape(ell(q, -54, 54, 54), { fill: '#EFE8D6', lw: 9 }); dot(q, -54, 10); } pop();
 }
 
+// (phần 4) người ngồi dựa giường: ve() vẽ người tại (x, 1060), phần dưới eo nằm trong chăn
+export function nguoi_tren_giuong(x, ve) {
+  shape(rr(x - 210, 560, 420, 330, 40), { fill: '#B58B58', lw: 7 });
+  shape(rr(x - 130, 640, 260, 190, 60), { fill: '#FBF7EA', lw: 6 });
+  push(); g.save(); g.setTransform(...getM()); g.beginPath(); g.rect(x - 400, 0, 800, 850); g.clip(); ve(); g.restore(); pop();
+  shape(spline([[x - 280, 852], [x - 120, 826], [x + 80, 842], [x + 290, 830], [x + 300, 944], [x - 290, 944]]), { fill: '#C9A9A0', lw: 7 });
+  stroke([[x - 270, 892], [x + 280, 884]], 5); for (const q of [-260, 260]) stroke([[x + q, 944], [x + q, 990]], 18);
+}
+export function nha_nho(x, y, s = 1) {   // một nóc nhà cho thuê
+  push(); translate(x, y); scale(s); shape(rect(-55, -90, 110, 90), { fill: '#E8E1CE', lw: 6 }); shape([[-70, -90], [0, -150], [70, -90]], { fill: '#B5715E', lw: 6 }); shape(rect(-16, -50, 32, 50), { fill: '#8C5A36', lw: 4 }); pop();
+}
+
 // ======== nơi chốn ========
+export function den_bia(t) {   // đền Bia: tấm bia đá bên ruộng nước; vẽ nghiêm, không đùa
+  dat('#D9D7B8'); nhat(rect(150, 760, 800, 120), '#D3E0DE');
+  for (let i = 0; i < 9; i++) { const x = 200 + i * 86, y = 800 + (i % 3) * 26; for (const q of [-1, 0, 1]) stroke([[x + q * 6, y], [x + q * 18 + 2 * Math.sin(t * 2 + i), y - 34]], 4, L); }
+  nhat(rect(1340, 800, 340, 80), '#DDD3BC'); shape(spline([[1400, 800], [1400, 420], [1510, 340], [1620, 420], [1620, 800]], false), { fill: '#C9C3B5', lw: 7 }); text('ĐỀN BIA', 1510, 500, { font: F(56), fill: XAM });
+  for (let j = 0; j < 4; j++) stroke([[1450, 570 + j * 52], [1570, 570 + j * 52]], 4, L);
+}
 export function via_he(t) {   // vỉa hè gần sân quần: tường thấp, cây sấu
   dat(); stroke([[140, 800], [1780, 800]], 5, L); for (let x = 180; x < 1760; x += 96) stroke([[x, 800], [x, 880]], 3, L);
   nhat(rect(1600, 330, 44, 550), '#DDD3BC'); for (const [a, b, r] of [[1620, 300, 130], [1520, 350, 90], [1710, 360, 90]]) nhat(ell(a, b, r, r * .8), '#DFE2C8');

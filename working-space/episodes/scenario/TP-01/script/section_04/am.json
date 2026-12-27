@@ -1,0 +1,10 @@
+{
+  "tat_nhac": [[3, "được làm"], [4, "biết rồi"], [12, "khỏi thi"], [18, "bằng mồm"], [20, "Còn"], [21, "Ông"], [22, "Xuân"]],
+  "tieng": [
+    [1, "cụ Hồng", "bup", 0.4], [2, "mùa hè", "chuong", 0.35], [3, "cụ cố", "nay", 0.4],
+    [4, "biết rồi", "bup", 0.35], [4, "nói mãi", "bup", 0.4], [6, "làm giấy", "giay", 0.35], [6, "mấy chục", "xu", 0.35],
+    [8, "chen vào", "giay", 0.45], [8, "đau dạ dày", "bup", 0.35], [9, "thổi loa", "nay", 0.4], [10, "cái loa", "chuong", 0.45],
+    [11, "sinh viên", "bup", 0.45], [12, "đậu", "chuong", 0.4], [14, "một chai", "bup", 0.35], [14, "mấy lá", "bup", 0.35],
+    [15, "khỏi hẳn", "chuong", 0.45], [16, "quan đốc", "bup", 0.45], [18, "bằng trường", "giay", 0.35], [19, "mắc quai", "uych", 0.4]
+  ]
+}

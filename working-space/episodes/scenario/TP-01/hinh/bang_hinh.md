@@ -72,6 +72,7 @@ Không vẽ: cô đầm (chỉ kể một câu kín), cảnh đánh trẻ, cụ 
 | `phong_khach(t)` | nhà bà Phó | 4, 5 |
 | `ho_bong_lai(t)` | khách sạn bên hồ | 5 |
 | `san_tu(t, 1)` | sân quần tư, lưới phơi quần | 5 |
+| `den_bia(t)` | đền Bia: tấm bia bên ruộng nước, vẽ nghiêm | 4 |
 | `nha_cu_hong` | nhà cụ Hồng | 5, 6 |
 | `duong_pho(t)`, `co_day` | đường đám ma, phố đón vua | 6, 7 |
 | `tong_cuc` | Tổng cục thể thao | 7 |
@@ -97,6 +98,8 @@ Không vẽ: cô đầm (chỉ kể một câu kín), cảnh đánh trẻ, cụ 
 | `bo_do` | ma-nơ-canh mặc "Lời hứa", "Chinh phục", "Dậy thì", "Ngây thơ" | 3 |
 | `to_bac` | tờ năm đồng (mở và gấp tư) | 3, 6 |
 | `mat_na` | mặt nạ | 4 |
+| `nguoi_tren_giuong` | giường bệnh, người ngồi dựa đắp chăn | 4 |
+| `nha_nho` | một nóc nhà cho thuê (tiền lợi) | 4 |
 | `chai_nuoc`, `la_thai_lai` | "thuốc Thánh" | 4 |
 | `ken`, `xe_dam_ma`, `xe_keo`, `vong_hoa` | phường kèn, xe tang, xe sư, vòng hoa | 6 |
 | `may_anh` | máy ảnh | 6, 7 |

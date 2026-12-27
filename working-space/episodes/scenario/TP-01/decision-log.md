@@ -219,3 +219,12 @@
 - **Phương án:** (a) thêm, hiện sau lời; (b) không thêm.
 - **Chọn:** (a).
 - **Lý do:** R6.1, R6.5, R6.7. Chủ kênh xem khi duyệt, chỗ nào không ăn thì bỏ.
+
+## 27/12/2026, chia cảnh phần 4 (chạy tự động)
+
+- Vấn đề: cảnh cụ tổ ốm và đền Bia chạm tới bệnh, cái chết và việc xin thuốc Thánh.
+  Phương án: (a) vẽ nghiêm, không chữ đỏ; (b) thêm câu đùa trên hình.
+  Chọn (a). Lý do: luật R7 và giới hạn của phần 4 trong dàn ý. Ba câu cuối cũng không chữ đỏ, không tiếng động.
+- Vấn đề: chữ đỏ ngoài hai chỗ đùa đã ghi trong `script-trace.md`.
+  Phương án: (a) chỉ dùng hai chỗ đó; (b) thêm "rank mơ ước" ở câu 3.
+  Chọn (b). Lý do: là câu đùa trên hình, đúng màu đỏ, không dễ bị hiểu là tình tiết trong truyện.
