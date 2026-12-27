@@ -1,0 +1,12 @@
+{
+ "id": "TP-01",
+ "dry_run": false,
+ "done": {
+  "research": {
+   "turns": 42,
+   "secs": 264
+  }
+ },
+ "failed": {},
+ "gate": null
+}
