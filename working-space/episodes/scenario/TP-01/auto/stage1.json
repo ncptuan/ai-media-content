@@ -94,5 +94,11 @@
   }
  },
  "failed": {},
- "gate": null
+ "gate": {
+  "dat": true,
+  "gay": 0,
+  "cung": 1,
+  "vong": 2,
+  "kich_ban": "1187a8bd"
+ }
 }
