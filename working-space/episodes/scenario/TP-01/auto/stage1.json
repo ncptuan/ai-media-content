@@ -133,7 +133,8 @@
   },
   "scenes-08": {
    "turns": 35,
-   "secs": 110
+   "secs": 110,
+   "loi": "0e127f7d47"
   }
  },
  "failed": {},
