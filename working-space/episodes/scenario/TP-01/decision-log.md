@@ -321,3 +321,12 @@
 - Vấn đề: khung dọc không đủ chỗ cho bốn ma-nơ-canh đứng một hàng.
   Phương án: (a) thu nhỏ cả hàng; (b) xếp hai hàng hai bộ.
   Chọn (b). Lý do: hình và biển tên to hơn.
+
+## 27/12/2026, chia cảnh phần 4 có khung dọc (chạy tự động)
+
+- Vấn đề: phần 4 mới có khung ngang, làm từ trước khi mỗi phần có bản TikTok (R10.2).
+  Phương án: (a) chia cảnh lại từ đầu; (b) giữ cảnh, chữ, tiếng đã có, chỉ thêm bố cục dọc.
+  Chọn (b). Lý do: khung ngang xem ảnh và `kiem` đều ổn, lời phần này khớp 22 câu.
+- Vấn đề: khung dọc không đủ chỗ cho 12 nóc nhà xếp hai hàng và câu "cụ mất → con cháu mới được chia" trên một dòng.
+  Phương án: (a) thu nhỏ cả hình và chữ; (b) xếp 3 cột 4 hàng, tách câu làm hai dòng.
+  Chọn (b). Lý do: đọc được trên điện thoại (R10.6).

@@ -1,6 +1,8 @@
 # TP-01, phần 4: từ "sinh viên trường thuốc" tới "quan đốc" – chia cảnh
 
-Khoảng 92 giây (ước lượng, chưa có giọng). 22 cảnh. Không có khúc Shorts nên chỉ có khung ngang. Số câu đếm theo cách công cụ giọng tách câu (22 câu).
+Khoảng 94 giây (ước lượng, chưa có giọng). 22 cảnh, cảnh nào cũng có khung ngang và khung dọc (bản TikTok "Phần 4/8"). Số câu đếm theo cách công cụ giọng tách câu (22 câu).
+
+Khung dọc khác khung ngang ở cách xếp, không khác nội dung: người đứng sát nhau hơn; chữ và thẻ dồn lên phía trên đầu; câu 6 tờ giấy nằm trên giường cụ tổ; nhà cho thuê xếp 3 cột 4 hàng (3 đồng xu thay vì 6), câu "cụ mất → con cháu / mới được chia" tách hai dòng.
 
 | Câu | Lời rút gọn | Cảnh, nhân vật và nét mặt | Chữ trên hình (đen / **đỏ**) | Tiếng, nhạc |
 |---|---|---|---|---|
@@ -33,3 +35,5 @@ Chỗ hình còn yếu:
 - Người mời cơm mượn dáng người làm nền (`DAN`) và bà vú (`BA_VU`).
 - Cụ tổ ngồi dựa giường chứ không nằm; tay bị chăn và khung che một phần.
 - Mốc giờ là ước lượng; thu giọng xong cần xem lại chữ đỏ câu 3 và câu 12 vì thời gian hiện ngắn.
+- Khung dọc, câu 13: ruộng nước ở đền Bia chỉ còn một góc nhỏ bên trái, chủ yếu thấy tấm bia.
+- Khung dọc: dưới chân nhân vật là giấy trống (vùng TikTok che).
