@@ -103,7 +103,8 @@
   },
   "scenes-02": {
    "turns": 39,
-   "secs": 230
+   "secs": 230,
+   "loi": "32c0de1731"
   }
  },
  "failed": {},
