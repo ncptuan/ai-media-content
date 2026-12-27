@@ -1,6 +1,6 @@
 ---
 name: channel-evidence-review
-description: Reviews an episode's evidence folder against its reviewed research, then fills gaps. Use when the user sends a research file with its evidence folder and says 'review evidence', 'kiểm ảnh evidence PS-01', 'ảnh đã đủ chưa', or 'thiếu ảnh nào'. Not for the first collection of images (use channel-slate-evidence) and not for research files (use channel-slate-review).
+description: 'KHÔNG DÙNG cho kênh kể chuyện hài (TP-02 trở đi): hình đều tự vẽ. Chỉ giữ để tra cách kiểm ảnh bằng chứng của kênh cũ. Chạy khi chủ kênh gọi đúng tên skill này.'
 ---
 
 # Evidence review

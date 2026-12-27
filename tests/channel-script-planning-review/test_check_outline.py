@@ -5,7 +5,7 @@ from pathlib import Path
 
 SCRIPT = (
     Path(__file__).resolve().parents[2]
-    / "skills"
+    / ".agents/skills"
     / "channel-script-planning-review"
     / "scripts"
     / "check_outline.py"
@@ -19,17 +19,19 @@ def load_checker():
     return module
 
 
-RESEARCH = "| id | claim | nhãn | nguồn | trích dẫn gốc |\n|---|---|---|---|---|\n| c01 | x | chắc chắn | [1] | q |\n"
-EVIDENCE = "| id | file |\n|---|---|\n| e01 | a.jpg |\n"
+RESEARCH = "| id | claim | nhãn | nguồn | trích dẫn gốc |\n|---|---|---|---|---|\n| c01 | x | theo truyện | ch. 1 | q |\n"
 
-GOOD = """# PS-99
-## Chương 1 — A
+GOOD = """# TP-99
+**Khung:** Leo hạng
+**Câu hỏi lớn:** vì sao?
+## Phần 1 — A
 > **Trạng thái: sẵn sàng**
-Dùng c01 và e01.
-## Chương 2 — B
+- **Câu hỏi nhỏ:** ai? Dùng c01.
+## Phần 2 — B
 > **Trạng thái: sẵn sàng, có giới hạn**
+- **Câu hỏi nhỏ:** gì?
 
-| Chương | Trạng thái | Còn thiếu / chú ý |
+| Phần | Trạng thái | Còn thiếu / chú ý |
 |---|---|---|
 | 1 | sẵn sàng | |
 | 2 | sẵn sàng, có giới hạn | câu X chỉ "theo SRF" |
@@ -41,13 +43,12 @@ class CheckOutlineTest(unittest.TestCase):
         self.mod = load_checker()
         self.dir = Path(tempfile.mkdtemp())
         (self.dir / "r.md").write_text(RESEARCH, encoding="utf-8")
-        (self.dir / "e.md").write_text(EVIDENCE, encoding="utf-8")
 
     def run_check(self, outline: str, *extra: str) -> int:
         path = self.dir / "outline.md"
         path.write_text(outline, encoding="utf-8")
         return self.mod.main(
-            ["x", str(path), "--research", str(self.dir / "r.md"), "--evidence", str(self.dir / "e.md"), *extra]
+            ["x", str(path), "--research", str(self.dir / "r.md"), *extra]
         )
 
     def test_good_outline_exits_zero(self):
@@ -62,12 +63,13 @@ class CheckOutlineTest(unittest.TestCase):
     def test_unknown_claim_fails(self):
         self.assertEqual(self.run_check(GOOD.replace("c01", "c09")), 1)
 
-    def test_unknown_evidence_fails(self):
-        self.assertEqual(self.run_check(GOOD.replace("e01", "e07")), 1)
+    def test_missing_question_or_frame_fails(self):
+        self.assertEqual(self.run_check(GOOD.replace("- **Câu hỏi nhỏ:** gì?\n", "")), 1)
+        self.assertEqual(self.run_check(GOOD.replace("**Khung:** Leo hạng\n", "")), 1)
 
     def test_table_before_chapters_fails(self):
-        table = GOOD[GOOD.index("| Chương"):]
-        body = GOOD[: GOOD.index("| Chương")]
+        table = GOOD[GOOD.index("| Phần"):]
+        body = GOOD[: GOOD.index("| Phần")]
         self.assertEqual(self.run_check(table + "\n" + body), 1)
 
     def test_not_ready_fails_only_with_all_ready(self):

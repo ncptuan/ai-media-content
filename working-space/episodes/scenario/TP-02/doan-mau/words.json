@@ -1,0 +1,642 @@
+{
+ "s_001.mp3": {
+  "text": "Có một anh thua một trận quần vợt.",
+  "words": [
+   {
+    "w": "Có",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "một",
+    "start": 0.14,
+    "end": 0.32
+   },
+   {
+    "w": "anh",
+    "start": 0.32,
+    "end": 0.5
+   },
+   {
+    "w": "thua",
+    "start": 0.5,
+    "end": 0.74
+   },
+   {
+    "w": "một",
+    "start": 0.74,
+    "end": 0.94
+   },
+   {
+    "w": "trận",
+    "start": 0.94,
+    "end": 1.18
+   },
+   {
+    "w": "quần",
+    "start": 1.18,
+    "end": 1.42
+   },
+   {
+    "w": "vợt.",
+    "start": 1.42,
+    "end": 1.72
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Thua xong, anh ta được thưởng huân chương, có người gả con gái cho, được gọi là vĩ nhân.",
+  "words": [
+   {
+    "w": "Thua",
+    "start": 0.13,
+    "end": 0.53
+   },
+   {
+    "w": "xong,",
+    "start": 0.53,
+    "end": 0.79
+   },
+   {
+    "w": "anh",
+    "start": 1.03,
+    "end": 1.25
+   },
+   {
+    "w": "ta",
+    "start": 1.25,
+    "end": 1.41
+   },
+   {
+    "w": "được",
+    "start": 1.41,
+    "end": 1.57
+   },
+   {
+    "w": "thưởng",
+    "start": 1.57,
+    "end": 1.81
+   },
+   {
+    "w": "huân",
+    "start": 1.81,
+    "end": 2.03
+   },
+   {
+    "w": "chương,",
+    "start": 2.03,
+    "end": 2.31
+   },
+   {
+    "w": "có",
+    "start": 2.49,
+    "end": 2.77
+   },
+   {
+    "w": "người",
+    "start": 2.77,
+    "end": 2.95
+   },
+   {
+    "w": "gả",
+    "start": 2.95,
+    "end": 3.13
+   },
+   {
+    "w": "con",
+    "start": 3.13,
+    "end": 3.35
+   },
+   {
+    "w": "gái",
+    "start": 3.35,
+    "end": 3.53
+   },
+   {
+    "w": "cho,",
+    "start": 3.53,
+    "end": 3.77
+   },
+   {
+    "w": "được",
+    "start": 3.77,
+    "end": 4.03
+   },
+   {
+    "w": "gọi",
+    "start": 4.03,
+    "end": 4.25
+   },
+   {
+    "w": "là",
+    "start": 4.25,
+    "end": 4.37
+   },
+   {
+    "w": "vĩ",
+    "start": 4.37,
+    "end": 4.55
+   },
+   {
+    "w": "nhân.",
+    "start": 4.55,
+    "end": 4.77
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Ảo thật đấy.",
+  "words": [
+   {
+    "w": "Ảo",
+    "start": 0.15,
+    "end": 0.33
+   },
+   {
+    "w": "thật",
+    "start": 0.33,
+    "end": 0.55
+   },
+   {
+    "w": "đấy.",
+    "start": 0.55,
+    "end": 0.71
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Mấy nghìn người còn đứng lại, rồi có tiếng hô: sự đại bại vạn tuế!",
+  "words": [
+   {
+    "w": "Mấy",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "nghìn",
+    "start": 0.55,
+    "end": 0.75
+   },
+   {
+    "w": "người",
+    "start": 0.75,
+    "end": 0.97
+   },
+   {
+    "w": "còn",
+    "start": 0.97,
+    "end": 1.17
+   },
+   {
+    "w": "đứng",
+    "start": 1.17,
+    "end": 1.33
+   },
+   {
+    "w": "lại,",
+    "start": 1.33,
+    "end": 1.57
+   },
+   {
+    "w": "rồi",
+    "start": 1.91,
+    "end": 2.15
+   },
+   {
+    "w": "có",
+    "start": 2.15,
+    "end": 2.37
+   },
+   {
+    "w": "tiếng",
+    "start": 2.37,
+    "end": 2.59
+   },
+   {
+    "w": "hô:",
+    "start": 2.59,
+    "end": 2.87
+   },
+   {
+    "w": "sự",
+    "start": 3.17,
+    "end": 3.29
+   },
+   {
+    "w": "đại",
+    "start": 3.29,
+    "end": 3.47
+   },
+   {
+    "w": "bại",
+    "start": 3.47,
+    "end": 3.63
+   },
+   {
+    "w": "vạn",
+    "start": 3.63,
+    "end": 3.83
+   },
+   {
+    "w": "tuế!",
+    "start": 3.83,
+    "end": 4.09
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Cái này mình không bịa, trong truyện viết y như vậy.",
+  "words": [
+   {
+    "w": "Cái",
+    "start": 0.15,
+    "end": 0.31
+   },
+   {
+    "w": "này",
+    "start": 0.31,
+    "end": 0.45
+   },
+   {
+    "w": "mình",
+    "start": 0.45,
+    "end": 0.59
+   },
+   {
+    "w": "không",
+    "start": 0.59,
+    "end": 0.79
+   },
+   {
+    "w": "bịa,",
+    "start": 0.79,
+    "end": 1.09
+   },
+   {
+    "w": "trong",
+    "start": 1.09,
+    "end": 1.29
+   },
+   {
+    "w": "truyện",
+    "start": 1.29,
+    "end": 1.49
+   },
+   {
+    "w": "viết",
+    "start": 1.49,
+    "end": 1.67
+   },
+   {
+    "w": "y",
+    "start": 1.67,
+    "end": 1.81
+   },
+   {
+    "w": "như",
+    "start": 1.81,
+    "end": 1.99
+   },
+   {
+    "w": "vậy.",
+    "start": 1.99,
+    "end": 2.13
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Vậy phải thua kiểu gì mới lời được cỡ đó?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "phải",
+    "start": 0.55,
+    "end": 0.69
+   },
+   {
+    "w": "thua",
+    "start": 0.69,
+    "end": 0.99
+   },
+   {
+    "w": "kiểu",
+    "start": 0.99,
+    "end": 1.23
+   },
+   {
+    "w": "gì",
+    "start": 1.23,
+    "end": 1.41
+   },
+   {
+    "w": "mới",
+    "start": 1.41,
+    "end": 1.59
+   },
+   {
+    "w": "lời",
+    "start": 1.59,
+    "end": 1.79
+   },
+   {
+    "w": "được",
+    "start": 1.79,
+    "end": 1.93
+   },
+   {
+    "w": "cỡ",
+    "start": 1.93,
+    "end": 2.11
+   },
+   {
+    "w": "đó?",
+    "start": 2.11,
+    "end": 2.33
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Nhất là khi năm tháng trước, anh này vừa mất việc, ngồi phòng giam, trong túi có đúng chín xu.",
+  "words": [
+   {
+    "w": "Nhất",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "là",
+    "start": 0.55,
+    "end": 0.65
+   },
+   {
+    "w": "khi",
+    "start": 0.65,
+    "end": 0.83
+   },
+   {
+    "w": "năm",
+    "start": 0.83,
+    "end": 1.03
+   },
+   {
+    "w": "tháng",
+    "start": 1.03,
+    "end": 1.23
+   },
+   {
+    "w": "trước,",
+    "start": 1.23,
+    "end": 1.49
+   },
+   {
+    "w": "anh",
+    "start": 1.85,
+    "end": 2.05
+   },
+   {
+    "w": "này",
+    "start": 2.05,
+    "end": 2.25
+   },
+   {
+    "w": "vừa",
+    "start": 2.25,
+    "end": 2.51
+   },
+   {
+    "w": "mất",
+    "start": 2.51,
+    "end": 2.69
+   },
+   {
+    "w": "việc,",
+    "start": 2.69,
+    "end": 2.95
+   },
+   {
+    "w": "ngồi",
+    "start": 2.95,
+    "end": 3.27
+   },
+   {
+    "w": "phòng",
+    "start": 3.27,
+    "end": 3.49
+   },
+   {
+    "w": "giam,",
+    "start": 3.49,
+    "end": 3.83
+   },
+   {
+    "w": "trong",
+    "start": 3.83,
+    "end": 4.17
+   },
+   {
+    "w": "túi",
+    "start": 4.17,
+    "end": 4.45
+   },
+   {
+    "w": "có",
+    "start": 4.45,
+    "end": 4.59
+   },
+   {
+    "w": "đúng",
+    "start": 4.59,
+    "end": 4.75
+   },
+   {
+    "w": "chín",
+    "start": 4.75,
+    "end": 4.93
+   },
+   {
+    "w": "xu.",
+    "start": 4.93,
+    "end": 5.19
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Anh ấy là Xuân Tóc Đỏ, trong Số Đỏ của ông Vũ Trọng Phụng.",
+  "words": [
+   {
+    "w": "Anh",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "ấy",
+    "start": 0.55,
+    "end": 0.75
+   },
+   {
+    "w": "là",
+    "start": 0.75,
+    "end": 0.95
+   },
+   {
+    "w": "Xuân",
+    "start": 0.95,
+    "end": 1.21
+   },
+   {
+    "w": "Tóc",
+    "start": 1.21,
+    "end": 1.39
+   },
+   {
+    "w": "Đỏ,",
+    "start": 1.39,
+    "end": 1.65
+   },
+   {
+    "w": "trong",
+    "start": 1.89,
+    "end": 2.09
+   },
+   {
+    "w": "Số",
+    "start": 2.09,
+    "end": 2.29
+   },
+   {
+    "w": "Đỏ",
+    "start": 2.29,
+    "end": 2.51
+   },
+   {
+    "w": "của",
+    "start": 2.51,
+    "end": 2.67
+   },
+   {
+    "w": "ông",
+    "start": 2.67,
+    "end": 2.83
+   },
+   {
+    "w": "Vũ",
+    "start": 2.83,
+    "end": 3.05
+   },
+   {
+    "w": "Trọng",
+    "start": 3.05,
+    "end": 3.25
+   },
+   {
+    "w": "Phụng.",
+    "start": 3.25,
+    "end": 3.51
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Bạn gặp rồi, trong sách văn.",
+  "words": [
+   {
+    "w": "Bạn",
+    "start": 0.09,
+    "end": 0.35
+   },
+   {
+    "w": "gặp",
+    "start": 0.35,
+    "end": 0.55
+   },
+   {
+    "w": "rồi,",
+    "start": 0.55,
+    "end": 0.77
+   },
+   {
+    "w": "trong",
+    "start": 0.77,
+    "end": 0.95
+   },
+   {
+    "w": "sách",
+    "start": 0.95,
+    "end": 1.15
+   },
+   {
+    "w": "văn.",
+    "start": 1.15,
+    "end": 1.35
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Chỉ là hồi đó bận chép dàn ý nên không kịp cười.",
+  "words": [
+   {
+    "w": "Chỉ",
+    "start": 0.0,
+    "end": 0.68
+   },
+   {
+    "w": "là",
+    "start": 0.68,
+    "end": 0.78
+   },
+   {
+    "w": "hồi",
+    "start": 0.78,
+    "end": 0.98
+   },
+   {
+    "w": "đó",
+    "start": 0.98,
+    "end": 1.12
+   },
+   {
+    "w": "bận",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "w": "chép",
+    "start": 1.32,
+    "end": 1.54
+   },
+   {
+    "w": "dàn",
+    "start": 1.54,
+    "end": 1.78
+   },
+   {
+    "w": "ý",
+    "start": 1.78,
+    "end": 1.98
+   },
+   {
+    "w": "nên",
+    "start": 1.98,
+    "end": 2.18
+   },
+   {
+    "w": "không",
+    "start": 2.18,
+    "end": 2.42
+   },
+   {
+    "w": "kịp",
+    "start": 2.42,
+    "end": 2.66
+   },
+   {
+    "w": "cười.",
+    "start": 2.66,
+    "end": 2.9
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "source": "part_01.mp3",
+ "total": 31.68,
+ "sentences": [
+  {
+   "file": "voice-parts/s_001.mp3",
+   "start": 0.0,
+   "dur": 1.85,
+   "speech": [
+    0.0,
+    1.72
+   ],
+   "text": "Có một anh thua một trận quần vợt."
+  },
+  {
+   "file": "voice-parts/s_002.mp3",
+   "start": 1.85,
+   "dur": 4.98,
+   "speech": [
+    1.98,
+    6.62
+   ],
+   "text": "Thua xong, anh ta được thưởng huân chương, có người gả con gái cho, được gọi là vĩ nhân."
+  },
+  {
+   "file": "voice-parts/s_003.mp3",
+   "start": 6.83,
+   "dur": 1.38,
+   "speech": [
+    6.98,
+    7.54
+   ],
+   "text": "Ảo thật đấy."
+  },
+  {
+   "file": "voice-parts/s_004.mp3",
+   "start": 8.21,
+   "dur": 4.46,
+   "speech": [
+    8.36,
+    12.3
+   ],
+   "text": "Mấy nghìn người còn đứng lại, rồi có tiếng hô: sự đại bại vạn tuế!"
+  },
+  {
+   "file": "voice-parts/s_005.mp3",
+   "start": 12.67,
+   "dur": 2.78,
+   "speech": [
+    12.82,
+    14.8
+   ],
+   "text": "Cái này mình không bịa, trong truyện viết y như vậy."
+  },
+  {
+   "file": "voice-parts/s_006.mp3",
+   "start": 15.45,
+   "dur": 2.58,
+   "speech": [
+    15.6,
+    17.78
+   ],
+   "text": "Vậy phải thua kiểu gì mới lời được cỡ đó?"
+  },
+  {
+   "file": "voice-parts/s_007.mp3",
+   "start": 18.03,
+   "dur": 5.66,
+   "speech": [
+    18.18,
+    23.22
+   ],
+   "text": "Nhất là khi năm tháng trước, anh này vừa mất việc, ngồi phòng giam, trong túi có đúng chín xu."
+  },
+  {
+   "file": "voice-parts/s_008.mp3",
+   "start": 23.69,
+   "dur": 3.6,
+   "speech": [
+    23.84,
+    27.2
+   ],
+   "text": "Anh ấy là Xuân Tóc Đỏ, trong Số Đỏ của ông Vũ Trọng Phụng."
+  },
+  {
+   "file": "voice-parts/s_009.mp3",
+   "start": 27.29,
+   "dur": 1.35,
+   "speech": [
+    27.38,
+    28.64
+   ],
+   "text": "Bạn gặp rồi, trong sách văn."
+  },
+  {
+   "file": "voice-parts/s_010.mp3",
+   "start": 28.64,
+   "dur": 3.04,
+   "speech": [
+    28.64,
+    31.54
+   ],
+   "text": "Chỉ là hồi đó bận chép dàn ý nên không kịp cười."
+  }
+ ]
+}

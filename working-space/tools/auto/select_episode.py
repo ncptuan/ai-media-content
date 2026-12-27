@@ -5,18 +5,18 @@ Quy tắc: đọc các file planning theo thứ tự (trong file cấu hình), t
 lấy dòng đầu tiên có cột Status bắt đầu bằng "⬜" (chưa làm). Dòng "⏸ tạm hoãn" và mọi trạng thái khác bị bỏ qua.
 
 Dùng:
-  select_episode.py [--config FILE] [--planning-file FILE ...] [--episode PS-06] [--check-open] [--root DIR]
+  select_episode.py [--config FILE] [--planning-file FILE ...] [--episode TP-06] [--root DIR]
     --config         JSON {"planning_files": ["đường/dẫn/phrase_01_planning.md", ...]} (mặc định
                      working-space/channel_planning/auto-workflow.config.json)
     --planning-file  chỉ định file planning (lặp lại được), bỏ qua --config
     --episode        ép chọn đúng tập này, kể cả khi đang "⏸ tạm hoãn" hoặc đã làm (chạy tay)
-    --check-open     từ chối nếu trên remote đang có nhánh dở dang ps-*/stage-* (git ls-remote origin)
 In ra một dòng JSON: {"id", "title", "planning_file", "status_before", "forced"}.
-Mã thoát: 0 chọn được; 2 lỗi (không đọc được file, không thấy tập ép chọn); 3 hết tập khả dụng; 4 đang có tập dở dang."""
-import argparse, json, re, subprocess, sys
+Mã thoát: 0 chọn được; 2 lỗi (không đọc được file, không thấy tập ép chọn); 3 hết tập khả dụng."""
+import argparse, json, re, sys
 from pathlib import Path
 
 AVAILABLE = "⬜"
+ENOUGH = 3   # bằng DU trong chon_tap.py
 DEFAULT_CONFIG = "working-space/channel_planning/auto-workflow.config.json"
 ID_RE = re.compile(r"^[A-Za-z]+-\d+$")
 
@@ -53,27 +53,21 @@ def read_rows(path):
     return parse_table(p.read_text(encoding="utf-8"))
 
 
-def pr_merged(branch, root="."):
-    """True nếu nhánh có PR đã merge (gh pr list). Không hỏi được (không có gh, không có token) thì trả False: coi nhánh là còn mở."""
-    try:
-        r = subprocess.run(["gh", "pr", "list", "--head", branch, "--state", "merged", "--json", "number", "--jq", "length"],
-                           cwd=root, capture_output=True, text=True, timeout=60)
-        return r.returncode == 0 and int(r.stdout.strip() or 0) > 0
-    except (OSError, ValueError, subprocess.SubprocessError):
-        return False
+def config(root):
+    return json.loads((Path(root) / DEFAULT_CONFIG).read_text(encoding="utf-8"))
 
 
-def open_branches(root, merged=pr_merged):
-    """Nhánh ps-*/stage-* còn trên remote và CHƯA được merge. Nhánh đã merge (còn sót vì không tự xoá) không tính là dở dang."""
-    out = subprocess.run(["git", "ls-remote", "--heads", "origin", "refs/heads/ps-*/stage-*"], cwd=root,
-                         capture_output=True, text=True)
-    if out.returncode: raise RuntimeError(f"git ls-remote lỗi: {out.stderr.strip()}")
-    names = [ln.split("refs/heads/")[-1] for ln in out.stdout.splitlines() if "refs/heads/" in ln]
-    return [b for b in names if not merged(b, root)]
+def planning_files(root):
+    return [Path(root) / f for f in config(root)["planning_files"]]
 
 
-def select(planning_files, episode=None, branches=None):
-    """planning_files: danh sách đường dẫn. episode: ép chọn. branches: danh sách nhánh dở dang đã biết (None = không kiểm).
+def queue_length(root):
+    """Còn bao nhiêu tập ⬜. Dưới ENOUGH thì giai đoạn 1 đi tìm thêm."""
+    return sum(r["status"].startswith(AVAILABLE) for f in planning_files(root) for r in read_rows(f))
+
+
+def select(planning_files, episode=None):
+    """planning_files: danh sách đường dẫn. episode: ép chọn.
     Trả về (mã_thoát, dict_kết_quả_hoặc_thông_báo)."""
     if episode:
         for f in planning_files:
@@ -81,8 +75,6 @@ def select(planning_files, episode=None, branches=None):
                 if r["id"] == episode:
                     return 0, {"id": r["id"], "title": r["title"], "planning_file": str(f), "status_before": r["status"], "forced": True}
         return 2, f"không thấy {episode} trong {', '.join(map(str, planning_files))}"
-    if branches:
-        return 4, f"đang có tập dở dang: {', '.join(branches)}"
     for f in planning_files:
         for r in read_rows(f):
             if r["status"].startswith(AVAILABLE):
@@ -93,7 +85,7 @@ def select(planning_files, episode=None, branches=None):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config"); ap.add_argument("--planning-file", action="append"); ap.add_argument("--episode")
-    ap.add_argument("--check-open", action="store_true"); ap.add_argument("--root", default=".")
+    ap.add_argument("--root", default=".")
     a = ap.parse_args(argv)
     root = Path(a.root)
     try:
@@ -101,9 +93,8 @@ def main(argv=None):
         else:
             cfg = json.loads((root / (a.config or DEFAULT_CONFIG)).read_text(encoding="utf-8"))
             files = [root / f for f in cfg["planning_files"]]
-        branches = open_branches(root) if a.check_open and not a.episode else None
-        code, res = select(files, a.episode, branches)
-    except (OSError, ValueError, KeyError, RuntimeError) as e:
+        code, res = select(files, a.episode)
+    except (OSError, ValueError, KeyError) as e:
         print(f"lỗi: {e}", file=sys.stderr); return 2
     if code == 0: print(json.dumps(res, ensure_ascii=False))
     else: print(res, file=sys.stderr)

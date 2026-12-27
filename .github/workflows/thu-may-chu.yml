@@ -1,0 +1,47 @@
+# Thử máy chủ: chạy khô cả chuỗi bằng tập mẫu hai phần. Không gọi Claude, không cần R2, không đẩy nhánh, không mở PR.
+# Giọng và video là thật, nên đây là chỗ biết VieNeu và công cụ vẽ có chạy trên máy GitHub không, và mất bao lâu.
+name: Thử máy chủ
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  thu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: "22" }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/huggingface
+          key: model-${{ hashFiles('working-space/tools/ci/voice.pin', 'working-space/tools/ci/requirements-align-linux.txt') }}
+      - name: Cài công cụ
+        env:
+          LEMO_TOKEN: ${{ secrets.LEMO_TOKEN }}
+        run: sh working-space/tools/ci/setup-env.sh system lemo align voice claude check
+      - name: Cài Claude Code
+        run: npm install -g --no-audit --no-fund @anthropic-ai/claude-code@2.1.358
+      - name: Lệnh của các skill có chạy được trong Claude Code không (API giả, không tốn hạn mức)
+        run: python3 -B working-space/tools/auto/probe_shell.py
+      - name: Test
+        run: uv run --no-project --with pytest,pyyaml,numpy,scipy,soundfile python -m pytest -q tests
+      - name: Chạy khô giai đoạn 1
+        run: python3 -B working-space/tools/auto/stage1.py --dry-run --no-remote --tap TP-02
+      - name: Chạy giai đoạn 2 với giọng và video thật
+        run: |
+          python3 -B working-space/tools/auto/stage2.py make TP-02 --thu
+          python3 -B working-space/tools/auto/stage2.py finish TP-02 --thu --no-remote
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: video-thu
+          path: working-space/publish/media/TP-02/**/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore

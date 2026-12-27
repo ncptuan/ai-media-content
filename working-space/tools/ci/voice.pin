@@ -1,0 +1,4 @@
+# Bản ghim của model giọng. Đổi bản = giọng đọc có thể đổi: nghe lại trước khi dùng.
+# Lấy từ máy chủ kênh ngày 2026-12-27, là bản đã đọc đoạn mẫu được duyệt.
+pnnbao-ump/VieNeu-TTS-v3-Turbo b5daee790bf7f94da74232259b4d8388dd2b80a7 config.json onnx_update/*
+OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae codec_browser_onnx_meta.json *.onnx *.data

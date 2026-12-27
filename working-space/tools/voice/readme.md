@@ -1,15 +1,59 @@
 # Voice: tạo giọng đọc cho kịch bản
 
 `render_voice.py` đọc một file kịch bản (`script.vi.txt`) và xuất ra một file mp3 giọng đọc.
-Có bốn engine (edge, azure, vbee: gen từng câu; elevenlabs: mặc định gen cả chương một lượt, xem mục ElevenLabs):
+**Giọng của kênh: VieNeu-TTS, giọng Phạm Tuyên**, chạy ngay trên máy (chủ kênh chọn ngày 2026-12-26). Luôn thêm `--engine vieneu`, vì mặc định của công cụ vẫn là ElevenLabs.
+
+Có năm engine (vieneu: đọc từng dòng rồi nối thành một bản liền; edge, azure, vbee: gen từng câu; elevenlabs: mặc định gen cả chương một lượt, xem mục ElevenLabs):
 
 | Engine | Chi phí | Ghi chú |
 |---|---|---|
+| **`vieneu` (giọng của kênh)** | Miễn phí, không cần mạng | Giọng Việt chạy trên máy. Xem mục VieNeu. |
 | `edge` (khuyên dùng để thử) | Miễn phí | Giọng `vi-VN-HoaiMyNeural`, đọc tên tiếng Anh khá tốt. Dùng endpoint không chính thức của Microsoft, **chưa rõ quyền dùng thương mại**. |
 | `elevenlabs` (mặc định) | Trả phí | Cần API key và voice ID. Hiểu tag cảm xúc ở model v3. |
 | `vbee` | Trả phí (credit) | Giọng Việt, có giọng cộng đồng như NoNa Phạm. Xem mục Vbee. |
 
-Edge TTS gọi endpoint không chính thức của Microsoft, không có giấy phép dùng thương mại rõ ràng; kênh dùng Vbee hoặc ElevenLabs.
+Edge TTS gọi endpoint không chính thức của Microsoft, không có giấy phép dùng thương mại rõ ràng, nên chỉ dùng để thử.
+
+## Chạy với VieNeu (giọng của kênh)
+
+Từ thư mục gốc của repo:
+
+```bash
+python3 working-space/tools/voice/render_voice.py \
+  working-space/episodes/scenario/TP-XX/script/section_XX/script.vi.txt \
+  --engine vieneu \
+  --out working-space/episodes/scenario/TP-XX/script/section_XX/voice.mp3
+```
+
+Một chương hai phút mất khoảng hai phút trên Apple M3 Pro. Lệnh làm ba việc:
+
+1. **Đọc từng dòng kịch bản.** Các câu trong một dòng được đọc liền một hơi, nên đừng tách câu đùa ra khỏi câu dẫn của nó.
+2. **Nghe lại bằng whisper.** Dòng nào lệch chữ thì đọc lại, nhiều nhất sáu lần, rồi giữ bản rõ nhất.
+3. **Nối thành một bản liền rồi cắt câu** bằng `tools/align/align_longtake.py`. File ra giống hệt kiểu ElevenLabs một lượt, nên các bước dựng hình không phải đổi gì.
+
+Cuối lệnh in ra những dòng whisper vẫn nghe lệch. **Nghe các dòng đó bằng tai:** có khi whisper nghe nhầm ("nhặt" thành "nhạt", giọng macOS cũng bị), có khi giọng này đọc không rõ thật. Chữ "goá" luôn bị đọc thành "quá", viết kiểu nào cũng vậy, nên hãy dùng chữ khác ("đã hai đời chồng").
+
+| Muốn | Làm |
+|---|---|
+| Đọc lại dòng 12 và 15 vì nghe chưa ưng | Chạy lại lệnh trên, thêm `--reroll 12,15`. Các dòng khác giữ nguyên |
+| Nghỉ lâu hơn trước hoặc sau câu đùa | Thêm thẻ `[beat]` vào **cuối** dòng: nghỉ thêm 0,3 giây sau dòng đó. Engine khác bỏ qua thẻ này |
+| Đổi quãng nghỉ chung giữa các dòng | `--pause 0.6` (mặc định 0,6 giây) |
+| Thử một câu | `~/.venvs/vieneu/bin/python working-space/tools/voice/vieneu_tts.py "Xin chào." --out /tmp/t.wav` |
+| Xem hoặc thử giọng khác | `vieneu_tts.py --list-voices`, rồi `--vieneu-voice "Tên giọng"` |
+
+- **Không chỉnh được tốc độ đọc.** Các thẻ cảm xúc như `[wry]` chỉ để người viết nhớ, giọng này không đọc theo.
+- **Bản đã duyệt không tự đổi.** Cùng chữ, cùng giọng, cùng số bản thì ra đúng một file. `voice-parts/takes.json` ghi mỗi dòng đang dùng bản số mấy; giữ file này trong git là dựng lại được y hệt.
+- **Ghi nguồn khi đăng:** "Giọng đọc tạo bằng máy (VieNeu-TTS)". Đừng ghi "giọng Phạm Tuyên", người xem dễ tưởng là nhạc sĩ Phạm Tuyên.
+
+### Cài một lần
+
+```bash
+uv venv --python 3.12 ~/.venvs/vieneu
+uv pip install --python ~/.venvs/vieneu/bin/python 'vieneu==3.9.1'
+HF_HUB_OFFLINE=0 ~/.venvs/vieneu/bin/python working-space/tools/voice/vieneu_tts.py "Xin chào." --out /tmp/t.wav   # tải mô hình, khoảng 570 MB
+```
+
+Giữ đúng bản 3.9.1: tên giọng đổi giữa các bản. Cần thêm `~/.venvs/align` để nghe lại và cắt câu (cách cài ở mục ElevenLabs) và `ffmpeg`. Quyền dùng, số đo và cách gỡ: [giong-doc.md](../../docs/research-ngach-giai-tri-viral/digests/giong-doc.md).
 
 ## Chạy với Edge TTS (miễn phí)
 
@@ -162,7 +206,7 @@ Vbee không trả mốc từng từ. Phiên âm tên riêng (ví dụ `Ma-nơ-x�
 
 ## Định dạng kịch bản
 
-- Mỗi dòng bắt đầu bằng `Narrator:`, có thể kèm tag như `[serious]`.
+- Mỗi dòng bắt đầu bằng `Narrator:`, có thể kèm tag như `[serious]`. Cuối dòng có thể thêm `[beat]` để nghỉ lâu hơn (chỉ VieNeu dùng).
 - Dòng bắt đầu bằng `#` bị bỏ qua.
 - Nếu muốn phiên âm tên riêng, thêm vào `pronounce.json` (khóa là cách viết gốc, giá trị là cách đọc bằng tiếng Việt).
 

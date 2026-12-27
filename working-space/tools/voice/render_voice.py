@@ -7,6 +7,8 @@ voices.json / chunk / stitch layout, but one voice and the plain TTS endpoint.
 Script format: plain text. Paragraphs are separated by a blank line and are never
 split mid-paragraph. Lines starting with '#' are ignored.
 
+The channel's voice is --engine vieneu (runs on this machine, see render_vieneu).
+
 Usage (--engine edge|azure|vbee|elevenlabs all write voice-parts/s_NNN.mp3 + gap.mp3 + one voice.mp3; edge is free; needs `pip install edge-tts` and ffmpeg):
     cp .env.example .env              # put ELEVENLABS_API_KEY in .env
     cp voices.example.json voices.json
@@ -17,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import hashlib
 import json
 import os
 import re
@@ -47,11 +50,12 @@ def load_env(path: Path) -> None:
 
 SPEAKER_RE = re.compile(r"^\s*Narrator\s*:\s*", re.IGNORECASE)
 TAG_RE = re.compile(r"\[[^\]\n]{1,40}\]\s*")
+BEAT_RE = re.compile(r"\[beat\]\s*", re.IGNORECASE)  # at the end of a line: hold the pause longer (vieneu); never spoken
 
 
 def clean_line(line: str, keep_tags: bool) -> str:
-    """Drop the 'Narrator:' label; drop [serious]-style tags unless the model reads them (v3)."""
-    line = SPEAKER_RE.sub("", line)
+    """Drop the 'Narrator:' label and [beat]; drop [serious]-style tags unless the model reads them (v3)."""
+    line = BEAT_RE.sub("", SPEAKER_RE.sub("", line))
     if not keep_tags:
         line = TAG_RE.sub("", line)
     return line.strip()
@@ -367,6 +371,142 @@ def render_longtake(args: argparse.Namespace) -> None:
     subprocess.run([str(py), str(align), str(out.parent)], check=True)
 
 
+VIENEU_VOICE = "Phạm Tuyên"  # the channel's voice, picked by the owner on 2026-12-26
+VIENEU_PAUSE = 0.6  # seconds between lines; the listening test the owner approved used 0.5-0.7
+BEAT = 0.3         # added to the pause by each [beat]
+
+
+def parse_takes(text: str, pronounce: list | None = None) -> list[tuple[str, int]]:
+    """One script line = one take, so its sentences stay in one breath. -> (spoken text, number of [beat] after it)."""
+    for pat, repl in pronounce or []:
+        text = pat.sub(repl, text)
+    rows = [(clean_line(raw, False), len(BEAT_RE.findall(raw))) for raw in text.splitlines() if not raw.strip().startswith("#")]
+    rows = [r for r in rows if r[0]]
+    if not rows:
+        raise SystemExit("Script is empty.")
+    return rows
+
+
+def take_key(voice: str, text: str) -> str:
+    return hashlib.sha1(f"{voice}\n{text}".encode()).hexdigest()[:12]
+
+
+def live_takes(line: dict) -> dict:
+    return {n: t for n, t in line["takes"].items() if not t.get("rejected")}
+
+
+def best_take(line: dict) -> str | None:
+    """Number of the clearest take the owner has not rejected; the earliest one on a tie."""
+    live = live_takes(line)
+    return min(live, key=lambda n: (live[n]["wrong"], int(n)), default=None)
+
+
+def settled(line: dict) -> bool:
+    """Stop reading a line once a take is word-perfect, once three takes leave a single doubtful word (mostly whisper's
+    own mistake: it mishears the same word in every take), or after six takes."""
+    wrong = [t["wrong"] for t in live_takes(line).values()]
+    return bool(wrong) and (min(wrong) == 0 or (min(wrong) == 1 and len(wrong) >= 3) or len(wrong) >= 6)
+
+
+def takes_to_read(book: dict) -> list[tuple[str, str]]:
+    """(line key, take number) of the next reading of every line that is not settled."""
+    return [(key, str(len(line["takes"]) + 1)) for key, line in book.items() if not settled(line)]
+
+
+def loudness(path: Path) -> float:
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af", "ebur128", "-f", "null", "-"],
+                         check=True, capture_output=True, text=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1])
+
+
+def level_take(src: Path, dst: Path, target: float = -17) -> None:
+    """VieNeu speaks quietly (about -23 LUFS). SPEECH_FILTER adds 3 dB later, so -17 here gives a voice.mp3 near -14."""
+    gain = target - loudness(src)
+    for _ in range(4):  # the limiter eats part of the gain, so measure and correct
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af",
+                        f"volume={gain:.2f}dB,alimiter=limit=0.66:attack=5:release=50:level=disabled",
+                        "-ar", "48000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "192k", str(dst)], check=True)
+        off = target - loudness(dst)
+        if abs(off) < 0.2:
+            return
+        gain += 1.5 * off
+
+
+def render_vieneu(args: argparse.Namespace) -> None:
+    """VieNeu-TTS on this machine. Whisper listens to every line, and a line with a wrong word is read again (see
+    settled). The clearest takes are joined into one reading, voice-parts/part_01.mp3, which align_longtake.py
+    cuts exactly like an ElevenLabs long take, so the video steps see no difference."""
+    py, ear = (Path.home() / ".venvs" / name / "bin" / "python" for name in ("vieneu", "align"))
+    if not py.exists():  # where the owner's Mac has it since the first trial
+        py = Path.home() / ".cache" / "vieneu-tts" / "venv" / "bin" / "python"
+    if not py.exists():
+        raise SystemExit(f"Missing {py}. Install it once: readme.md, section VieNeu.")
+    rows = parse_takes(args.script.read_text(encoding="utf-8"), load_pronounce(args.pronounce, episode_pronounce_path(args.script)))
+    out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
+    part_dir = out.parent / f"{out.stem}-parts"
+    wav_dir, book_file, job_file = part_dir / "takes", part_dir / "takes.json", part_dir / "takes" / "jobs.json"
+    wav_dir.mkdir(parents=True, exist_ok=True)
+    keys = [take_key(args.vieneu_voice, text) for text, _ in rows]
+    # takes.json: every take read so far, how many words are off, and which ones the owner rejected. Text only, so it can go to git
+    # and rebuild the same audio on another day.
+    old = json.loads(book_file.read_text(encoding="utf-8")) if book_file.exists() else {}
+    book = {k: old.get(k) or {"voice": args.vieneu_voice, "text": text, "takes": {}} for k, (text, _) in zip(keys, rows)}
+    for n in args.reroll:
+        if not 1 <= n <= len(rows):
+            raise SystemExit(f"--reroll {n}: the script has lines 1 to {len(rows)}.")
+        if best_take(book[keys[n - 1]]):
+            book[keys[n - 1]]["takes"][best_take(book[keys[n - 1]])]["rejected"] = True
+
+    def wav(key: str, take: str) -> Path:
+        return wav_dir / f"{key}_{take}.wav"
+
+    def run(python: Path, script: Path, flag: list[str], data, *more: str) -> None:
+        job_file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        subprocess.run([str(python), str(script), *flag, str(job_file), *more], check=True, stdout=subprocess.DEVNULL,
+                       env={**os.environ, "HF_HUB_DISABLE_PROGRESS_BARS": "1"})
+
+    def read(todo: list[tuple[str, str]]) -> None:
+        run(py, HERE / "vieneu_tts.py", ["--jobs"],
+            [{"text": book[k]["text"], "voice": args.vieneu_voice, "take": int(n), "wav": str(wav(k, n))} for k, n in todo])
+
+    if not ear.exists():
+        print(f"Missing {ear}: takes are not checked by whisper, listen to every line.", file=sys.stderr)
+    while todo := takes_to_read(book):
+        print(f"đọc {len(todo)} dòng...", flush=True)
+        read(todo)
+        heard = [{"wrong": 0, "miss": [], "unchecked": True} for _ in todo]
+        if ear.exists():
+            scores = wav_dir / "scores.json"
+            run(ear, HERE.parent / "align" / "score_takes.py", [], [{"text": book[k]["text"], "wav": str(wav(k, n))} for k, n in todo], str(scores))
+            heard = json.loads(scores.read_text(encoding="utf-8"))
+            scores.unlink()
+        for (k, n), result in zip(todo, heard):
+            book[k]["takes"][n] = result
+        book_file.write_text(json.dumps(book, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    chosen = [(k, best_take(book[k])) for k in keys]
+    missing = [c for c in dict.fromkeys(chosen) if not wav(*c).exists()]  # takes.json came from git, the audio did not
+    if missing:
+        read(missing)
+    gaps = [args.pause + BEAT * beats for _, beats in rows[:-1]] + [0]
+    joined, part = wav_dir / "joined.wav", part_dir / "part_01.mp3"
+    run(py, HERE / "vieneu_tts.py", ["--join"], {"out": str(joined), "takes": [{"wav": str(wav(*c)), "gap": g} for c, g in zip(chosen, gaps)]})
+    level_take(joined, part)
+    (part_dir / "part_01.txt").write_text(f"vieneu|{args.vieneu_voice}|{gaps}\n" + "\n".join(t for t, _ in rows), encoding="utf-8")
+    for f in [joined, job_file, *(f for f in wav_dir.glob("*_*.wav") if f not in {wav(*c) for c in chosen})]:
+        f.unlink()  # any take can be read again, identical, from its number
+
+    doubt = [f"{i} ({', '.join(book[k]['takes'][n]['miss'])})" for i, (k, n) in enumerate(chosen, 1) if book[k]["takes"][n]["miss"]]
+    print(f"{len(rows)} dòng, giọng {args.vieneu_voice}. " + (f"Whisper còn nghe lệch ở dòng: {'; '.join(doubt)}. Nghe lại bằng tai; "
+          "muốn đọc lại dòng nào thì chạy lại lệnh này kèm --reroll <số dòng>." if doubt else "Whisper nghe đúng mọi chữ."), flush=True)
+    script_here = out.parent / "script.vi.txt"
+    if ear.exists() and out.name == "voice.mp3" and script_here.exists() and script_here.samefile(args.script):
+        subprocess.run([str(ear), str(HERE.parent / "align" / "align_longtake.py"), str(out.parent)], check=True)
+    else:  # a trial outside a chapter folder: just the audio, no sentence cutting
+        stitch([part], out)
+        print(f"-> {out}")
+
+
 def stitch(parts: list[Path], out: Path) -> None:
     ffmpeg = shutil.which("ffmpeg")
     if ffmpeg:
@@ -396,13 +536,17 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=None, help="elevenlabs longtake: re-roll a take with a bad pronunciation")
     ap.add_argument("--similarity", type=float, default=0.9)
     ap.add_argument("--style", type=float, default=0.0)
-    ap.add_argument("--engine", choices=["elevenlabs", "edge", "azure", "vbee"], default="elevenlabs",
-                    help="edge = free Microsoft Edge TTS (unofficial endpoint; licence for commercial use unclear); "
+    ap.add_argument("--engine", choices=["elevenlabs", "edge", "azure", "vbee", "vieneu"], default="elevenlabs",
+                    help="vieneu = the channel's voice, runs on this machine, free; "
+                         "edge = free Microsoft Edge TTS (unofficial endpoint; licence for commercial use unclear); "
                          "azure = official Azure AI Speech (needs AZURE_SPEECH_KEY/REGION in .env)")
     ap.add_argument("--edge-voice", "--azure-voice", dest="edge_voice", default=EDGE_VOICE,
                     help="edge/azure voice name, e.g. vi-VN-NamMinhNeural")
     ap.add_argument("--vbee-voice", default="hn_female_ngochuyen_full_48k-fhg", help="vbee voiceCode (realtime: 5 female voices; see vbee_tts.py --list-voices)")
     ap.add_argument("--vbee-mode", choices=["auto", "sync", "async"], default="auto", help="vbee: realtime (<=300 chars), Batch API, or auto (realtime, else Batch)")
+    ap.add_argument("--vieneu-voice", default=VIENEU_VOICE, help="vieneu voice name (list: ~/.venvs/vieneu/bin/python vieneu_tts.py --list-voices)")
+    ap.add_argument("--reroll", type=lambda v: [int(n) for n in v.split(",")], default=[], metavar="12,15",
+                    help="vieneu: drop the current take of these script lines and read them again")
     ap.add_argument("--speed", type=float, default=1.0, help="vbee speaking speed, 0.25-1.9")
     ap.add_argument("--pitch", default="+0Hz", help="edge: pitch, e.g. +8Hz (higher = brighter) or -5Hz")
     ap.add_argument("--volume", default="+0%", help="edge: volume, e.g. +10%%")
@@ -410,12 +554,17 @@ def main() -> None:
     ap.add_argument("--mode", choices=["auto", "longtake", "sentence"], default="auto",
                     help="longtake = whole chapter in one request, then align_longtake.py cuts it (elevenlabs only, default there); "
                          "sentence = one request per sentence (default for edge/azure; also for elevenlabs when trying one line)")
-    ap.add_argument("--pause", type=float, default=0.25, help="edge/azure: seconds of silence between sentences")
+    ap.add_argument("--pause", type=float, default=None,
+                    help=f"seconds of silence between sentences (default 0.25); vieneu: between script lines (default {VIENEU_PAUSE})")
     args = ap.parse_args()
+    if args.pause is None:
+        args.pause = VIENEU_PAUSE if args.engine == "vieneu" else 0.25
 
     load_env(HERE / ".env")
     mode = args.mode if args.mode != "auto" else ("longtake" if args.engine == "elevenlabs" else "sentence")
-    if mode == "longtake":
+    if args.engine == "vieneu":
+        render_vieneu(args)
+    elif mode == "longtake":
         if args.engine != "elevenlabs":
             raise SystemExit("--mode longtake is for --engine elevenlabs only.")
         render_longtake(args)

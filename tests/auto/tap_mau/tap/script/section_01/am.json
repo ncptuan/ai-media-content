@@ -1,0 +1,9 @@
+{
+  "tat_nhac": [[3, "Ảo"], [5, "không bịa"], [10, "không kịp"]],
+  "tieng": [
+    [1, "thua", "nay", 0.5], [2, "huân chương", "chuong", 0.45], [2, "gả con", "bup", 0.6], [2, "vĩ nhân", "uych", 0.6],
+    [3, "Ảo", "bup", 0.5], [4, "sự đại bại", "reo", 0.5], [5, "Cái", "giay", 0.4], [5, "không bịa", "but", 0.35],
+    [6, "kiểu gì", "bup", 0.5], [6, "lời", "uych", 0.35], [7, "mất việc", "uych", 0.45], [7, "phòng giam", "sat", 0.5],
+    [7, "chín xu", "xu", 0.4], [8, "Số Đỏ", "uych", 0.45], [10, "chép", "but", 0.4], [10, "không kịp", "bup", 0.45]
+  ]
+}

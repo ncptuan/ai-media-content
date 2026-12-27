@@ -1,0 +1,91 @@
+---
+topic: Ngách giải trí dễ viral và dễ kiếm lợi nhuận cho kênh video tiếng Việt
+type: market
+decision: Chọn ngách nội dung mới cho kênh Dart Media (thay hoặc chỉnh hướng bình luận có dẫn chứng)
+preset: standard, chạy inline, không subagent
+created: 2026-12-26T10:51
+---
+
+- (decision) Kế hoạch: 5 mảng (luật kiếm tiền; chính sách AI và faceless; tín hiệu viral; cạnh tranh ở Việt Nam; khả năng sản xuất), rồi chấm điểm chọn ngách. Chạy luôn không chờ duyệt kế hoạch vì yêu cầu của chủ kênh đã rõ
+- (decision) Yêu cầu dùng để lọc (giả định, chủ kênh chưa chốt): một người làm được bằng dây chuyền hiện có, không lộ mặt; không vi phạm chính sách kiếm tiền YouTube; không đụng đề tài chủ kênh đã loại; có đường thu tiền ngoài quảng cáo
+- (assumption) Không tra trang công khai của hai kênh cũ vì không muốn đưa định danh kênh ra dịch vụ ngoài khi chủ kênh chưa yêu cầu; chẩn đoán dựa trên file trong repo và lịch sử git
+- (claim) ref=[1] status=verified class=policy pub=2026-08 — Từ 1/2/2027 người mới vào YPP cần 1.000 sub và 8.000 giờ xem trong 365 ngày hoặc 20 triệu lượt xem Shorts trong 90 ngày (blog.youtube 10/8/2026, support.google.com/youtube/answer/12843009)
+- (claim) ref=[2] status=verified class=policy pub=2026-08 — Từ 1/2/2027 muốn nhận tiền quảng cáo Shorts phải giữ 10 triệu lượt xem Shorts trong 90 ngày (support.google.com/youtube/answer/12504220)
+- (claim) ref=[3] status=verified class=policy pub=2026-07 — YouTube không cho kiếm tiền: nội dung chung chung hoặc lặp theo mẫu; nội dung gây sốc, thao túng cảm xúc; nhân vật AI đóng vai chuyên gia về sức khoẻ, pháp lý, tài chính, chính trị (support.google.com/youtube/answer/1311392)
+- (claim) ref=[4] status=verified class=policy pub=2026-08 — Mốc sớm 500 sub và 3.000 giờ xem/năm hoặc 3 triệu view Shorts/90 ngày mở tiền ủng hộ, YouTube Shopping, Creator Partnerships; không đổi từ 1/2/2027 (Help 12843009)
+- (claim) ref=[5] status=verified class=policy pub=2026-08 — Từ 24/8/2026 lượt xem tính từ khung hình đầu; tiền và phân tích vẫn theo engaged view (blog.youtube 19/8/2026)
+- (claim) ref=[6] status=verified class=policy pub=2026-12 — YouTube Shopping affiliate mở cho Việt Nam, cần trong YPP (Help 13376398)
+- (claim) ref=[7] status=unverified class=pricing pub=2026-10 — Người làm nhận 0,25 đến 1 USD/1.000 view dài, 0,01 đến 0,04 USD/1.000 view Shorts với khán giả Việt (BlueDigital, số tham khảo; Tino 11/2025 cùng cỡ)
+- (claim) ref=[8] status=verified class=regulatory pub=2026-05 — Nghị định 174/2026: phạt 30 đến 50 triệu và khoá kênh nếu xuyên tạc lịch sử, xúc phạm tôn giáo; 20 đến 30 triệu nếu dùng tác phẩm chưa được phép (VietnamPlus, cổng Hà Tĩnh)
+- (claim) ref=[9] status=unverified class=regulatory pub=2026-03 — Luật AI hiệu lực 1/3/2026 buộc gắn nhãn AI mô phỏng người thật hoặc tái hiện sự kiện thật (cổng Đà Nẵng, một nguồn)
+- (claim) ref=[10] status=verified class=policy pub=2026-12 — YouTube không buộc khai báo AI với hoạt hình không giống thật (Help 14328491)
+- (claim) ref=[11] status=verified class=market pub=2026-12 — Đợt siết kiếm tiền cuối 2026 trúng nhiều kênh Việt, gồm kênh lịch sử chạy AI (Znews 24/12/2026)
+- (claim) ref=[12] status=verified class=market pub=2026-11 — The Paint Explainer (2,02 triệu sub) bị tắt kiếm tiền rồi đăng video cảm ơn 5 ngày sau (mô tả video 13 và 18/11/2026; Znews 24/12/2026)
+- (claim) ref=[13] status=unverified class=market pub=2026-10 — EWU bị tắt 29/10, mở lại 31/10/2026 (Dexerto, một nguồn)
+- (claim) ref=[14] status=unverified class=market pub=2026-12 — SAY SỬ tự ghi kênh đang bị tắt kiếm tiền (mô tả video 24/12/2026, chỉ có lời của kênh)
+- (claim) ref=[15] status=verified class=measurement pub=2026-12 — Văn Vở 499.000 sub, trung vị 680.000 view trên 30 video dài gần nhất (đo trực tiếp)
+- (claim) ref=[16] status=verified class=measurement pub=2026-10 — 1977 Vlog đạt 1 triệu sub sau 4 video, trung vị 2,9 triệu (CafeF 1/10/2026; đo trực tiếp)
+- (claim) ref=[17] status=verified class=measurement pub=2026-12 — SAMURICE 374.000 sub; video thần thoại Bắc Âu 482.363 và 547.926 view (đo trực tiếp)
+- (claim) ref=[18] status=verified class=measurement pub=2026-12 — Không Hề Cợt Nhả lập 18/8/2025, 61.800 sub, trung vị 72.000; đã chuyển sang kênh mới 7/2026 (đo trực tiếp)
+- (claim) ref=[19] status=verified class=measurement pub=2026-12 — Sử Bỏ Túi lập 12/11/2026, 769 sub, 262.900 view; video cao nhất 104.792 và 98.439 (đo trực tiếp)
+- (claim) ref=[20] status=verified class=measurement pub=2026-12 — Việt Thần Ký: cùng truyện Sơn Tinh Thủy Tinh, bản nghiêm túc 862 view, bản xuyên không 98.940 view (đo trực tiếp)
+- (claim) ref=[21] status=verified class=measurement pub=2026-12 — Chuyện Qua Kính 381 sub, Short về Zeus 259.211 view (đo trực tiếp)
+- (claim) ref=[22] status=unverified class=market pub=2026-09 — Hài là thể loại dẫn đầu với nội dung Việt, 73% (Q&Me qua Tuổi Trẻ 11/9/2026; một khảo sát)
+- (claim) ref=[23] status=verified class=market pub=2026-11 — Văn Vở có video gắn link game Honkai: Star Rail, 462.803 view (mô tả video 25/11/2026)
+- (claim) ref=[25] status=unverified class=market pub=2026-10 — Thỏ Bảy Màu gọi vốn 1,6 tỉ đồng năm 2023; quảng cáo là dòng tiền ngắn hạn (Znews 1/10/2026)
+- (claim) ref=[26] status=unverified class=market pub=2023-08 — Sử Hộ Vương gọi hơn 300 triệu đồng từ 800 người, bị phản ứng vì đùa về nhân vật lịch sử Việt (GearVN)
+- (claim) ref=[27] status=verified class=policy pub=2026-12 — TikTok chưa trả tiền theo lượt xem cho tài khoản Việt Nam; affiliate cần 1.000 người theo dõi (SEONGON 7/12/2026; Viettel Store 4/10/2026)
+- (claim) ref=[28] status=verified class=policy pub=2026-11 — Facebook Content Monetization theo lời mời, Việt Nam chưa trong danh sách phần quảng cáo; tiền nhận được không đáng kể (QUASA 26/11/2026; VnReview 14/5/2026)
+- (claim) ref=[29] status=unverified class=market pub=2026-12 — Chỉ 0,48% phim ngắn AI trên Douyin vượt 100 triệu view nửa đầu 2026 (aFamily, dẫn DataEye)
+- (claim) ref=[30] status=verified class=policy pub=2026-12 — YouTube lồng tiếng tự động từ tiếng Việt sang tiếng Anh (Help 15569972)
+- (claim) ref=[31] status=verified class=measurement pub=2026-12 — Hòa Thân: video 524.307, 152.005, 128.846, 35.239 view (đo trực tiếp)
+- (claim) ref=[32] status=verified class=measurement pub=2026-12 — Thần thoại Hy Lạp tiếng Việt: 5.862.846 (Văn Vở) và 1.010.022 (hài độc thoại Saigon Tếu) (đo trực tiếp)
+- (decision) Chọn A (kể lại chuyện quen theo giọng hài, vẽ tay, nhân vật dẫn cố định) với 76/100; đứng đầu ở cả 4 cách đặt trọng số
+- (decision) Dự phòng là C (tất cả X trong N phút); D (hướng bình luận việc làm và tiền) tạm hoãn, không xoá
+- (decision) Bỏ Võ Tắc Thiên khỏi loạt tập đầu vì 8 video đo được chủ yếu dưới 6.500 view; đưa Hòa Thân lên đầu
+- (decision) Không đưa cõi âm vào loạt tập đầu dù là video 98.439 view, vì gần ranh giới đề tài tôn giáo chủ kênh đã loại; để chủ kênh quyết
+- (question) Vì sao SAY SỬ bị tắt kiếm tiền
+- (question) Giá tài trợ thật cho kênh kể chuyện 10.000 đến 100.000 sub ở Việt Nam
+- (question) Số Studio của hai kênh cũ: giữ chân, tỉ lệ bấm, nguồn xem, quốc gia
+- (claim) ref=[24] status=verified class=market pub=2026-03 — Không Hề Cợt Nhả gắn link game x7game (7/2 và 27/2/2026) và sàn XM (13/3 và 30/3/2026) trong mô tả video (đọc trực tiếp)
+- (claim) ref=[33] status=verified class=measurement pub=2026-12 — Me xừ Đức lập 3/6/2024, 184.000 sub, 58 video, 25,2 triệu view; 7 video kể lại truyện từ 94.313 đến 2.116.161, trung vị 290.162 (đo trực tiếp)
+- (claim) ref=[34] status=verified class=measurement pub=2026-12 — Kiến Cỏ lập 3/4/2024, 1.040 sub; 8 tập hoạt hình hài văn học 1.936 đến 11.609 view, trung vị khoảng 3.000 (đo trực tiếp)
+- (claim) ref=[35] status=verified class=market pub=2026-12 — Me xừ Đức gắn link điện thoại ở CellphoneS trên video Số Đỏ, link game HoYoverse trên video 24/12/2026, link sách trên Shopee ở video Giông Tố (đọc trực tiếp mô tả)
+- (claim) ref=[36] status=unverified class=market pub=2025-09 — Video cao nhất của Me xừ Đức (2.116.161 view) tự ghi đã tắt kiếm tiền do vi phạm chính sách (chỉ có lời của kênh)
+- (claim) ref=[37] status=verified class=measurement pub=2026-12 — Văn Vở: Tắt Đèn 1.991.243, Chí Phèo 1.840.489, Số Đỏ 1.635.239 view (đo trực tiếp)
+- (claim) ref=[38] status=verified class=regulatory pub=2021-03 — Quyền tài sản với tác phẩm hết sau 50 năm kể từ khi tác giả mất; quyền bảo vệ sự toàn vẹn thì vô thời hạn (LuatVietnam; SGGP 23/3/2021)
+- (claim) ref=[39] status=unverified class=fact pub=2026-12 — Vũ Trọng Phụng mất 1939, Nam Cao mất 1951, Ngô Tất Tố mất 1954 (Wikipedia tiếng Việt, một nguồn)
+- (claim) ref=[40] status=verified class=measurement pub=2026-12 — Nhãn AI ở 8 video gần nhất: Văn Vở, Me xừ Đức, SAMURICE, Không Hề Cợt Nhả, Không Thích Ăn Giá, 1977 Vlog 0/8; SAY SỬ và Việt Thần Ký 8/8; Sử Bỏ Túi 2/8 (đo trực tiếp)
+- (claim) ref=[41] status=verified class=measurement pub=2026-12 — SAY SỬ 66.200 sub, trung vị khoảng 150.000; Lỗ Ban 1.452.446, Trạng Quỳnh 340.197, Đát Kỷ khoảng 235.000 (đo trực tiếp)
+- (decision) Đưa văn học trong sách giáo khoa lên đầu danh sách tập thử: Số Đỏ (Xuân Tóc Đỏ leo rank) là tập 1 vì đề tài có hai video trên 1,2 triệu và khung leo rank có video 104.792; Nam Cao, Vũ Trọng Phụng, Ngô Tất Tố đã hết 50 năm bảo hộ
+- (decision) Chọn cách một người kể có cá tính, không làm tiểu phẩm nhiều nhân vật: Me xừ Đức và Văn Vở lên, Kiến Cỏ cùng đề tài nhưng làm tiểu phẩm thì chưa lên (suy luận từ ít kênh)
+- (decision) Bỏ chúa Chổm và 12 con giáp khỏi 8 tập thử, đưa vào dự trữ: chúa Chổm là vua Lê, 12 con giáp nhu cầu yếu
+- (event) Hoàn tất báo cáo: 40 nguồn được dẫn, kiểm trích dẫn đạt; đối chiếu lại số view, điều kiện YouTube, Nghị định 174 với trang gốc đã lưu; không dùng subagent kiểm nghĩa trích dẫn (chủ kênh không yêu cầu), tự kiểm
+- (decision by chủ kênh) Chủ kênh duyệt 26/12/2026: đổi hướng theo kiểu thử 8 tập và tạm hoãn TP-01; chưa làm chuyện cõi âm, tín ngưỡng dân gian; người dẫn tuỳ câu chuyện, chưa chốt một kiểu; muốn dùng Voicebox làm giọng đọc nếu được
+- (event by chủ kênh) Chủ kênh cho biết số hai kênh cũ rất nhỏ: YouTube hầu như chưa ai xem, TikTok kênh tiếng Anh 15 đến 16 người theo dõi. Vì vậy bỏ lập luận dựa trên việc kênh tiếng Anh có nhiều view hơn
+- (claim) ref=[19] status=verified class=measurement pub=2026-12 — Sử Bỏ Túi: hai video dài đầu (4 và 5/12/2026) được 778 và 536 view, video dài thứ ba (7/12/2026) được 98.439 (đo trực tiếp ngày đăng và view)
+- (claim) ref=[42] status=unverified class=legal pub=không rõ — Tác phẩm Vũ Trọng Phụng, có Số đỏ, từng được gia hạn bảo hộ 30 năm từ 1989 và thuộc công cộng ở Việt Nam từ 1/1/2020 (Wikisource, một nguồn)
+- (claim) ref=[43] status=verified class=product pub=2026-12 — Voicebox 0.7.3 đọc 23 ngôn ngữ, không có tiếng Việt; API từ chối mã vi (422); Kokoro khớp 3%, Qwen CustomVoice khớp 72%, mốc macOS 97% (tài liệu GitHub và đo trên máy)
+- (claim) ref=[44] status=unverified class=product pub=2026-12 — VieNeu-TTS v3 Turbo: tiếng Việt, 23 giọng, 48 kHz, Apache-2.0, cho dùng giọng có sẵn trong nội dung kiếm tiền (chỉ có lời người làm ra nó; chưa nghe thử)
+- (claim) ref=[45] status=verified class=policy pub=không rõ — Một nửa số kênh và video YouTube có tỉ lệ bấm trên lượt hiển thị từ 2% đến 10%; video dưới 100 view dao động rộng hơn (support.google.com/youtube/answer/7628154)
+- (claim) ref=[46] status=verified class=market pub=không rõ — Trích đoạn Xuân Tóc Đỏ cứu quốc nằm trong Ngữ văn 12 tập 1, bộ Kết nối tri thức (VietJack, Loigiaihay)
+- (decision) Mốc dừng chỉ áp dụng khi video đã được hiển thị đủ nhiều; thêm bảng đọc lượt hiển thị, tỉ lệ bấm, giữ chân, vì hai kênh cũ gần như chưa được YouTube phân phối
+- (decision) Đề nghị tách hai vai: nhân vật đổi theo truyện, người kể (giọng, thái độ, câu cửa miệng) giữ nguyên cả 8 tập; hình dáng chọn sau phép nghe thử
+- (event) Nhân bản giọng Việt bằng Qwen 1.7B trong Voicebox không có kết quả: hai lần chạy quá 150 và 200 giây, câu tiếng Anh đối chứng cũng quá 150 giây; đã xoá giọng tạm và bản thử
+- (event) Viết nháp nghe thử đoạn mở đầu TP-02, đối chiếu 29 chi tiết với nguyên văn chương 1, 2, 3, 20
+- (decision) Chủ kênh đồng ý tải VieNeu-TTS về đọc thử bản nháp TP-02 (26/12/2026)
+- (claim) ref=[44] status=verified class=technical pub=2026-12-26 — VieNeu-TTS v3 Turbo đọc trọn bản nháp 466 tiếng bằng ba giọng (Adam bựa, Phạm Tuyên, Ngọc Huyền), Whisper chép lại khớp 97,6% đến 98,5%, đo trên máy
+- (event) Cài vieneu 3.9.1 và mô hình v3 Turbo, tổng khoảng 1,2 GB, ngoài repo; đọc thử 25 giọng trên hai câu đầu, 5 giọng trọn bản nháp, giữ 3; file nghe ở working-space/tools/voice/test/TP-02-nghe-thu (git bỏ qua)
+- (event) Máy chủ Voicebox sập lúc 14:21 ngày 26/12 ở file thứ 6 trong loạt file gửi để chép lại; dữ liệu còn nguyên; chuyển sang bộ chép lại ở tools/align
+- (question) Quyền dùng thương mại của giọng Adam bựa và Thiền Tâm Đức: trang của model viết cho danh sách 23 giọng cũ, chưa nhắc hai tên này
+- (decision) Chủ kênh chọn giọng Phạm Tuyên (VieNeu-TTS) sau khi nghe ba bản đọc thử (26/12/2026); nhắc rõ là mới lên kế hoạch, chưa sản xuất
+- (event) Giọng Phạm Tuyên đọc chữ goá thành quá trong cả 12 lần thử, giọng Linh của macOS đọc đúng; đã hai đời chồng đọc đúng 3/3. Mã nối VieNeu vào công cụ giọng cất ở working-space/tools/voice/test/vieneu-engine.patch, không áp vào repo
+- (decision) Chủ kênh chốt cả 5 việc theo khuyến nghị (26/12/2026): giữ danh sách 8 tập; một người kể cho cả 8 tập; video ngang; link sách của truyện đang kể; lời phóng tác ở khung Kẻ xấu tự kể nếu nói rõ đầu tập
+- (decision) Hình ảnh: đề nghị dùng tiếp Lemo-Opuscar, giữ giấy và nét mực của kênh, mượn bộ vẽ nhân vật của Sci-Fi Sitcom Toon; kiểu hình chờ chủ kênh duyệt; mới đọc mã, chưa dựng thử
+- (decision) Chủ kênh đề xuất bỏ nhép miệng: giọng kể chạy trên hình, nhân vật không nói, chỉ đổi nét mặt và tư thế (26/12/2026)
+- (event) Vẽ thử một khung hình tĩnh 1920x1080 theo yêu cầu chủ kênh: working-space/episodes/scenario/TP-02/hinh-thu/khung-thu-1.jpg; chờ duyệt kiểu hình
+- (decision) Chủ kênh bỏ hình người kể sau khi xem khung thử 1: người kể chỉ là giọng; khung thử 2 chỉ có nhân vật truyện, chờ duyệt kiểu hình (26/12/2026)
+- (decision) Chủ kênh chốt kiểu hình như khung thử 2 cho cả 8 tập (26/12/2026); chưa có lệnh bắt đầu sản xuất
+- (event) 27/12/2026: chặng 2, nối VieNeu và dựng đoạn mẫu 32 giây TP-02 (ngang và dọc) bằng tools/render/toon; chờ chủ kênh duyệt
+- (event) 27/12/2026: chủ kênh duyệt đoạn mẫu, chốt chặng 2; chặng 3 viết lại các skill channel-*, thêm channel-find-episodes và channel-record-results, thử chuỗi script trên hai đoạn ngắn TP-02
+- (event) Chặng 4 (GitHub) viết xong 2026-12-27: 4 workflow, hai giai đoạn, chạy khô trên máy không lỗi; chưa chạy trên GitHub

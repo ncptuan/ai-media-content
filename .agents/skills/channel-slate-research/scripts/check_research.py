@@ -20,15 +20,15 @@ import sys
 from pathlib import Path
 
 LABELS = {
-    "chắc chắn",
-    "theo hãng",
-    "tranh cãi",
-    "truyền thuyết",
+    "theo truyện",
+    "suy ra",
+    "dị bản",
+    "sử",
+    "giai thoại",
     "chưa kiểm chứng",
-    "ý kiến",
 }
 
-REQUIRED = ("id", "claim", "nhãn", "nguồn", "trích dẫn gốc")
+REQUIRED = ("id", "chi tiết", "nhãn", "chỗ trong nguồn", "trích ngắn")
 EMPTY = {"", "-", "—", "n/a", "na"}
 
 
@@ -96,6 +96,7 @@ def main(argv: list[str]) -> int:
         errors.append("missing columns: " + ", ".join(missing))
     positions = {name: folded.index(name) for name in REQUIRED if name in folded}
 
+    seen: set[str] = set()
     for number, row in enumerate(rows, start=1):
         def take(name: str) -> str:
             slot = positions.get(name)
@@ -106,13 +107,16 @@ def main(argv: list[str]) -> int:
         claim_id = take("id") or f"row {number}"
         if "id" in positions and not take("id"):
             errors.append(f"{claim_id}: id is empty")
-        if "claim" in positions and not take("claim"):
-            errors.append(f"{claim_id}: claim is empty")
+        if "chi tiết" in positions and not take("chi tiết"):
+            errors.append(f"{claim_id}: chi tiết is empty")
+        if claim_id in seen:
+            errors.append(f"{claim_id}: id is used twice")
+        seen.add(claim_id)
         if "nhãn" in positions:
             label = take("nhãn")
             if label not in LABELS:
                 errors.append(f"{claim_id}: label {label!r} is outside the channel set")
-        if "nguồn" in positions and norm(take("nguồn")) in EMPTY:
+        if "chỗ trong nguồn" in positions and norm(take("chỗ trong nguồn")) in EMPTY:
             errors.append(f"{claim_id}: source is empty")
 
     if not rows:

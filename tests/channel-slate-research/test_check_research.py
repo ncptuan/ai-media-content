@@ -5,7 +5,7 @@ from pathlib import Path
 
 SCRIPT = (
     Path(__file__).resolve().parents[2]
-    / "skills"
+    / ".agents/skills"
     / "channel-slate-research"
     / "scripts"
     / "check_research.py"
@@ -20,15 +20,15 @@ def load_checker():
 
 
 GOOD = """
-| id | claim | nhãn | nguồn | trích dẫn gốc |
+| id | chi tiết | nhãn | chỗ trong nguồn | trích ngắn |
 |---|---|---|---|---|
-| c01 | Ngân hàng giao Hayek phân tích. | chắc chắn | Fedlex | "Hayek Engineering" |
+| c01 | Đồn phạt một đồng tám. | theo truyện | chương 2 | "một đồng tám" |
 """
 
 BAD_LABEL = """
-| id | claim | nhãn | nguồn | trích dẫn gốc |
+| id | chi tiết | nhãn | chỗ trong nguồn | trích ngắn |
 |---|---|---|---|---|
-| c01 | Một câu. | chắc chắn (theo sách) | Fedlex | "câu" |
+| c01 | Một câu. | theo truyện (chắc) | chương 2 | "câu" |
 """
 
 

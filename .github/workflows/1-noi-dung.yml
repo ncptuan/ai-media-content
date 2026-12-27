@@ -1,0 +1,81 @@
+# Giai đoạn 1: từ một dòng planning tới Pull Request có đủ lời kể, chia cảnh, tiêu đề, ảnh bìa. Giai đoạn duy nhất dùng Claude.
+# Chạy tay: tab Actions > 1. Nội dung > Run workflow. Chạy theo lịch: 02:00 thứ 3 giờ Việt Nam, chỉ khi biến repo AUTO_CRON = 1.
+name: 1. Nội dung
+on:
+  schedule:
+    - cron: "0 19 * * 1"
+  workflow_dispatch:
+    inputs:
+      tap:
+        description: "Mã tập (TP-02) hoặc tên truyện. Để trống: máy tự chọn"
+        default: ""
+      stop_after:
+        description: "Dừng sau bước này"
+        type: choice
+        default: "(chạy hết)"
+        options: ["(chạy hết)", find, research, research-review, outline, outline-review, write, gate, visual-base, scenes, scenes-review, pack]
+      redo:
+        description: "Làm lại bước đã xong hoặc đã lỗi 2 lần, cách nhau bằng dấu phẩy"
+        default: ""
+      di_tiep:
+        description: "Đi tiếp dù kịch bản chưa qua cổng"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: giai-doan-1
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  noi-dung:
+    if: ${{ github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.AUTO_CRON == '1') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false   # khoá đẩy code không nằm trong .git/config, nơi Claude đọc được
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: "22" }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Cài công cụ
+        env:
+          LEMO_TOKEN: ${{ secrets.LEMO_TOKEN }}
+        run: sh working-space/tools/ci/setup-env.sh system lemo claude rclone
+      - name: Cài Claude Code
+        run: npm install -g --no-audit --no-fund @anthropic-ai/claude-code@2.1.358
+      - name: Giai đoạn 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          TAP: ${{ inputs.tap }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          REDO: ${{ inputs.redo }}
+          DI_TIEP: ${{ inputs.di_tiep && '1' || '0' }}
+        run: |
+          [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] || { echo "Thiếu secret CLAUDE_CODE_OAUTH_TOKEN"; exit 1; }
+          args=(--tap "$TAP" --redo "$REDO")
+          case "$STOP_AFTER" in ""|"(chạy hết)") ;; *) args+=(--stop-after "$STOP_AFTER") ;; esac
+          if [ "$DI_TIEP" = 1 ]; then args+=(--di-tiep); fi
+          python3 -B working-space/tools/auto/stage1.py "${args[@]}"
+      # Nhật ký của Claude không in ra log chung. Có khoá R2 thì cất ở đó, không có thì bỏ.
+      - name: Cất nhật ký lên R2
+        if: ${{ always() }}
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          [ -n "$R2_BUCKET" ] || { echo "Chưa có khoá R2, không cất nhật ký"; exit 0; }
+          for d in "$RUNNER_TEMP"/dart-*; do
+            [ -d "$d" ] || continue
+            sh working-space/tools/ci/r2.sh push "$d" "logs/${d##*/dart-}/$GITHUB_RUN_ID" >/dev/null 2>&1 && echo "Đã cất nhật ký" || echo "Không cất được nhật ký"
+          done

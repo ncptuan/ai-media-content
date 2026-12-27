@@ -2,11 +2,13 @@
 # Cài và kiểm tra môi trường render cho runner Linux (GitHub Actions). Chạy được trên máy Mac để kiểm tra:
 # trên Mac nó KHÔNG cài lại gì nếu thấy đã có (không xoá node_modules, .venv hay đổi lemo-opuscar của bạn).
 #
-# Dùng: sh setup-env.sh [system] [lemo] [align] [rclone] [check]
-#   không tham số = system lemo align rclone check
-#   system  Linux: cài ffmpeg, libsndfile, font, python3-venv bằng apt. Mac: bỏ qua.
+# Dùng: sh setup-env.sh [system] [lemo] [align] [voice] [claude] [rclone] [check]
+#   không tham số = system lemo align voice rclone check
+#   system  Linux: ffmpeg 7 (bản của Ubuntu là 6, công cụ dựng không nhận), ffprobe, font. Mac: bỏ qua.
 #   lemo    clone lemo-opuscar đúng commit ghim trong lemo.pin, npm ci, trình duyệt Playwright, venv Python.
-#   align   Linux: venv ~/.venvs/align với faster-whisper. Mac: bỏ qua (dùng mlx-whisper có sẵn).
+#   align   Linux: venv ~/.venvs/align với faster-whisper, kèm model nghe. Mac: bỏ qua (dùng mlx-whisper có sẵn).
+#   voice   Linux: venv ~/.venvs/vieneu và model giọng đúng bản ghim trong voice.pin (cần uv). Mac: bỏ qua.
+#   claude  Linux: thứ mà lệnh của Claude Code cần để chạy trong hộp cát. Mac: bỏ qua.
 #   rclone  Linux: cài rclone bằng apt. Mac: chỉ báo nếu thiếu.
 #   check   in phiên bản, thử import và thử mở trình duyệt. Lỗi thì thoát mã 1.
 # Biến: LEMO_HOME (mặc định ~/lemo-opuscar), ALIGN_VENV (mặc định ~/.venvs/align).
@@ -34,7 +36,12 @@ step_system() {
   if [ "$OS" != Linux ]; then warn "Không phải Linux, bỏ qua. Cần có sẵn ffmpeg (brew install ffmpeg)."; return 0; fi
   $SUDO apt-get update -qq
   # fonts-noto-*: font dự phòng cho tiếng Việt và emoji khi trang HTML dùng font hệ thống. Có cần hay không phải so sánh hình Mac và Linux.
-  $SUDO apt-get install -y -qq ffmpeg libsndfile1 python3-venv git curl fonts-noto-core fonts-noto-color-emoji poppler-utils
+  $SUDO apt-get install -y -qq ffmpeg libsndfile1 python3-venv git curl fonts-noto-core fonts-noto-color-emoji poppler-utils >/dev/null
+  # ffprobe lấy từ apt. ffmpeg bản 7 lấy từ gói imageio-ffmpeg trên PyPI, vì gói đó có số phiên bản cố định.
+  python3 -m venv "$HOME/.venvs/ffmpeg"
+  "$HOME/.venvs/ffmpeg/bin/python" -m pip install --quiet --disable-pip-version-check imageio-ffmpeg==0.6.0
+  $SUDO ln -sf "$("$HOME/.venvs/ffmpeg/bin/python" -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
+  ffmpeg -version | head -1
 }
 
 # Repo riêng tư: nếu có LEMO_TOKEN thì gửi kèm qua header (không đưa token vào URL, không in ra log).
@@ -83,6 +90,26 @@ step_align() {
   if [ "$OS" != Linux ]; then warn "Không phải Linux, bỏ qua (Mac dùng mlx-whisper có sẵn)."; return 0; fi
   [ -x "$ALIGN_VENV/bin/python" ] || python3 -m venv "$ALIGN_VENV"
   "$ALIGN_VENV/bin/python" -m pip install --quiet --disable-pip-version-check -r "$HERE/requirements-align-linux.txt"
+  # tải sẵn model nghe, để bước thu giọng không phải tải giữa chừng
+  (cd "$HERE/../align" && "$ALIGN_VENV/bin/python" -c 'import whisper_backend as w; from faster_whisper import download_model; print(download_model(w.DEFAULT_MODEL))')
+}
+
+step_voice() {
+  log "voice (VieNeu-TTS)"
+  if [ "$OS" != Linux ]; then warn "Không phải Linux, bỏ qua (cách cài trên Mac: tools/voice/readme.md)."; return 0; fi
+  command -v uv >/dev/null || die "Chưa có uv."
+  uv venv --quiet --allow-existing --python 3.12 "$HOME/.venvs/vieneu"
+  uv pip install --quiet --python "$HOME/.venvs/vieneu/bin/python" -r "$HERE/requirements-voice.txt"
+  "$HOME/.venvs/vieneu/bin/python" "$HERE/get_voice_model.py"
+}
+
+step_claude() {
+  log "claude (hộp cát cho lệnh)"
+  if [ "$OS" != Linux ]; then warn "Không phải Linux, bỏ qua."; return 0; fi
+  $SUDO apt-get install -y -qq bubblewrap socat >/dev/null
+  # Ubuntu có thể cấm hộp cát với chương trình lạ. Máy này bị xoá sau khi chạy.
+  bwrap --ro-bind / / --unshare-user --unshare-pid --unshare-net true 2>/dev/null || $SUDO sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0
+  bwrap --ro-bind / / --unshare-user --unshare-pid --unshare-net true && echo "hộp cát chạy được"
 }
 
 step_rclone() {
@@ -104,14 +131,15 @@ step_check() {
   else
     "$ALIGN_VENV/bin/python" -c 'import mlx_whisper; print("align    mlx-whisper (Mac)")' || warn "Không import được mlx_whisper trong $ALIGN_VENV"
   fi
+  if [ "$OS" = Linux ]; then "$HOME/.venvs/vieneu/bin/python" -c 'import vieneu; print("voice    vieneu")' || FAILED=1; fi
   (cd "$LEMO_HOME" && node -e 'import("playwright-core").then(async ({chromium}) => { const b = await chromium.launch(); await b.close(); console.log("browser  mở và đóng được"); }).catch(e => { console.error("browser  LỖI:", e.message.split("\n")[0]); process.exit(1); })') || FAILED=1
   [ "$FAILED" = 0 ] && log "OK" || die "Có mục chưa đạt (xem các dòng ở trên)."
 }
 
-[ $# -gt 0 ] || set -- system lemo align rclone check
+[ $# -gt 0 ] || set -- system lemo align voice rclone check
 for s in "$@"; do
   case "$s" in
-    system|lemo|align|rclone|check) "step_$s" ;;
-    *) die "Bước không có: $s (system lemo align rclone check)" ;;
+    system|lemo|align|voice|claude|rclone|check) "step_$s" ;;
+    *) die "Bước không có: $s (system lemo align voice claude rclone check)" ;;
   esac
 done

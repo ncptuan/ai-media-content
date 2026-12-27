@@ -1,42 +1,46 @@
 ---
 name: channel-publish-pack
-description: "Builds an episode's publish pack: titles, description, thumbnails. Use when the user sends a slate id such as 'PS-01' and says 'chuẩn bị đăng', 'làm thumbnail', 'viết title và mô tả', 'gói đăng', 'publish pack'. Not for rendering video (use channel-video-render)."
+description: Làm gói đăng YouTube của một tập, gồm tiêu đề, mô tả, ảnh bìa vẽ tay, tiêu đề Shorts. Dùng khi chủ kênh gửi mã tập như 'TP-02' và nói 'chuẩn bị đăng', 'làm ảnh bìa', 'viết tiêu đề và mô tả', 'gói đăng'. Không dựng video. Không bao giờ tự đăng.
 ---
 
-# Publish pack
+# Gói đăng
 
-Input: a slate id (`PS-01`). Answer the owner in Vietnamese. The outcome is `working-space/publish/media/{ID}/`, which the owner opens and posts from without this conversation. When another episode's pack already sits in `working-space/publish/media/`, it is the reference: match its shape and quality. Scripts are called as `uv run .agents/skills/channel-publish-pack/scripts/<name>.py {ID}`; `build_thumbnail.py` needs `~/lemo-opuscar` (node) and ffmpeg.
+Kết quả nằm trong `working-space/publish/media/{ID}/`: `long/title.txt`, `long/description.txt`, `bia/bia.js`, `bia/bia.jpg`, `short/short_NN/title.txt`, `README.md`.
 
+Đọc R1.4, R2, R8.2, R9 trong `working-space/rules/channel-rules.md`, `outline.md`, các `script.vi.txt`, `long/moc.json` nếu đã dựng, research (tác giả, bản đã theo), `CREDITS.md` ở gốc repo.
+
+## Tiêu đề
+
+Viết 8 câu, chọn 1, ghi 2 câu dự phòng vào `README.md`. 20 đến 70 ký tự. Có tên truyện hoặc nhân vật mà ai cũng biết, cộng một điều vô lý có thật. Không hứa điều video không trả, không viết hoa cả câu, không lộ đáp án của câu hỏi lớn.
+
+## Ảnh bìa
+
+`bia/bia.js` là một cảnh tĩnh, dùng chung nhân vật của tập nên phải chép `hinh/*.js` của tập sang `publish/media/{ID}/hinh/`:
+
+```js
+export const BIA = { ve(t, o) { nguoi({ x: 1300, y: 1040, s: 1.5, kieu: XUAN, t, khoa: [{ t: 0, the: 'chong_nanh', mat: 'dac_y' }] }); },
+                     chu(t, o) { chu('thua mà lời?', 120, 420, 220, t, 0); } };
 ```
-long/                 title.txt, description.txt, thumbnail.jpg      YouTube, the whole episode
-short/chuong_NN/      title.txt, caption.txt, thumbnail.jpg          TikTok, Reels, one per chapter
-thumbnails.json       the thumbnail layout (input of build_thumbnail.py)
-README.md             what is still open before posting
-```
 
-Chapters are the `script/section_NN/` folders under `working-space/episodes/scenario/{ID}/`; the count is whatever the episode has. Stop and name the file when a chapter has no `video.mp4`, or `working-space/episodes/evidences/{ID}/` is missing: the marks and the pictures come from them.
+Vẽ ở khung 1920×1080, chạy `python3 working-space/tools/render/toon/dung.py working-space/publish/media/{ID}/bia bia`. Một khuôn mặt to với một nét mặt rõ, một đồ vật, tối đa 4 chữ và chữ không lặp lại tiêu đề. Mở `bia.jpg`, rồi thu nhỏ còn 320 px và nhìn lại: đọc được chữ và nét mặt thì mới xong.
 
-## What to read
+## Mô tả
 
-Each chapter's `script.vi.txt` (what the video says, and the only thing titles and thumbnails may claim), `outline.md` (chapter names, the through-line), `working-space/channel_planning/deep-research/{ID}.md` (sources with URLs, and the labels `theo hãng`, `tranh cãi`, `chưa kiểm chứng`), `working-space/episodes/evidences/{ID}/evidence.md` (author, licence and risk of each picture). The pictures the video shows are the ids in the `evidence` fields of each chapter's `chapters.json` (`e35@2` is `e35`; keys that match no `eNN` file are drawings, not pictures).
+Theo thứ tự, dưới 5000 ký tự:
 
-## Rules that carry consequences
+1. Hai câu đầu: điều vô lý và câu hỏi lớn, vì chỉ phần này hiện ra trước khi bấm "xem thêm".
+2. Khung Kẻ xấu tự kể: một dòng nói rõ đây là lời phóng tác, việc xảy ra theo truyện gốc.
+3. Mốc chương: viết đúng một dòng `[MỐC CHƯƠNG]`. Có `moc.json` rồi thì chạy `python3 .agents/skills/channel-publish-pack/scripts/dien_moc.py {ID}` để điền; không gõ mốc giờ bằng tay, và không dòng nào khác bắt đầu bằng mốc giờ.
+4. `Truyện gốc: <tên truyện>, <tác giả>` và bản đã đọc kèm link.
+5. Link sách của đúng truyện này: `Mua sách: [BẠN ĐIỀN LINK]`, kèm câu "Kênh có thể nhận hoa hồng khi bạn mua qua link này". Không tự tìm hay bịa link.
+6. `Giọng đọc tạo bằng máy (VieNeu-TTS)`. Không nhắc tên Phạm Tuyên.
+7. Công cụ và font theo `CREDITS.md`.
+8. Tối đa 5 hashtag.
 
-- Titles, captions and thumbnail text say no more than the script does (R2 in `working-space/rules/channel-rules.md`). A number that holds only under a condition carries the condition on the picture itself, in small ink ("hàng đồng hồ nhựa, TB 1985–90, ước tính của Donzé"). A disputed claim keeps its "theo X" or phrases itself as a question. Hook with the real tension of the chapter, never a claim the script walks back.
-- Title: 30–50 characters (`len()`), says what the video is about. The long title covers the whole episode and its through-line; each chapter title covers that chapter alone. A short has no description: TikTok takes the title as the caption, so `caption.txt` is the title plus six hashtags, nothing else.
-- Description, 3000–4000 characters counted as Python `len()` over the whole file, hashtags included (YouTube allows 5000, the owner asked for this range). The required parts add up past 4000 unless each stays short, so keep the summaries to two or three sentences and the credits to one paragraph. Parts: a hook paragraph; chapter marks, one per line as `M:SS Chương N. Tên` and no other line starting with a time; a summary per chapter; a "⚠️ giới hạn của video này" block listing only what the scripts actually say that rests on one source, is missing or is disputed (not every uncertain claim in the research); questions for the viewer taken from the script's own questions; sources with URLs; picture credits; hashtags. It keeps the script's attributions ("theo SRF", "theo mình") and adds no fact the script did not say. No buying or investing advice (R1.4).
-- Chapter marks come from `scripts/chapter_marks.py {ID}`, measured on the real `video.mp4` files plus the intro; paste its `mark` values. Chapter 1 is `0:00` because YouTube starts chapters there; the later marks include the intro's length, which is why chapter 2 does not equal chapter 1's duration. The outro is not counted. Marks go stale when a video changes, so the README says to rerun it after the final join.
-- Thumbnail pictures come only from `evidences/{ID}/`, low risk first. Use only pictures whose risk is `thấp` in `evidence.md`. Credit every CC BY / CC BY-SA picture of the video and the thumbnails by author in the description; when `evidence.md` gives no author, say so in the README. A picture labelled `minh hoạ` stays an illustration: no caption claims it is the thing itself, and the thumbnail's small line says so when the picture could be mistaken for the event or the model in question.
-- Without a channel name there is no name or logo on any thumbnail; the README lists it as open.
+Shorts: mỗi khúc một tiêu đề riêng, không chép tiêu đề video dài.
 
-## Thumbnails
+## Xong khi
 
-Write `thumbnails.json` (schema in `build_thumbnail.py --help`), then run `build_thumbnail.py {ID}`, and look at every output before reporting. Same paper, ink and handwriting font as the videos.
+`python3 .agents/skills/channel-publish-pack/scripts/check_pack.py {ID}` thoát 0 (chưa dựng video thì thêm `--truoc-dung`). `README.md` ghi việc còn lại cho chủ kênh: các chỗ CHỜ BẠN, tiêu đề dự phòng, thứ tự đăng Shorts, và nhắc bật khai báo nội dung tạo bằng AI trong YouTube Studio nếu trang đăng hỏi.
 
-- Long: 1280×720, a taped photo on the left, the question or claim large on the right, one red number or phrase ringed or underlined, a small attribution line. Text does not wrap: a handwriting character is about 0.5 × its font size wide, so split long lines into separate `text` layers and check the width.
-- Short: 1080×1920, "Chương N/M" in small red top-left, the title in large ink with one red word, a taped photo, one red line below it, plus a small ink line for any condition or attribution the rules above require. One red word is the aim; a whole phrase is fine when the title does not split. Keep everything that matters between y 180 and 1500, away from the right edge, because the app interface covers the rest.
-- Fix by looking: text running under a photo, a ring touching another text, a line too wide for the page. A thumbnail that still collides is not done.
-
-## Check, then report
-
-Run `check_pack.py {ID}`; it exits 1 and lists the problems when a length, size, file or mark is off. Fix them and rerun until it exits 0. Close with the list of titles, what is still open (marks stale after video changes, channel name, anything in the pack that rests on a single source), and the path.
+Chủ kênh duyệt video và gói đăng rồi mới đổi Status thành `✅ xong`. Chủ kênh tự bấm đăng.

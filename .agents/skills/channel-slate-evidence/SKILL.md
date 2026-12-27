@@ -1,6 +1,6 @@
 ---
 name: channel-slate-evidence
-description: Collects photos and document crops for one episode from its research file. Use when the user says 'thu evidence', 'thu thập ảnh', or 'làm nguyên liệu ảnh' and points at a research file such as 'deep-research/PS-01.md'.
+description: 'KHÔNG DÙNG cho kênh kể chuyện hài (TP-02 trở đi): hình đều tự vẽ. Chỉ giữ để tra cách thu ảnh bằng chứng của kênh cũ. Chạy khi chủ kênh gọi đúng tên skill này.'
 ---
 
 # Episode evidence

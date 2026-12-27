@@ -1,0 +1,55 @@
+{
+  "_note": "Mỗi bước là một phiên Claude riêng, chạy đúng một skill. {ID} là mã tập, {TAP} là thư mục tập, {NN} là số phần. `web`: được tìm và mở trang web. `hinh`: được chạy công cụ vẽ. Kiểm sau mỗi bước nằm ở checks.py, do script chạy chứ không phải Claude. Xem lời giao việc của một bước: python3 working-space/tools/auto/run_step.py <bước> <ID> [NN].",
+  "find": {
+    "skill": "channel-find-episodes", "web": true, "max_turns": 150,
+    "task": "Tìm tập mới và ghi tập được chọn vào bảng planning bằng chon_tap.py --ghi. Bỏ qua bước `Có cần tìm không`: script đã xét rồi. Viết đủ ung-vien.json và bao-cao.md trong working-space/channel_planning/tim-tap/{NGAY}/. Không ý nào đạt thì không ghi gì vào bảng và nói rõ trong bao-cao.md."
+  },
+  "research": {
+    "skill": "channel-slate-research", "web": true, "max_turns": 150,
+    "task": "Đọc bản gốc và viết file research của {ID}."
+  },
+  "research-review": {
+    "skill": "channel-slate-review", "web": true, "max_turns": 150,
+    "task": "Kiểm và sửa file research của {ID}, ghi mục `## Đã kiểm`."
+  },
+  "outline": {
+    "skill": "channel-script-planning", "max_turns": 80,
+    "task": "Lập dàn ý của {ID}. Chỗ cần chủ kênh quyết thì chọn phương án bạn khuyến nghị và ghi vào {TAP}/decision-log.md."
+  },
+  "outline-review": {
+    "skill": "channel-script-planning-review", "web": true, "max_turns": 100,
+    "task": "Duyệt và sửa {TAP}/outline.md tới khi mọi phần viết được, ghi mục `## Đã duyệt`. Chỗ cần chủ kênh quyết thì chọn phương án bạn khuyến nghị và ghi vào {TAP}/decision-log.md."
+  },
+  "write": {
+    "skill": "channel-script-write", "max_turns": 150,
+    "task": "Viết lời kể mọi phần của {ID}, kèm script-trace.md của từng phần và shorts.json."
+  },
+  "listen": {
+    "skill": "channel-script-viewer-review", "max_turns": 60,
+    "task": "Nghe kịch bản trong {TAP} và ghi {TAP}/evaluation/nguoi-nghe.md. Không sửa file nào khác."
+  },
+  "honesty": {
+    "skill": "channel-script-honesty-check", "web": true, "max_turns": 100,
+    "task": "Đối chiếu kịch bản trong {TAP} với research và ghi {TAP}/evaluation/doi-chieu.md. Không sửa file nào khác."
+  },
+  "apply": {
+    "skill": "channel-script-apply-review", "max_turns": 100,
+    "task": "Áp các lỗi đang mở trong {TAP}/evaluation/ vào kịch bản. Dừng khi check_script.py hết LỖI: hai bước chấm lại là phiên khác, không tự chấm và không sửa file trong evaluation/."
+  },
+  "visual-base": {
+    "skill": "channel-video-plan", "hinh": true, "max_turns": 120,
+    "task": "Chỉ làm Bước 1 của skill cho {ID}: {TAP}/hinh/bang_hinh.md, {TAP}/hinh/nhan_vat.js, và {TAP}/hinh/vat_rieng.js nếu cần đồ vật hay nơi chốn mới. Đọc hết các phần trước để gom đủ nhân vật, nơi chốn. Vẽ một ảnh thử có đủ nhân vật chính trong một thư mục tạm ở /tmp/hinh-thu/{ID}/doan (chép {TAP}/hinh sang /tmp/hinh-thu/{ID}/hinh để công cụ thấy), mở ảnh và nhìn. Chưa chia cảnh phần nào."
+  },
+  "scenes": {
+    "skill": "channel-video-plan", "hinh": true, "max_turns": 150,
+    "task": "Làm Bước 2 và Bước 3 của skill cho đúng một phần: {TAP}/script/section_{NN} (canh.js, am.json, plan.md). Bảng hình và nhân vật chung đã có trong {TAP}/hinh: dùng lại, chỉ thêm khi thiếu, không đổi dáng nhân vật đã có. Không đụng tới canh.js của phần khác."
+  },
+  "scenes-review": {
+    "skill": "channel-video-plan-review", "hinh": true, "max_turns": 200,
+    "task": "Duyệt và sửa chia cảnh mọi phần của {ID}, ghi {TAP}/evaluation/hinh.md. Nhìn kỹ nhân vật có đổi dáng giữa các phần không."
+  },
+  "pack": {
+    "skill": "channel-publish-pack", "hinh": true, "max_turns": 120,
+    "task": "Làm gói đăng của {ID} trước khi có video: tiêu đề, mô tả, ảnh bìa, tiêu đề từng Shorts theo {TAP}/shorts.json, README.md. Chưa có long/moc.json: ở chỗ mốc chương viết đúng một dòng `[MỐC CHƯƠNG]`, script điền sau khi dựng. Kiểm bằng check_pack.py {ID} --truoc-dung."
+  }
+}

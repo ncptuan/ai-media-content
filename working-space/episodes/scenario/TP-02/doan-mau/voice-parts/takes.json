@@ -1,0 +1,266 @@
+{
+ "ba9284703451": {
+  "voice": "Phạm Tuyên",
+  "text": "Có một anh thua một trận quần vợt. Thua xong, anh ta được thưởng huân chương, có người gả con gái cho, được gọi là vĩ nhân. Ảo thật đấy.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "117bd6103149": {
+  "voice": "Phạm Tuyên",
+  "text": "Mấy nghìn người còn đứng lại, rồi có tiếng hô: sự đại bại vạn tuế! Cái này mình không bịa, trong truyện viết y như vậy.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "dea49511a214": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy phải thua kiểu gì mới lời được cỡ đó? Nhất là khi năm tháng trước, anh này vừa mất việc, ngồi phòng giam, trong túi có đúng chín xu.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "túi→tuổi"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "380112a6fa3e": {
+  "voice": "Phạm Tuyên",
+  "text": "Anh ấy là Xuân Tóc Đỏ, trong Số Đỏ của ông Vũ Trọng Phụng. Bạn gặp rồi, trong sách văn. Chỉ là hồi đó bận chép dàn ý nên không kịp cười.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "e3f6703cdc79": {
+  "voice": "Phạm Tuyên",
+  "text": "Giờ mình kể lại kiểu leo rank: từ chót bảng lên vĩ nhân, mỗi bậc anh ta leo bằng cái gì.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "leo rank→liu ren"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "leo rank→lioran"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "leo rank→lioran",
+     "bậc→bước"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "leo rank→lioran",
+     "bảng→bằng"
+    ]
+   },
+   "5": {
+    "wrong": 2,
+    "miss": [
+     "leo rank→liorang"
+    ]
+   },
+   "6": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "8a21d19896a3": {
+  "voice": "Phạm Tuyên",
+  "text": "Bậc chót: không nhà. Xuân mồ côi, chín tuổi ở nhờ nhà bác, làm như đầy tớ, rồi bị đánh, bị đuổi ra đường. Đoạn này mình không đùa.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "bậc→bật",
+     "ở→(mất)"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "10789637a818": {
+  "voice": "Phạm Tuyên",
+  "text": "Anh ta ngủ hè phố, bắt cá Hồ Gươm làm cơm. Chạy cờ cho rạp hát. Thổi loa bán thuốc lậu. Nhớ giúp mình hai việc này, về sau chính chúng nó gánh cả team.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "loa→loà",
+     "cả team→cạt tim"
+    ]
+   },
+   "2": {
+    "wrong": 4,
+    "miss": [
+     "hè→he",
+     "rạp→giáp",
+     "bán→bàn",
+     "team→tim"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "cờ→cơ",
+     "team→tim"
+    ]
+   },
+   "4": {
+    "wrong": 1,
+    "miss": [
+     "team→tim"
+    ]
+   }
+  }
+ },
+ "54e6fa0cf938": {
+  "voice": "Phạm Tuyên",
+  "text": "Hai mươi lăm tuổi, lên được một bậc: nhặt banh ở sân quần vợt. Có tiến bộ, vì giờ được đứng gần người giàu.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "58f880471f6d": {
+  "voice": "Phạm Tuyên",
+  "text": "Một buổi chiều, anh ta bỏ một hào đi xem bói. Ông thầy phán: hậu vận khá lắm, chỉ tiếc cái tóc không được đen. Nghe vậy chắc ai cũng muốn đi khoe liền.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "266aa6245675": {
+  "voice": "Phạm Tuyên",
+  "text": "Chưa kịp khoe thì ngay chiều đó Xuân mất việc. Tội nhìn trộm người ta thay đồ. Đáng đời. Mà đây là lần thứ hai anh ta bị đuổi vì đúng tội này. Red flag to bằng cái sân quần vợt.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "to→tu"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "1276baf6d644": {
+  "voice": "Phạm Tuyên",
+  "text": "Rớt hạng. Người khác thì về nằm nghe nhạc buồn. Xuân thì quay xe, đi tìm ông thầy, đòi lại một hào. Không được trả thì to chuyện, cả hai lên đồn.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "803b1195140f": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông thầy khai: nó đánh con. Xuân cãi ngay: không phải đánh, tôi chỉ định bóp cổ. Luật sư nghe xong chắc xin về.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "f2b538f84b8c": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi anh ta bật lại: khen tương lai tôi khá lắm, mà vừa đoán xong tôi mất việc. Ông thầy đáp một câu, mình nghe mà cạn lời: tương lai là mai sau, chứ có phải ngay lúc ấy đâu.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "f51ce3303749": {
+  "voice": "Phạm Tuyên",
+  "text": "Đồn phạt Xuân một đồng tám. Trong túi có chín xu. Tức là phải gom đủ hai mươi anh Xuân thì mới chuộc nổi một anh Xuân.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "9c3e6806b9f5": {
+  "voice": "Phạm Tuyên",
+  "text": "Đúng lúc đó, một chiếc xe hơi đỗ ngoài cửa. Bước vào là bà Phó Đoan, giàu có, đã hai đời chồng. Mới hồi chiều, bà này còn mắng Xuân là ngu.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "884371e78426": {
+  "voice": "Phạm Tuyên",
+  "text": "Giờ thì bà trả đủ một đồng tám, rồi bảo: anh có việc làm rồi. Ông quản tiễn ra tận cổng, dặn với theo: lần sau xin quý khách chiếu cố. Đồn mà dịch vụ năm sao.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "chiếu→chiều"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "sao→sau"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "462f7c4ddd25": {
+  "voice": "Phạm Tuyên",
+  "text": "Bằng cấp không, tiền thì chín xu, lý lịch vừa dài thêm một dòng. Vậy bà ấy cần gì ở một thằng nhặt banh? Bạn đoán thử xem.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "chín→chính"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

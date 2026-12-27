@@ -1,0 +1,113 @@
+# Giai đoạn 2: từ lời đã duyệt tới Pull Request có video. Không gọi Claude.
+# Tự chạy khi Pull Request của giai đoạn 1 được merge. Chạy tay để làm lại hoặc đọc lại vài dòng.
+name: 2. Video
+on:
+  push:
+    branches: [main]
+    paths: ["working-space/episodes/scenario/*/auto/stage1.json"]
+  workflow_dispatch:
+    inputs:
+      tap:
+        description: "Mã tập, ví dụ TP-02"
+        required: true
+      doc_lai:
+        description: "Dòng cần đọc lại, dạng phần:dòng. Ví dụ 2:5,7 3:11"
+        default: ""
+      lam_lai:
+        description: "Làm lại dù video đã được duyệt"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: giai-doan-2
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  chon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      id: ${{ steps.prep.outputs.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }
+      # Thử R2 trước tiên: thiếu hoặc sai khoá thì dừng ngay, không để tới lúc đã dựng xong.
+      - name: Thử kho R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          sh working-space/tools/ci/setup-env.sh rclone
+          sh working-space/tools/ci/r2.sh check
+      - id: prep
+        env:
+          TAP: ${{ inputs.tap }}
+          SINCE: ${{ github.event.before }}
+          AGAIN: ${{ inputs.lam_lai && '--again' || '' }}
+        run: python3 -B working-space/tools/auto/stage2.py prep --tap "$TAP" --since "$SINCE" $AGAIN
+  dung:
+    needs: chon
+    if: needs.chon.outputs.id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      ID: ${{ needs.chon.outputs.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: "22" }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/huggingface
+          key: model-${{ hashFiles('working-space/tools/ci/voice.pin', 'working-space/tools/ci/requirements-align-linux.txt') }}
+      - name: Cài công cụ
+        env:
+          LEMO_TOKEN: ${{ secrets.LEMO_TOKEN }}
+        run: sh working-space/tools/ci/setup-env.sh system lemo align voice rclone check
+      # Giọng và phần đã dựng của lần chạy trước, để chạy lại là đi tiếp.
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            working-space/episodes/scenario/${{ env.ID }}/script
+            working-space/episodes/scenario/${{ env.ID }}/auto/stage2.json
+          key: dung-${{ env.ID }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: dung-${{ env.ID }}-
+      # Kho tạm chỉ dùng cho giọng và hình đã dựng. Lời và cảnh luôn lấy bản đã duyệt trên main.
+      - name: Trả lời và cảnh về bản đã duyệt
+        run: |
+          tap="working-space/episodes/scenario/$ID"
+          git checkout -q HEAD -- "$tap" ":(exclude)$tap/script/*/words.json" ":(exclude)$tap/script/*/voice-parts/*" ":(exclude)$tap/auto/stage2.json"
+      - name: Thu giọng, dựng, ghép, cắt Shorts
+        id: make
+        continue-on-error: true
+        env:
+          DOC_LAI: ${{ inputs.doc_lai }}
+        run: python3 -B working-space/tools/auto/stage2.py make "$ID" --doc-lai "$DOC_LAI"
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: always()
+        with:
+          path: |
+            working-space/episodes/scenario/${{ env.ID }}/script
+            working-space/episodes/scenario/${{ env.ID }}/auto/stage2.json
+          key: dung-${{ env.ID }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Cất video và mở Pull Request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: python3 -B working-space/tools/auto/stage2.py finish "$ID"
+      - name: Báo hỏng nếu dựng chưa xong
+        if: steps.make.outcome != 'success'
+        run: exit 1

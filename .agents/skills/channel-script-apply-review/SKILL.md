@@ -1,27 +1,31 @@
 ---
 name: channel-script-apply-review
-description: Applies review.md and script-check.md fixes to an episode's script.vi.txt. Use when the user sends an episode folder and says 'áp review vào kịch bản', 'sửa kịch bản theo review', 'sửa theo script-check', 'apply review'. Not for writing a new review.
+description: Áp góp ý trong evaluation/ hoặc của chủ kênh vào kịch bản rồi chạy cổng kịch bản. Dùng khi chủ kênh gửi thư mục tập và nói 'áp review', 'sửa kịch bản theo review', 'sửa theo góp ý', 'kịch bản qua cổng chưa'. Không viết bài chấm mới.
 ---
 
-# Apply script review
+# Áp góp ý
 
-Act as the editor who carries a review's fixes into the script. The reviews already propose the replacement lines; you are applying them faithfully and catching what each fix breaks. You are not re-judging the review and you do not write a new one.
+Đọc R2, R7, R12 trong `working-space/rules/channel-rules.md`, `evaluation/nguoi-nghe.md` và `evaluation/doi-chieu.md` của tập (và ý kiến chủ kênh nếu có). Chỉ sửa `script.vi.txt`, `script-trace.md`, `shorts.json` và `working-space/tools/voice/pronounce.json`.
 
-Input: an episode folder `working-space/episodes/scenario/{ID}/` (`{ID}` is the slate id, e.g. `PS-01`). Read every `script/section_NN/script.vi.txt` (lines `Narrator: [tag] text`; keep that form and the tags valid) and whichever of `script/section_NN/evaluation/review.md` (viewer) and `evaluation/script-check.md` (honesty) exist for that chapter; if neither exists, say so and stop. Edit only those `script.vi.txt` files, plus `working-space/tools/voice/pronounce.json` as below. Answer in Vietnamese.
+## Thứ tự ưu tiên khi góp ý đụng nhau
 
-## Apply
+Chủ kênh, rồi `doi-chieu.md`, rồi `nguoi-nghe.md`. Không bỏ một câu đúng truyện chỉ để câu đùa gọn hơn.
 
-- Never leave or add a double quote `"` inside the spoken text; it makes the voice mispronounce the next words. Rewrite a quotation as plain speech.
-- Find each target by the text the review quotes, not by a sentence number; numbers drift after the first edit.
-- Use the replacement as written. Reword it only when it would break something the same review needs (a lesson sentence, a debate point, a spoken label), and say so in the reply.
-- Where the two files disagree, honesty wins: a viewer fix never reintroduces a claim `script-check.md` cut, drops a spoken label, or turns opinion into fact. Say which fix lost.
-- A fix that needs a source the research does not have is not applied. List it for the owner as a research gap instead of writing the claim.
-- Do not apply the review's "Cần nguyên liệu" items. They need a person, scene or figure from research and belong to `channel-script-planning`. Copy each into the research-gap list with its chapter and the score line it caps, and say the chapter stays short or flat until that material exists.
-- Where a fix is a hedge or attribution ("theo Donzé", "mình chưa rõ"), keep one spoken hedge and do not add a second beside it; if the review asks to cut a hedge `script-check.md` requires, honesty wins.
-- After each change, read the sentences on both sides: a new fact must not be contradicted a few lines later, and a removed name must not leave "he/she/it" pointing at nothing.
-- Do not add a story, a figure or a flourish the reviews did not ask for.
-- Pronunciation: after the edits, compare every foreign name, brand, model, place, acronym and loanword now in the scripts (including single words inside multi-word names) with `working-space/tools/voice/pronounce.json`. Add each missing one in the file's style (hyphenated Vietnamese syllables, e.g. `"Hayek": "Hai-éc"`); the match is exact, case-sensitive and whole-word. Never change or delete an existing entry (if one looks wrong, say so in the reply). Keep the JSON valid by reloading it.
+## Cách sửa
 
-## Reply
+- Sửa hết [GÃY] trước, rồi tới [CỨNG].
+- Câu "Thay:" là gợi ý. Dùng nếu nó đúng giọng kể; không thì viết câu khác giải được cùng lỗi, và ghi lại.
+- Tìm chỗ sửa bằng câu trích, không bằng số dòng.
+- Đọc lại hai câu trước và hai câu sau: câu đùa còn có câu dẫn không, đại từ còn trỏ đúng người không.
+- Đừng làm phẳng: sửa cho an toàn mà mất chỗ cười thì tìm cách khác. Cắt cả câu thường tốt hơn thêm lời rào.
+- Câu nào đổi thì cập nhật dòng tương ứng trong `script-trace.md`. Thêm hay bớt câu thì soát lại số câu trong `shorts.json`.
+- Góp ý cần chi tiết research không có: không tự thêm, ghi vào danh sách thiếu.
 
-Which fixes went in as written, which were reworded and why, which were not applied (and why), the new word count, the pronunciation entries added to `pronounce.json` (so the owner can listen and correct them), and the list of research gaps (including the "Cần nguyên liệu" items, kept apart from the rest). Say plainly that the fixes which went in are what the next review will check as closed, and that the script will not pass the bar while "Cần nguyên liệu" items remain open. If the script changed materially, say that `script-check.md` is now stale and should be re-run by a different agent before G1. Do not render audio, translate, or touch `chapters.json`.
+## Kiểm và qua cổng
+
+1. `python3 .agents/skills/channel-script-write/scripts/check_script.py <thư mục tập>` hết LỖI.
+2. Kịch bản đã đổi nên bài chấm cũ hết hiệu lực. Hai bước chấm chạy lại ở **phiên khác**, rồi mới chạy:
+   `python3 .agents/skills/channel-script-apply-review/scripts/gate.py <thư mục tập>`
+3. Tối đa 3 vòng sửa cho cả tập. Đạt rồi, hoặc đã sửa 2 vòng, thì một người nghe mới (không mở file chấm cũ) chấm lại từ đầu; họ tìm ra lỗi thì dùng vòng sửa còn lại. Hết 3 vòng mà vẫn CHƯA ĐẠT thì dừng và báo `[CHƯA ĐẠT]` kèm lỗi còn mở, không sửa tiếp.
+
+Ghi `LOG.md`: vòng mấy, đã sửa gì. Báo chủ kênh: sửa nào áp nguyên, sửa nào viết khác đi và vì sao, góp ý nào không áp được.

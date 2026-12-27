@@ -1,18 +1,11 @@
 {
-  "_note": "Danh sách file planning mà luồng tự động đọc, theo thứ tự ưu tiên. Hết dòng ⬜ ở file đầu thì sang file sau. Thêm phrase_02 ở cuối khi tạo.",
+  "_note": "Luồng tự động đọc các file planning theo thứ tự này, lấy dòng ⬜ đầu tiên. Hết ở file đầu thì sang file sau. `claude.rieng` đổi model hoặc mức suy nghĩ cho riêng một bước, ví dụ {\"write\": {\"model\": \"claude-opus-5-6\"}}; tên bước nằm trong tools/auto/steps.json.",
   "planning_files": [
     "working-space/channel_planning/phrase_01_planning.md"
   ],
   "claude": {
-    "model": "claude-sonnet-5-5",
-    "effort": "medium"
-  },
-  "voice": {
-    "engine": "vbee",
-    "mode": "async",
-    "voice": "s_hochiminh_female_vyquangcao_advertise_vc",
-    "speed": "0.75",
-    "pause": "0.4",
-    "_note": "Giọng cho giai đoạn 2, chủ kênh đổi 2026-12-21 sang s_hochiminh_female_vyquangcao_advertise_vc (trước đó 477828f9…_vc). Tốc độ 0.75 và nghỉ 0.4 giữ như cũ, lấy từ readme của tools/voice."
+    "model": "claude-sonnet-5-6",
+    "effort": "medium",
+    "rieng": {}
   }
 }

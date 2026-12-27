@@ -1,5 +1,7 @@
 # Mẫu gọi bmad-deep-recon để tìm chủ đề cho kênh bình luận
 
+> Mẫu này của hướng bình luận đang tạm hoãn. Kênh kể chuyện hài tìm tập bằng skill `channel-find-episodes`.
+
 Viết cho: chủ kênh, dùng lại mỗi đợt tìm chủ đề. Ngày lập: 2026-12-22.
 
 ## 1. Cách workflow hiểu yêu cầu

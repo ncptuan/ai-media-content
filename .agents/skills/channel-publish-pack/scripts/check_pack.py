@@ -1,42 +1,57 @@
-#!/usr/bin/env -S uv run
-# /// script
-# requires-python = ">=3.11"
-# ///
-"""Kiểm gói đăng của một tập: đủ file, độ dài title và description, kích thước thumbnail, mốc chương, ảnh thumbnail có trong evidence.
-In một JSON {ok, problems[]}; thoát 1 khi có vấn đề."""
-import argparse, glob, json, os, re, subprocess, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import paths, sections, die
+#!/usr/bin/env python3
+"""Kiểm gói đăng của một tập: check_pack.py <ID> [--truoc-dung]. Thoát 1 khi còn LỖI. CHỜ BẠN là chỗ chỉ chủ kênh điền được.
 
-ap = argparse.ArgumentParser(description=__doc__); ap.add_argument('episode'); a = ap.parse_args()
-p = paths(a.episode); out = p['out']; bad = []; n = len(sections(a.episode))
-def read(f):
-    return open(f, encoding='utf-8').read().strip() if os.path.exists(f) else (bad.append(f'thiếu {os.path.relpath(f, p["ws"])}') or '')
-def size(f):
-    if not os.path.exists(f): bad.append(f'thiếu {os.path.relpath(f, p["ws"])}'); return None
-    r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f], capture_output=True, text=True)
-    return tuple(map(int, r.stdout.strip().rstrip(',').split(',')[:2])) if r.stdout.strip() else None
-def title(f, where):
-    t = read(f)
-    if t and not 30 <= len(t) <= 50: bad.append(f'{where}: title {len(t)} ký tự (cần 30–50)')
-    return t
-title(os.path.join(out, 'long', 'title.txt'), 'long')
-d = read(os.path.join(out, 'long', 'description.txt'))
-if d:
-    if not 3000 <= len(d) <= 4000: bad.append(f'long: description {len(d)} ký tự (cần 3000–4000)')
-    marks = re.findall(r'^(\d+):(\d{2}) ', d, re.M)
-    if len(marks) != n: bad.append(f'long: description có {len(marks)} mốc chương, tập có {n} chương')
-    if not marks or marks[0] != ('0', '00'): bad.append('long: mốc đầu phải là 0:00')
-if size(os.path.join(out, 'long', 'thumbnail.jpg')) not in (None, (1280, 720)): bad.append('long: thumbnail phải 1280×720')
-for i in range(1, n + 1):
-    c = os.path.join(out, 'short', f'chuong_{i:02d}'); t = title(os.path.join(c, 'title.txt'), f'chương {i}')
-    cap = read(os.path.join(c, 'caption.txt'))
-    if t and cap and not cap.startswith(t): bad.append(f'chương {i}: caption phải bắt đầu bằng title')
-    if size(os.path.join(c, 'thumbnail.jpg')) not in (None, (1080, 1920)): bad.append(f'chương {i}: thumbnail phải 1080×1920')
-tj = os.path.join(out, 'thumbnails.json')
-if os.path.exists(tj):
-    for k, s in json.load(open(tj, encoding='utf-8')).items():
-        for l in s['layers']:
-            if l['k'] == 'card' and not glob.glob(os.path.join(p['evidence'], l['file'].split('-')[0].split('.')[0] + '-*')): bad.append(f"thumbnail {k}: ảnh {l['file']} không có trong evidence")
-else: bad.append('thiếu thumbnails.json')
-print(json.dumps(dict(ok=not bad, problems=bad), ensure_ascii=False, indent=1)); sys.exit(1 if bad else 0)
+--truoc-dung: gói viết trước khi có video. Chưa đòi moc.json, mà đòi mô tả có đúng một dòng [MỐC CHƯƠNG] để dien_moc.py điền sau.
+"""
+import json, re, subprocess, sys
+from pathlib import Path
+
+GOC = Path(__file__).resolve().parents[4]; WS = GOC / "working-space"
+
+
+CHO_MOC = "[MỐC CHƯƠNG]"
+
+
+def kiem_mo_ta(d: str, moc: list[dict] | None, phong_tac: bool) -> list[str]:
+    loi = []
+    if len(d) > 5000: loi.append(f"mô tả {len(d)} ký tự, YouTube cho tối đa 5000")
+    if "Giọng đọc tạo bằng máy (VieNeu-TTS)" not in d: loi.append("mô tả thiếu câu ghi giọng máy (R8.2)")
+    if re.search("phạm tuyên", d, re.I): loi.append("mô tả nhắc tên Phạm Tuyên (R8.2)")
+    if phong_tac and "phóng tác" not in d.lower(): loi.append("tập Kẻ xấu tự kể mà mô tả không ghi phóng tác (R2.5)")
+    if not re.search(r"^Truyện gốc:\s*\S", d, re.M): loi.append("mô tả thiếu dòng `Truyện gốc:` có tên truyện và tác giả (R9.2)")
+    co = re.findall(r"^(\d+:\d{2}) ", d, re.M)
+    if moc is None:
+        if co or d.splitlines().count(CHO_MOC) != 1: loi.append(f"mô tả viết trước khi dựng phải có đúng một dòng {CHO_MOC}, chưa ghi mốc giờ")
+    elif co != [m["moc"] for m in moc]: loi.append(f"mốc chương trong mô tả {co} khác moc.json {[m['moc'] for m in moc]}")
+    return loi
+
+
+def main() -> int:
+    truoc = "--truoc-dung" in sys.argv; ts = [x for x in sys.argv[1:] if x != "--truoc-dung"]
+    if len(ts) != 1: sys.exit(__doc__)
+    ID = ts[0]; out = WS / "publish/media" / ID; tap = WS / "episodes/scenario" / ID; loi = []
+    def doc(f):
+        if not f.exists(): loi.append(f"thiếu {f.relative_to(out)}"); return ""
+        return f.read_text().strip()
+    def ten(f):
+        t = doc(f)
+        if t and not 20 <= len(t) <= 70: loi.append(f"{f.relative_to(out)}: {len(t)} ký tự, cần 20 đến 70 để không bị cắt")
+    ten(out / "long/title.txt"); m = "null" if truoc else doc(out / "long/moc.json"); d = doc(out / "long/description.txt")
+    ol = (tap / "outline.md").read_text() if (tap / "outline.md").exists() else ""
+    khung = re.search(r"Khung:\**\s*(.+)", ol)
+    if d and m: loi += kiem_mo_ta(d, json.loads(m), bool(khung and "kẻ xấu" in khung.group(1).lower()))
+    b = out / "bia/bia.jpg"
+    if not b.exists(): loi.append("thiếu bia/bia.jpg")
+    else:
+        co = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(b)], capture_output=True, text=True).stdout.strip()
+        if co != "1280,720": loi.append(f"ảnh bìa {co}, cần 1280,720")
+        if b.stat().st_size > 2_000_000: loi.append("ảnh bìa trên 2 MB")
+    f = tap / "shorts.json"
+    for i, _ in enumerate(json.loads(f.read_text()) if f.exists() else [], 1): ten(out / f"short/short_{i:02d}/title.txt")
+    for x in loi: print("LỖI ", x)
+    for x in re.findall(r"\[[^\]\n]*BẠN ĐIỀN[^\]\n]*\]", d): print("CHỜ BẠN ", x)
+    print(f"{len(loi)} lỗi"); return 1 if loi else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

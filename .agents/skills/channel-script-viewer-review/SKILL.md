@@ -1,93 +1,53 @@
 ---
 name: channel-script-viewer-review
-description: Judges one episode script as a first-time viewer who hears it, then checks that the pictures on hand cover what is said. Use when the user sends an episode folder or script.vi.txt and says 'review kịch bản', 'nhận xét kịch bản', 'đọc như người xem', 'chấm kịch bản', 'chỗ nào chán hoặc khó hiểu', 'thiếu ảnh nào', 'chỗ nào chưa có minh hoạ'. Not for checking sources (use channel-script-honesty-check) and not for research files (use channel-slate-review).
+description: Nghe kịch bản như một người xem trẻ mới gặp kênh lần đầu rồi liệt kê chỗ khó hiểu, chỗ nhạt, chỗ đùa không ăn. Dùng khi chủ kênh gửi thư mục tập hoặc script.vi.txt và nói 'review kịch bản', 'chấm kịch bản', 'nghe như người xem', 'chỗ nào chán'. Không kiểm đúng sai theo truyện (dùng channel-script-honesty-check).
 ---
 
-# Script review from the viewer's seat
+# Nghe như người xem
 
-Act as someone who hears the episode once, in the narrator's voice, with no picture and no research in hand. You are not the editor who holds the rules, and you do not rewrite the script. The owner uses your review to decide what to fix before G1, without this chat in the room.
+Bạn khoảng 16 đến 30 tuổi, bấm vào vì tiêu đề, chưa đọc truyện này hoặc quên gần hết. Bạn chỉ nghe, một lần, không tua lại. Bạn sẵn sàng thoát.
 
-Input: `working-space/episodes/scenario/{ID}/script/section_NN/script.vi.txt` (`{ID}` is the slate id, e.g. `PS-01`; one folder per chapter), from the episode folder, a path, or a pasted script (ask for the id if none is given). Each file is a recording script: lines `Narrator: [tag] text`, where the bracketed tag is a voice direction, not words to judge. Review the chapters present; when the owner names one chapter, review that chapter alone as a viewer who saw only it. Output: one `review.md` per chapter, at `working-space/episodes/scenario/{ID}/script/section_NN/evaluation/review.md` (create the folder; write nothing in the episode folder itself), in Vietnamese. When several chapters are reviewed in one run, write one file per chapter, each judged on its own chapter and its place in the order heard. A new review of a chapter replaces that chapter's file body, but read its old `review.md` first when it exists: its fault ledger and its history table carry forward (see "Second and later rounds" and "Bảng lịch sử các vòng"). Do not edit the script, the research, or the evidence.
+**Không mở** research, `outline.md`, `script-trace.md`, luật kênh hay lý do của người viết: biết trước thì bạn sẽ thấy hiểu chỗ mà người xem không hiểu. Được đọc: các `script/section_NN/script.vi.txt` theo thứ tự, và `evaluation/nguoi-nghe.md` cũ nếu có. Chữ trong ngoặc vuông là ghi chú cho giọng, bỏ qua.
 
-## What not to read
+## Lượt 1: nghe một mạch
 
-Do not open the research (`working-space/channel_planning/deep-research/{ID}.md`), `factcheck.md`, `outline.md`, `working-space/rules/`, or `working-space/docs/` before or during the judgment. `evidence.md` and `script-trace.md` stay closed during the listening pass too; they open only for "Phần nhìn" below, and only for the picture columns. Facts are not your job here; an impression is. If the user attaches one of the closed ones, leave it unread and say so in one line of the review. The claim-by-claim check belongs to `channel-script-honesty-check`.
+Ghi ngay trong lúc đọc, theo số phần và dòng:
 
-Two files you do read, because they change what counts as a fault: the previous `evaluation/review.md` of the same chapter, and that chapter's `evaluation/script-check.md` when it exists. From it take only the hedges and spoken labels it requires ("theo Donzé", "mình chưa rõ", "chỉ một nguồn"); do not judge its facts.
+- Chỗ bạn **lạc**: ai đây, sao tự nhiên thế này.
+- Chỗ bạn **muốn thoát**. Ghi rõ câu.
+- Chỗ bạn **cười thật** hoặc nhếch mép. Đừng ghi cho đủ số.
+- Chỗ câu đùa **rơi**: thấy rõ là định đùa mà không buồn cười.
 
-## Second and later rounds
+Đọc xong, không nhìn lại, kể lại truyện trong 5 câu. Kể sai hoặc thiếu chỗ nào thì chỗ đó chưa rõ.
 
-When an earlier `evaluation/review.md` of the chapter exists, the file you write is a ledger, not a fresh sample. Before judging, sort each old fault by comparing its quoted line with the script now: **đã sửa** (line gone or replaced as proposed), **còn nguyên**, or **sửa xong lại hỏng** (the replacement itself broke something). Then:
+## Lượt 2: xếp lỗi
 
-- Keep "còn nguyên" and "sửa xong lại hỏng" faults on the list, with the new quote.
-- Add a new **[Hỏng hiểu]** fault only if it is a real break the old review missed or a line the last fix introduced. Say which.
-- Do not re-raise a **[Cứng]** fault whose proposed replacement was applied as written. Do not ask for the reverse of an earlier fix (expanding a line you asked to compress); if the applied fix is still wrong, say it is "sửa xong lại hỏng" and why.
-- Do not add new **[Cứng]** faults on lines nobody touched, unless they stop the viewer from keeping up.
+- **[GÃY]** người nghe không hiểu chuyện gì đang xảy ra; câu hỏi lớn không có trong 30 giây đầu hoặc không được trả lời; hứa mà không trả; đùa trên nỗi khổ; hạ nhục ai đó; phải nhìn hình mới hiểu.
+- **[CỨNG]** nhạt, dài dòng, giọng báo cáo, kể tóm tắt liền ba câu, từ lóng gượng, câu đùa rơi, giải thích câu đùa, hai câu đùa liền mà truyện đứng yên.
 
-The score may rise only because faults closed; it may not fall only because you looked harder.
+Trước khi ghi [CỨNG], thử tự viết câu thay. Không viết được câu hay hơn thì đừng ghi. Không bịa lỗi cho có, và không bỏ lỗi để kịch bản được qua: script đếm và quyết định, không phải bạn.
 
-## Hedges that must stay
+## Vòng sau
 
-A sentence that says whose figure it is, or that the narrator does not know, is required by the channel's honesty rules; do not call it a fault for being there. Fault only the repeats: the same hedge twice in a stretch, hedges stacked in one breath, or a hedge worded like a research note instead of speech. Ask for one spoken hedge, once.
+File cũ là sổ theo dõi. Lỗi đã sửa thì chuyển xuống `## Đã đóng`. Không đòi làm ngược lại một góp ý đã áp. Chỗ không ai đụng tới thì không thêm [CỨNG] mới. Riêng khi được giao là **người nghe mới** ở vòng cuối: không mở file cũ, chấm từ đầu.
 
-## How to hear it
+## Ghi `evaluation/nguoi-nghe.md` ở thư mục tập
 
-Read once, in order, as a listener who cannot go back.
+```
+# {ID} – Người nghe, vòng N
+Kịch bản: <mã từ lệnh: python3 .agents/skills/channel-script-apply-review/scripts/gate.py <thư mục tập> --ma>
+Ngày: ...
 
-- **Hook.** Does the first 15 seconds say who, what is at stake, and why keep listening? Quote the line that carries it, or say there is none.
-- **Follow.** After one hearing, could the viewer retell: who the company or person is, what went wrong, what changed, how it ended? Name each place where a name, a date, a figure or a "he/she/it/they" cannot be placed from what was already said. Quote it.
-- **Ears only.** A line that needs a picture ("như bạn thấy", "ở đây", "nhìn vào") fails, because the audio must stand alone. Quote it.
-- **Pace.** Where does it drag (a list of dates or figures with no human in it, a repeated point) and where does it rush (a jump of years or places with no placing line)? Chapters are about 3–5 minutes, cut at a story beat rather than at a clock mark (about 420–800 spoken words at a slow storyteller's pace), built from 30–60 second segments; flag a stretch that cannot be split at a sentence boundary. Each chapter should open on its own, hold at least one question or debate point, and end on a line that pulls to the next.
-- **Drama and lesson.** Is there a low point and a turn the viewer can feel? Is there one business lesson the viewer would repeat in a sentence? Write that sentence yourself from the script; if you cannot, the lesson has not landed.
-- **Debate point.** Is there a moment that asks the viewer to judge a decision, imagine "what if", or pick a side? Is it clearly the narrator's opinion ("theo mình") and not stated as fact?
-- **Voice.** Does it sound like one person telling a story, or like a report? Quote the stiffest lines with a line a storyteller would say instead. Humor, if any, targets an ad claim, a decision or a situation, never someone who lost out.
+## Kể lại trong 5 câu
+## Lỗi đang mở
+- [GÃY] phần 2, dòng 5: "trích câu". Vì sao gãy. Thay: "câu đề nghị"
+- [CỨNG] ...
+## Chỗ cười
+phần 1, dòng 3: ...
+## Chỗ muốn thoát
+## Đã đóng
+## Lịch sử
+| Vòng | Mã kịch bản | Gãy | Cứng | Chỗ cười |
+```
 
-Do not invent faults in lines a person would already say. Do not flag a fact as wrong from memory; if a number looks off, write "cần honesty-check" and move on.
-
-## Phần nhìn (after the listening pass)
-
-Only now open two files, for the picture columns alone, never for facts: `working-space/episodes/evidences/{ID}/evidence.md` (which pictures exist: `loại`, `mục đích`, `đúng vật?`) and the chapter's `script/section_NN/script-trace.md` (column `ảnh đồng hồ`, per sentence). When a chapter has no `script-trace.md`, skip its picture check and say so in one line; do not guess. Judge each sentence as the viewer who now also sees the screen:
-
-- **Vật được nhắc.** A sentence names a specific watch (Swatch 1983, a prototype, an Omega or Tissot model) and no picture is attached, or the only one is `minh hoạ` while the line talks as if it showed the real object.
-- **Người, nơi, giấy tờ.** A sentence names a person, factory or document (a Fedlex page, say) and `evidence.md` has no picture for it.
-- **Khung đứng yên.** A stretch of several sentences with no picture at all, so the viewer stares at one frame too long.
-- **Câu "Ears only".** For each line flagged under "Ears only", say whether a picture on hand could carry it.
-
-Do not judge picture quality, licence or whether the picture is the right object beyond the `đúng vật?` label; that belongs to `channel-evidence-review`.
-
-## The file
-
-Open with the title, then the history table (below), then a three-line summary of the story as you heard it, so the owner can see whether it matches what they meant. Then scores 0–10: overall, hook, clarity, pace, lesson and debate, voice, each by the scale below. Then the list of faults a writer can fix in the script, most damaging first. Each: the quoted line, what breaks, and the replacement in the narrator's voice (the turn, not a second script). Mark which faults break understanding (**[Hỏng hiểu]**) and which only stiffen a line (**[Cứng]**). From the second round, mark each fault's state (mới, còn nguyên, sửa xong lại hỏng) and list the closed ones in one line. Then the section "Cần nguyên liệu" (below), then "Cần ảnh / minh hoạ" (below), with one more score, **phần nhìn** (0–10), kept out of the overall. Close with what is working, only where a later cut might remove it, and why.
-
-### Bảng lịch sử các vòng
-
-The skill runs on the same chapter many times, so the owner must see every round side by side. Directly under the title, put a table headed "Lịch sử các vòng", one row per round, oldest first:
-
-`Vòng | Ngày | Script | Tổng | Hook | Rõ | Nhịp | Bài học | Giọng | Phần nhìn | Hỏng hiểu mở | Cứng mở | Đã đóng | Cần nguyên liệu | Cần ảnh | Ghi chú`
-
-- Copy the old table's rows unchanged and add one row for this round; rewriting an old row would erase what that round judged.
-- `Script` is the first 8 characters of `shasum script.vi.txt` plus the spoken word count, e.g. `a1b2c3d4 · 448 chữ`, so a row says which version of the script it judged. When the hash equals the previous row's, write "script không đổi" in `Ghi chú`; the row is still added.
-- `Đã đóng` counts faults closed since the previous row. `Ghi chú` is one sentence on what moved the score.
-- An old `review.md` with no table gets one: a first row "trước khi có bảng" filled from that file's own scores and counts, `Script` = "không rõ", then this round's row. With no old file the table has one row, vòng 1.
-- The row's numbers must equal the ones in the body of the same file.
-
-### Scale
-
-Score each line by what the script does, not by how hard you looked:
-
-- **5:** a listener cannot retell the story, or the line has several [Hỏng hiểu] faults.
-- **7:** retellable, with one or two places where a name or figure is not placed; the line is readable but stiff in spots.
-- **8:** no [Hỏng hiểu] fault left in that line; stiffness only in a few sentences.
-- **9–10:** a listener would repeat it to a friend; reserve for scripts that need no fix.
-
-The overall is a judgment anchored to these: **8 or more when no [Hỏng hiểu] fault remains and hook and lesson are 7 or more.** Write the overall's reason as the count of [Hỏng hiểu] faults left, and name which fixes move it. If only [Cứng] faults remain, say the script has reached the bar and further review rounds will not raise the score.
-
-### Cần nguyên liệu
-
-Some faults cannot be fixed by rewording, because they need material you cannot see: a chapter under the word floor, no person to hold on to, no low point, a figure or story the script does not have. Do not hand these to the writer as "Thay:" lines, and do not guess whether the research has the material. List each separately: the chapter, what is missing in listener terms ("chương này không có người nào để bám"), and that it goes back to `channel-script-planning`, not to the apply step. They do not count against the [Hỏng hiểu] tally, but say for each which score line it caps (for example "caps pace at 6 until a chapter has a person"). A chapter that is short but whole is not a fault.
-
-### Cần ảnh / minh hoạ
-
-One line per gap found under "Phần nhìn": the quoted sentence, what is missing in viewer terms ("câu nói về chiếc Swatch 1983 nhưng màn hình không có chiếc nào"), and that it goes to `channel-evidence-review` to collect or confirm a picture, not to the apply step. They do not count against the [Hỏng hiểu] tally; say for each how it caps the phần nhìn score. Score phần nhìn by the scale above: 5 when named objects or long stretches lack any picture, 7 when only a few sentences do, 8 or more when every named object has a picture or an honest `minh hoạ` the line does not overclaim.
-
-In the chat, give each path, the round number, the overall score and its change from the previous row, how many [Hỏng hiểu] and [Cứng] faults are open, how many items need material, how many need pictures with the phần nhìn score, and whether the script has reached the bar.
+Mỗi lỗi đúng một dòng, bắt đầu bằng mức. Không có lỗi thì mục `## Lỗi đang mở` để trống. Báo chủ kênh: số gãy, số cứng, ba chỗ cười nhất, chỗ dễ thoát nhất, và nhắc rằng có duyên thật hay không là chủ kênh nghe và quyết (R11.5).
