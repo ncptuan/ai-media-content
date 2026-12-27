@@ -13,7 +13,7 @@ Nhân vật lấy ở `nhan_vat.js`, gọi bằng `dien({ kieu: TÊN, x, y, t, k
 | `XUAN_HE` | đồ hề Sác-lô: mũ quả dưa, ria | 1 (thổi loa), 4 (hồi ức) |
 | `XUAN_AU` | Âu phục, cà vạt | cuối 3, 4, 5 (đầu), 6 |
 | `XUAN_VOT` | sơ mi cộc tay, giày vải trắng | 5 (từ khi làm giáo sư), 7 |
-| `XUAN_DON_VUA` | thêm quần trắng, mũ trắng | 7 (hôm đón vua), 8 |
+| `XUAN_DON_VUA` | thêm quần trắng, mũ trắng đội lui để còn thấy tóc | 7 (hôm đón vua), 8 |
 
 ### Người trong truyện
 
@@ -26,9 +26,9 @@ Nhân vật lấy ở `nhan_vat.js`, gọi bằng `dien({ kieu: TÊN, x, y, t, k
 | `VAN_MINH` | Văn Minh, sau là ông bầu | cao gầy, tóc uốn, cà vạt xanh | 3, 4, 5, 7, 8 |
 | `BA_VAN_MINH` | bà Văn Minh | búi tóc, áo vàng | 3, 4, 5 |
 | `TYPN` | ông thợ may | thước dây, xắn tay | 3 |
-| `BA_TYPN` | vợ ông thợ may | tóc uốn, áo xanh rêu | 3, 6 |
+| `BA_TYPN` | vợ ông thợ may | búi trên đỉnh đầu, áo xanh rêu | 3, 6 |
 | `ONG_PHAN` | ông phán | kính, khăn xếp, áo dài xanh | 3, 4, 6, 8 |
-| `VO_PHAN` | vợ ông phán | tóc uốn, áo đỏ gạch | 6 |
+| `VO_PHAN` | vợ ông phán | tóc tết một bên, áo đỏ gạch | 6 |
 | `CU_HONG` | cụ cố Hồng | áo bông chần, ria | 4, 5, 6, 8 |
 | `CU_BA` | cụ bà | khăn, áo nâu | 5, 6, 8 |
 | `CU_TO` | cụ cố tổ | tóc và râu bạc | 4, 6 |

@@ -20,6 +20,8 @@ const vot = P => V.vot(P.tp[1][0], P.tp[1][1], .25);
 const rao = x => { for (let i = 0; i < 11; i++) shape(rect(x - 40 + i * 40, 520 + (i % 2) * 8, 16, 420), { fill: '#C9A06C', lw: 5 }); for (const y of [580, 840]) shape(rect(x - 56, y, 450, 20), { fill: '#B58B58', lw: 5 }); };
 // xe hơi bà Phó, Xuân đứng trên nóc (nóc ở y - 320 * .9)
 const XE = 1000, NOC = XE - 288;
+// đám đông hạ thấp 70 px để còn thấy chiếc xe hơi Xuân đứng lên
+const dam_dong = (t, ho) => { push(); translate(0, 70); V.dam_dong(t, ho); pop(); };
 const tren_xe = (t, x, khoa) => { R.xe_hoi(x, XE, .9); ng(N.XUAN_DON_VUA, x, NOC, .9, t, khoa); };
 const chim = (x, y, t) => {   // chim câu giấy
   push(); translate(x, y + 8 * Math.sin(t * 3)); shape(spline([[-70, 10], [-20, -24], [40, -20], [70, -40], [86, -22], [58, 14], [0, 28]]), { fill: '#FBF7EA', lw: 6 });
@@ -178,7 +180,7 @@ export function CANH({ luc, cau }) {
       ve(t) {
         R.khan_dai(t, ss((t - no) / .3));
         dung(N.XUAN_DON_VUA, 960, 1, t, [K(cau(12), 'xiu', 'buon'), K(quoc, 'giat_minh', 'so')]);
-        V.dam_dong(t, .8 * ss((t - no) / .3));
+        dam_dong(t, .8 * ss((t - no) / .3));
       },
       chu(t, o) {
         chu('“quốc sỉ!”', o(440, 540), o(250, 300), 116, t, quoc, G);
@@ -204,7 +206,7 @@ export function CANH({ luc, cau }) {
         R.duong_pho(t);
         tren_xe(t, o(1330, 1180), [K(cau(14), 'chong_nanh', 'thuong'), K(kem, 'chong_nanh', 'dac_y')]);
         dung(N.VAN_MINH, o(600, 680), 1.2, t, [K(cau(14), 'cam_loa', 'thuong'), K(kem, 'vay', 'dac_y')], { cam: P => { if (t < kem) R.loa(P.tt[1][0], P.tt[1][1], .7, 3.14); } });
-        V.dam_dong(t, 0);
+        dam_dong(t, 0);
       },
       chu(t, o) {
         chu('“thua không phải vì kém”', o(620, 540), o(130, 320), 84, t, kem, G);
@@ -215,7 +217,7 @@ export function CANH({ luc, cau }) {
         R.duong_pho(t);
         tren_xe(t, 960, [K(cau(15), 'chong_nanh', 'dac_y'), K(hySinh, 'gio_mot', 'me'), K(hoaBinh, 'gio_hai_tay', 'me')]);
         if (t > hoaBinh) { chim(o(1420, 1290), 520, t); chim(o(500, 630), 560, t + 1); }
-        V.dam_dong(t, 0);
+        dam_dong(t, 0);
       },
       chu(t, o) {
         chu('“ta đã hy sinh”', o(440, 540), o(220, 230), 92, t, hySinh, G);
@@ -227,7 +229,7 @@ export function CANH({ luc, cau }) {
       ve(t) {
         R.duong_pho(t);
         tren_xe(t, 960, [K(cau(16), 'chi_tay', 'dac_y')]);
-        V.dam_dong(t, 0);
+        dam_dong(t, 0);
       },
       chu(t, o) {
         chu('“mi”', o(460, 290), o(370, 420), 200, t, mi16, { giua: true, nay: true });
@@ -238,7 +240,7 @@ export function CANH({ luc, cau }) {
       ve(t) {
         R.duong_pho(t);
         tren_xe(t, 960, [K(cau(17), 'chong_nanh', 'dac_y'), K(phuc2, 'vay', 'me')]);
-        V.dam_dong(t, ss((t - phuc) / .5));
+        dam_dong(t, ss((t - phuc) / .5));
       },
       chu(t, o) {
         chu('mấy nghìn người = “mi”', o(450, 540), o(260, 260), 76, t, goiMi, G);
@@ -261,7 +263,7 @@ export function CANH({ luc, cau }) {
       ve(t) {
         R.duong_pho(t);
         tren_xe(t, 960, [K(cau(19), 'chong_nanh', 'dac_y'), K(van19, 'gio_hai_tay', 'me')]);
-        V.dam_dong(t, ss((t - ho + .2) / .4));
+        dam_dong(t, ss((t - ho + .2) / .4));
       },
       chu(t, o) {
         chu('“Xuân Tóc Đỏ vạn tuế!”', o(450, 540), o(230, 280), 72, t, ho, G);
@@ -401,7 +403,7 @@ export function CANH({ luc, cau }) {
       },
       chu(t) {
         chu('theo mình:', 260, 180, 72, t, cau(33) + .2, G);
-        chu('ai kéo cũng được lợi', 960, 90, 84, t, loi - .4, G);
+        chu('ai kéo cũng được lợi', 960, 72, 84, t, loi - .4, G);
         chu('bà chủ', 260, 310, 68, t, baChu, G);
         chu('tiệm may', 560, 310, 68, t, tiem, G);
         chu('ông phán', 1360, 310, 68, t, opn, G);

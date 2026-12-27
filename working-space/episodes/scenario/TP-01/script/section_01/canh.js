@@ -249,7 +249,7 @@ export function CANH({ luc, cau }) {
         bong(960, 944, 240);
         ng(N.XUAN, 960, 944, 1.15, t, [K(cau(19), 'cui_nhat', 'me'), K(nghe, 'cam', 'do_nguoi')], { cam: () => V.banh(0, -272, 26) });
       },
-      chu(t) { chuDo('phạm vi hiện tại: sân banh', 960, 180, 100, t, nghe + .25, { giua: true }); } },
+      chu(t) { chuDo('phạm vi hiện tại: sân banh', 960, 130, 100, t, nghe + .25, { giua: true }); } },
     // 18. Giấc mơ nghề nghiệp
     { tu: cau(20),
       ve(t) {

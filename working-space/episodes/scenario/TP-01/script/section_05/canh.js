@@ -66,7 +66,7 @@ export function CANH({ luc, cau }) {
         bat(t, yeu, o(990, 990), o(330, 560), () => V.tim(0, 0, 2.4));
       },
       chu(t, o) {
-        chu('quan đốc Xuân', o(500, 540), o(230, 260), 90, t, doc, { giua: true });
+        chu('quan đốc Xuân', o(400, 540), o(230, 260), 90, t, doc, { giua: true });
         chu('+ vai mới', o(1420, 540), o(230, 380), 80, t, vai, { giua: true });
         chu('người yêu giả', o(1420, 540), o(340, 490), 100, t, yeu, { giua: true });
       } },
@@ -140,7 +140,7 @@ export function CANH({ luc, cau }) {
       },
       chu(t, o) {
         chu('trào phúng như Tú Mỡ', o(960, 540), o(180, 280), 84, t, tuMo, { giua: true });
-        chu('…mùi thuốc?', o(960, 540), o(300, 450), 100, t, mui, { giua: true });
+        chu('…mùi thuốc?', o(960, 540), o(285, 450), 100, t, mui, { giua: true });
       } },
     // 9. Cô tự trả lời
     { tu: cau(9), doc: [960, 1.15],

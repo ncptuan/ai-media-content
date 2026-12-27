@@ -54,7 +54,7 @@ export function CANH({ luc, cau }) {
         bat(t, loaT + .1, 1640, 800, () => R.loa(0, 0, .9));
       },
       chu(t) {
-        chu('người ta chê:', 460, 250, 80, t, .5, G);
+        chu('người ta chê:', 460, 205, 80, t, .5, G);
         chu('hạ lưu', 930, 200, 92, t, haLuu, G);
         chu('vô học', 1420, 270, 92, t, voHoc, G);
         chu('nhặt banh', 1570, 450, 84, t, banh, G);

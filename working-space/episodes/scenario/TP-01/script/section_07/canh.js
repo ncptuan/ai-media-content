@@ -93,7 +93,7 @@ export function CANH({ luc, cau }) {
         dung(N.XUAN_VOT, 800, 1.12, t, [K(cau(4), 'buong', 'ngac_nhien'), K(hyVong, 'chong_nanh', 'dac_y')]);
         dung(N.VAN_MINH, 1180, .98, t, [K(cau(4), 'buong', 'thuong'), K(bau, 'vay', 'me')]);
         dung(N.DAN, 1660, .95, t, [K(cau(4), 'cam', 'thuong')], { cam: () => R.may_anh(0, -280, .95, loe(.55)) });
-        bat(t, hyVong, 800, 130, () => R.to_giay(0, 0, 560, 200, ['HY VỌNG', 'BẮC KỲ'], { co: 76, a: -.04 }));
+        bat(t, hyVong, 800, 114, () => R.to_giay(0, 0, 560, 176, ['HY VỌNG', 'BẮC KỲ'], { co: 76, a: -.04 }));
       },
       chu(t) {
         chu('ông bầu', 1330, 270, 88, t, bau, G);

@@ -102,7 +102,7 @@ export function CANH({ luc, cau }) {
       chu(t, o) {
         chu('chỉ tiêu phạt', o(1600, 540), o(420, 360), 80, t, ct, { giua: true });
         chu('5.000đ / năm', o(1600, 540), o(540, 480), 100, t, nam, { giua: true });
-        chuDo('chạy KPI', o(350, 540), o(330, 580), 100, t, nam + 1);
+        chuDo('chạy KPI', o(290, 540), o(330, 580), 100, t, nam + 1);
       } },
     // 6. Phạt lẫn nhau
     { tu: cau(5), doc: [960, 1.15],

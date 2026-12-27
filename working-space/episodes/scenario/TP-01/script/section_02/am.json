@@ -1,7 +1,7 @@
 {
   "tat_nhac": [[1, "quay xe"], [5, "ông Cẩm"], [8, "nhỏ như"], [10, "tôi"], [11, "Luật"], [13, "chứ"], [14, "phạt"], [16, "Phải"], [19, "lần sau"]],
   "tieng": [
-    [1, "quay xe", "sat", 0.45], [2, "chín xu", "xu", 0.45], [3, "bị giải", "uych", 0.4],
+    [1, "đi tìm", "sat", 0.35], [2, "chín xu", "xu", 0.45], [3, "bị giải", "uych", 0.4],
     [4, "năm nghìn", "chuong", 0.4], [5, "phạt lẫn", "giay", 0.4], [5, "phạt trước", "uych", 0.5],
     [7, "giải tới", "chuong", 0.45], [8, "Xuân", "uych", 0.4], [8, "mười lăm", "but", 0.35],
     [10, "bóp cổ", "bup", 0.5], [11, "xin về", "nay", 0.4], [13, "ngay lúc", "bup", 0.4],

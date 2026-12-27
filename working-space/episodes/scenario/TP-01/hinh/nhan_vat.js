@@ -28,6 +28,8 @@ Object.assign(TOC, {
   bui: (m, d) => { shape(ell(92, -74, 36, 34), { fill: m, lw: 6 }); mang(MU_TOC, m, d); },
   bac: (m) => { for (const q of [[[-80, -18], [-92, -62], [-62, -84], [-58, -46]], [[86, -12], [98, -62], [64, -92], [60, -48]]]) shape(spline(q), { fill: m, lw: 6 }); stroke(spline([[-24, -96], [6, -112], [34, -96]], false), 4); },
   khan: (m, d) => { mang([[-86, -30], [-96, -80], [-54, -124], [10, -136], [74, -120], [102, -74], [90, -28], [60, -60], [4, -74], [-52, -60]], m, d); stroke(spline([[-90, -66], [-20, -98], [96, -76]], false), 5); stroke(spline([[-76, -94], [0, -118], [80, -102]], false), 4); },   // khăn xếp
+  bui_cao: (m, d) => { shape(ell(8, -146, 40, 36), { fill: m, lw: 6 }); mang(MU_TOC, m, d); },   // búi trên đỉnh đầu: vợ ông Typn
+  tet: (m, d) => { mang(MU_TOC, m, d); for (const [x, y] of [[90, -20], [100, 16], [106, 52], [110, 86]]) shape(ell(x, y, 22, 24), { fill: m, lw: 6 }); },   // tết đuôi sam một bên: vợ ông phán
   troc: () => stroke(arc(6, -50, 56, 40, 3.6, 4.6), 4),
 });
 
@@ -36,7 +38,8 @@ const kinh = () => { for (const [x, r] of [[-42, 33], [16, 36]]) stroke(arc(x, -
 const kinh_ram = () => { for (const x of [-44, 16]) shape(ell(x, -4, 30, 24), { fill: '#3A3633', lw: 5 }); stroke([[-14, -8], [-14, -8]], 5); stroke([[46, -8], [80, 0]], 5); };
 const ria = m => () => shape(spline([[-52, 36], [-32, 26], [-12, 34], [10, 26], [30, 38], [8, 40], [-12, 42], [-34, 40]]), { fill: m, lw: 4 });
 const rau = m => () => { ria(m)(); shape(spline([[-36, 84], [-12, 92], [16, 84], [4, 140], [-10, 158], [-24, 136]]), { fill: m, lw: 5 }); };
-const mu_trang = () => { shape(spline([[-78, -70], [-62, -140], [4, -166], [70, -140], [86, -74]]), { fill: '#FBF7EA', lw: 7 }); shape(spline([[-128, -62], [-60, -84], [20, -88], [92, -74], [84, -58], [-20, -66]]), { fill: '#FBF7EA', lw: 6 }); };
+const mu_trang = () => { push(); translate(0, -30);   // đội lui lên để còn thấy tóc (Xuân tóc đỏ, Hải và Thụ tóc đen)
+  shape(spline([[-78, -70], [-62, -140], [4, -166], [70, -140], [86, -74]]), { fill: '#FBF7EA', lw: 7 }); shape(spline([[-128, -62], [-60, -84], [20, -88], [92, -74], [84, -58], [-20, -66]]), { fill: '#FBF7EA', lw: 6 }); pop(); };
 const mu_kepi = m => () => { shape(spline([[-76, -68], [-70, -136], [6, -150], [76, -132], [84, -70]]), { fill: m, lw: 7 }); shape(rect(-78, -84, 164, 22), { fill: '#4A4440', lw: 5 }); shape(spline([[-76, -64], [-128, -50], [-70, -48], [-20, -64]]), { fill: '#3A3633', lw: 5 }); dot(2, -112, 9); };
 const mu_man = () => { shape(spline([[-92, -50], [-96, -104], [-40, -146], [40, -146], [100, -102], [96, -46], [60, -86], [0, -98], [-58, -84]]), { fill: '#FBF7EA', lw: 7 }); };
 const nhieu = (...f) => t => f.forEach(h => h(t));
@@ -86,7 +89,7 @@ export const TUYET = { ...D3, toc: 'uon', mau_toc: '#3B2C2A', mau_tocd: '#251A1A
 export const TUYET_DAM_MA = { ...TUYET, ao: '#F4F1E8', aod: '#D9D4C6', doi: mu_man, than: () => { stroke(spline([[-90, -122], [0, -110], [90, -122]], false), 11); stroke([[-30, -374], [0, -354], [30, -374]], 8); } };   // bộ "Ngây thơ" thêm viền đen
 export const ONG_PHAN = ao_dai({ toc: 'khan', ao: '#4F6478', aod: '#3D4F60', doi: kinh });
 export const TYPN = nam({ toc: 'muot', ao: '#E7D9C3', aod: '#CBBB9F', quan: '#7A5C4E', tay_ao: 0, than: thuoc_day });
-export const BA_TYPN = nu({ toc: 'uon', ao: '#7C9A92', aod: '#628078' });
+export const BA_TYPN = nu({ toc: 'bui_cao', ao: '#7C9A92', aod: '#628078' });
 export const ONG_QUAN = nam({ ao: '#C8B27C', aod: '#AA955F', quan: '#AA955F', doi: nhieu(mu_kepi('#C8B27C'), ria('#33302F')), than: that_lung });   // viên quản ở bóp
 export const MIN_DO = nam({ ao: '#C8B27C', aod: '#AA955F', quan: '#AA955F', doi: mu_kepi('#C8B27C'), than: that_lung });
 export const MIN_TOA = { ...MIN_DO, ...D1, doi: nhieu(mu_kepi('#C8B27C'), ria('#33302F')), gay: .9 };
@@ -109,7 +112,7 @@ export const SU = ao_dai({ toc: 'troc', ao: '#9A6B45', aod: '#7C5434' });   // c
 export const DAN = nam({ toc: 'moi', ao: '#CFC4AB', aod: '#B3A88F', quan: '#8D8577' });   // người làm nền (thợ đóng biển, người qua đường)
 
 export const ONG_CAM = nam({ ...D3, mau_toc: '#8C6A46', mau_tocd: '#6E5236', ao: '#E7D9C3', aod: '#CBBB9F', quan: '#CBBB9F', beo: 1.14, doi: nhieu(mu_kepi('#2F4156'), ria('#8C6A46')), than: huy_hieu });   // sếp sở cẩm (phần 2)
-export const VO_PHAN = nu({ toc: 'uon', ao: '#B5715E', aod: '#955A4A' });   // vợ ông phán (phần 6)
+export const VO_PHAN = nu({ toc: 'tet', ao: '#B5715E', aod: '#955A4A' });   // vợ ông phán (phần 6)
 export const PHUOC = { ...XUAN_NHO, toc: 'moi', ...DEN, ao: '#B7C9B0', aod: '#98AD91', quan: '#6E675A', giay: '#5B4D42', va: 0 };   // cậu Phước, vẽ s .75; đứng yên, không đùa
 export const VUA_TA = ao_dai({ toc: 'khan', ao: '#D9B64A', aod: '#BA9833' });   // vua nước nhà (phần 7): khăn, áo dài vàng, không đùa
 

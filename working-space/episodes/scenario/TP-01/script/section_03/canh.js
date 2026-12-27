@@ -67,8 +67,8 @@ export function CANH({ luc, cau }) {
       },
       chu(t) {
         the_chu(t, .3, 'hạng mới: tiệm may', 360, 100, 580, 66);
-        chu('vợ chồng Văn Minh', 910, 335, 68, t, vc, { giua: true });
-        chu('dì: bà Phó Đoan', 1560, 300, 64, t, di, { giua: true });
+        chu('vợ chồng Văn Minh', 910, 305, 68, t, vc, { giua: true });
+        chu('dì: bà Phó Đoan', 1560, 290, 64, t, di, { giua: true });
       } },
     // 2. Đổi Xuân lấy sân quần
     { tu: cau(2),

@@ -38,5 +38,5 @@ Khoảng 125 giây (ước lượng, chưa có giọng). 29 cảnh. Câu 1 đế
 
 - Thêm vào `hinh/`: kiểu `QUAN_TA` (quan ta trong câu 6). Hàng rào, chim câu, tấm vé vẽ ngay trong `canh.js`.
 - Cuộn "bản đồ" không vẽ lãnh thổ (R10.7). Huy chương chỉ là tin báo, tờ nghị định để trống.
-- Chỗ còn yếu: mũ trắng che gần hết tóc đỏ của Xuân suốt phần này; đám đông che gần hết xe hơi ở câu 14 đến 20.
+- Mũ trắng đội lui nên còn thấy tóc đỏ; đám đông hạ 70 px nên còn thấy xe hơi. Khung dọc: ở đầu khúc Shorts, vợt của Xuân che một phần bảng tỉ số.
 - `shorts.json`: khúc "Được lệnh phải thua" dừng ở câu 18, trong khi "vi_sao" ghi kết bằng tiếng hô (câu 19–20). Chưa sửa file đó.

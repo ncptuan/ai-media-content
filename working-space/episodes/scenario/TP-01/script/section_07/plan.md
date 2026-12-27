@@ -28,4 +28,4 @@ Khoảng 93 giây (ước lượng, chưa có giọng). 19 cảnh, mỗi câu m�
 
 - Dùng lại nhân vật, nơi chốn, đồ vật của `hinh/`; không thêm vào đó. Mũi tên (câu 2), áo sơ mi cụt tay (câu 17) và rệp (câu 18) vẽ ngay trong `canh.js`.
 - Cuộn "bản đồ" không vẽ lãnh thổ (R10.7).
-- Chỗ còn yếu: từ câu 13 đến 15 ba người đội mũ trắng nên tóc đỏ của Xuân gần khuất; nhận ra Xuân chủ yếu nhờ đứng giữa và màu da đậm hơn.
+- Câu 13 đến 15: ba người mặc giống hệt; mũ trắng đội lui nên còn thấy tóc đỏ của Xuân và tóc đen của hai người kia.

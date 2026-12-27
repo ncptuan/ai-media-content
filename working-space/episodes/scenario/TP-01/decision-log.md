@@ -264,3 +264,12 @@
 - Vấn đề: `shorts.json` cho khúc "Được lệnh phải thua" dừng ở câu 18, trong khi "vi_sao" ghi kết bằng tiếng hô (câu 19–20).
   Phương án: (a) sửa `shorts.json`; (b) giữ nguyên, làm bố cục dọc cho câu 3 đến 21.
   Chọn (b). Lý do: bước này chỉ chia cảnh; có sẵn bố cục dọc thì đổi điểm cắt không phải vẽ lại. Chủ kênh quyết điểm cắt.
+
+## 27/12/2026, duyệt chia cảnh (chạy tự động)
+
+- Vấn đề: mũ trắng che gần hết tóc đỏ của Xuân (phần 1, 7, 8). Thay cho lựa chọn (a) ghi ở bước chia cảnh phần 7.
+  Phương án: (a) giữ nguyên; (b) đội mũ lui lên cho lộ tóc, ba người vẫn đội như nhau; (c) bỏ mũ Xuân.
+  Chọn (b). Lý do: tóc đỏ là dấu nhận suốt tập (R4.1), và ba người vẫn mặc giống hệt như lời kể.
+- Vấn đề: Tuyết, vợ ông thợ may và vợ ông phán cùng một kiểu tóc, chỉ khác màu áo.
+  Phương án: (a) giữ nguyên; (b) đổi tóc hai người vợ, giữ Tuyết.
+  Chọn (b): búi trên đỉnh đầu và tóc tết. Lý do: R4.1; Tuyết xuất hiện nhiều và có trong Shorts.

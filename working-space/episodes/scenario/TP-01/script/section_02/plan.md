@@ -4,7 +4,7 @@ Khoảng 78 giây (ước lượng, chưa có giọng). 20 cảnh. Khúc Shorts 
 
 | Câu | Lời rút gọn | Cảnh, nhân vật và nét mặt | Chữ trên hình (đen / **đỏ**) | Tiếng, nhạc |
 |---|---|---|---|---|
-| 1 | Mất việc, quay xe đi đòi một hào | Vỉa hè; Xuân xìu rồi gắt, chỉ vào ông thầy đang ngồi chiếu | vừa mất việc / **quay xe** / trả 1 hào đây | tắt nhạc, sắt |
+| 1 | Mất việc, quay xe đi đòi một hào | Vỉa hè; Xuân xìu rồi gắt, chỉ vào ông thầy đang ngồi chiếu | vừa mất việc / **quay xe** / trả 1 hào đây | tắt nhạc; sắt ở chữ "đi tìm", sau "quay xe" |
 | 2 | Còn chừng chín xu | Xuân xoè tay, chín đồng xu bật ra từng đồng | còn chừng 9 xu | xu |
 | 3 | Người đòi, người không trả | Hai người giằng một đồng xu | đòi / không trả | – |
 | 3 | Bị giải về bóp | Cổng sở cẩm, cảnh binh áp giải | cả hai vào bóp | uỵch |
