@@ -180,3 +180,19 @@
 - **Phương án:** (a) thêm, hiện sau lời; (b) không thêm.
 - **Chọn:** (a).
 - **Lý do:** R6.1, R6.5, R6.7; không bị hiểu là tình tiết truyện.
+
+## 27/12/2026 – Chia cảnh phần 2
+
+### 25. Luật sư và cảnh binh
+
+- **Vấn đề:** câu "Luật sư nghe xong chắc xin về" nói về người không có trong truyện; lúc bị giải về bóp bảng hình chưa có cảnh binh.
+- **Phương án:** luật sư: (a) chỉ đổi nét mặt, (b) vẽ một người xách cặp, mượn dáng `DOC_TO`, có chữ đỏ. Cảnh binh: (a) không vẽ, (b) mượn `MIN_DO`.
+- **Chọn:** (b), (b).
+- **Lý do:** hình cho thấy câu đùa (R6.5); không thêm kiểu nhân vật mới cho vài giây. Đốc tờ xuất hiện ở phần 5 với cùng dáng, chủ kênh xem khi duyệt.
+
+### 26. Chữ đỏ chỉ có trên hình (phần 2)
+
+- **Vấn đề:** thêm câu đùa bằng chữ: "chạy KPI", "gương mẫu đi đầu", "phòng: 1 sao", "tự khai thêm tội", "hàng đặt trước", "tuyển dụng tại bóp", "hẹn gặp lại quý khách".
+- **Phương án:** (a) thêm, hiện sau lời; (b) không thêm.
+- **Chọn:** (a).
+- **Lý do:** R6.1, R6.5, R6.7; không bị hiểu là tình tiết truyện.
