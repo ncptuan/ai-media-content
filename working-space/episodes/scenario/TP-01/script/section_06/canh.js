@@ -181,7 +181,7 @@ export function CANH({ luc, cau }) {
         dung(N.CU_HONG, o(580, 710), 1.08, t, [K(cau(14), 'buong', 'nham'), K(so, 'buong', 'lo_mo'), K(biet, 'gio_mot', 'gian')]);
         dung(N.BOI, o(1360, 1190), 1.02, t, [K(cau(14), 'buong', 'thuong'), K(boi, 'viet', 'lo_mo'), K(biet + .8, 'viet', 'do_nguoi')], { cam: () => R.to_giay(0, -240, 130, 150, [], { a: .05 }) });
         const n = Math.round(1872 * clamp((t - so) / 1.6));
-        bat(t, so, o(1660, 1190), o(360, 265), () => R.to_giay(0, 0, 340, 170, [o(String(n), n + ' câu')], { co: o(110, 88) }));
+        bat(t, so, o(1660, 1190), o(360, 210), () => R.to_giay(0, 0, 340, 170, [o(String(n), n + ' câu')], { co: o(110, 88) }));
         bat(t, biet, o(580, 960), o(165, 45), () => shape(rr(-390, -90, 780, 170, 80), { fill: '#FBF7EA', lw: 6 }));
       },
       chu(t, o) {

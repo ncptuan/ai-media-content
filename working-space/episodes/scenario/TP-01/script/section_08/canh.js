@@ -299,7 +299,7 @@ export function CANH({ luc, cau }) {
         dung(N.XUAN_DON_VUA, o(820, 920), 1.02, t, [K(cau(23), 'buong', 'thuong'), K(boiTinh, 'gio_hai_tay', 'me'), K(nghiDinh, 'buong', 'do_nguoi')]);
         dung(N.VAN_MINH, o(1180, 1250), .98, t, [K(cau(23), 'buong', 'thuong'), K(boiTinh, 'vay', 'me'), K(nghiDinh, 'buong', 'lo_mo')]);
         bat(t, boiTinh, o(1610, 740), o(430, 195), () => V.huy_chuong(0, 0, 3));
-        bat(t, nghiDinh, o(1610, 1150), o(700, 195), () => R.to_giay(0, 0, 300, 210, [], { a: .05 }));
+        bat(t, nghiDinh, o(1610, 1150), o(700, 170), () => R.to_giay(0, 0, 300, 210, [], { a: .05 }));
       },
       chu(t, o) {
         chu('tin: thưởng Bắc đẩu bội tinh', o(640, 540), o(100, 420), 72, t, thuong, G);

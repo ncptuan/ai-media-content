@@ -152,7 +152,7 @@ export function CANH({ luc, cau }) {
     { tu: vaoGiam, doc: [960, 1.15],
       ve(t, o) {
         V.phong_giam_nen();
-        V.song_sat(ss((t - vaoGiam) / .35));   // song ở sau lưng để không che mặt
+        const sap = ss((t - vaoGiam) / .35); V.song_sat(o(sap, sap && .8 + .2 * sap));   // khung dọc: sập từ thấp hơn, không quét qua chữ "Phần N/8"   // song ở sau lưng để không che mặt
         const x = o(760, 800); bong(x, 944, 220);
         ng(N.XUAN, x, 944, 1.08, t, [K(cau(8), 'buong', 'thuong'), K(nho, 'chong_nanh', 'lo_mo'), K(khoe, 'vay', 'dac_y')]);
         // vạch đếm số lần bị bắt: ba cụm năm vạch

@@ -270,7 +270,7 @@ export function CANH({ luc, cau }) {
       chu(t, o) {
         if (t > bau) chu('?', o(892, 297), o(650, 735), o(130, 96), t, bau, { giua: true });
         chu('ông bầu', o(892, 297), o(280, 461), o(66, 52), t, bau + .1, { giua: true });
-        chu('Chim', o(1210, 533), o(240, 431), o(76, 60), t, chim, { giua: true }); chu('Giao', o(1560, 792), o(240, 431), o(76, 60), t, giao, { giua: true });
+        chu('Chim', o(1210, 533), o(240, 376), o(76, 60), t, chim, { giua: true }); chu('Giao', o(1560, 792), o(240, 376), o(76, 60), t, giao, { giua: true });
       } },
     // 19. Bị bắt quả tang (không vẽ cô đầm, không vẽ cảnh nhìn)
     { doc: [990, 1.05], tu: cau(21),

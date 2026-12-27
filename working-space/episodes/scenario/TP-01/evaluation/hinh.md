@@ -1,5 +1,41 @@
 # TP-01 – Duyệt chia cảnh
 
+## Vòng 2: khung dọc cho TikTok (27/12/2026)
+
+Theo yêu cầu của chủ kênh: cảnh nào của cả 8 phần cũng phải có khung dọc trọn vẹn, chừa dải trên cùng cho "Phần N/8", khung ngang giữ nguyên nếu không cần sửa. **Chưa có giọng:** mọi giây là ước lượng.
+
+### Kết quả kiểm
+
+- 171/171 cảnh trong 8 `canh.js` có khai bố cục dọc (`doc:`).
+- `kiem` ngang và `kiem --doc --phan "Phần N/8"`, cả 8 phần, chạy lại sau khi sửa: 0 lỗi, 0 chỗ nên nhìn lại.
+- Đã xem bảng ảnh dọc cả 8 phần (2 giây một ảnh). Ngoài chỗ sửa dưới đây, dải "Phần N/8" thoáng ở các ảnh đã xem.
+- Bảng ảnh ngang đã xuất nhưng vòng này không xem lại. Mọi chỗ sửa đều chỉ đổi nhánh khung dọc.
+
+### Đã sửa (chỉ khung dọc)
+
+| Phần, giây | Lỗi | Sửa |
+|---|---|---|
+| 1, khoảng 77 | Đầu hai danh thủ trong bong bóng mơ che mất chữ "Chim", "Giao" | Đưa hai tên lên cao |
+| 2, khoảng 29 | Song sắt sập từ trên xuống, quét qua chữ "Phần 2/8" | Khung dọc cho sập từ thấp hơn |
+| 6, khoảng 51 | Thẻ đếm "… câu" đè đỉnh đầu thằng bồi | Đưa thẻ lên |
+| 8, khoảng 83 | Tờ nghị định chạm tóc Văn Minh | Đưa tờ giấy lên |
+
+### Nhân vật có đổi dáng giữa các phần không
+
+Trên ảnh dọc không thấy nhân vật có tên nào đổi tóc, màu da hay dáng ngoài ý muốn. Xuân đổi đồ theo `hinh/bang_hinh.md` (cả đoạn hồi ức ở phần 4 và 8). Chỗ dễ thấy lạ vẫn là phần 5 cuối (đồ quần vợt), phần 6 (Âu phục), phần 7 (đồ quần vợt).
+
+**Một chỗ ngược lại, hai vai cùng một dáng:** người áo tím đeo kính, có ria (`HOI_VIEN`, người của Hội Khai trí Tiến đức ở phần 8) còn được dùng làm người qua đường ở phần 6 (câu 7–8) và người đi đồn ở phần 7. Người xem có thể tưởng ông này có mặt từ trước. Chưa sửa vì phải đổi cả khung ngang, ngoài yêu cầu lần này.
+
+### Còn lại
+
+- **Chuyển cảnh ở khung dọc (lỗi công cụ, `tools/render/toon/trang.js`):** trong 0,3 giây chuyển cảnh, nền và đồ của cảnh mới tràn sang cảnh cũ (thấy ở phần 1 giây 23, phần 2 giây 29). Ngoài phạm vi bước này.
+- Phần 4: quạt trần vẽ nhạt nằm sau vài dòng chữ ("bố của Văn Minh", "Xuân hứa làm"). Vẫn đọc được.
+- Phần 5 giây 7: đuôi bong bóng nghĩ chạm tóc Xuân. Phần 8 giây 91: cuốn tự điển chạm nhẹ mũ Xuân. Không che mặt.
+- Cảnh ngắn hơn 2 giây và chỗ chỉ thoáng qua giữa hai ảnh có thể còn sót. `kiem` không bắt được chữ đè người.
+- Âm thanh chưa nghe được vì chưa có giọng.
+
+## Vòng 1 (trước khi mọi cảnh có khung dọc; phần nói về Shorts và khung dọc đã cũ)
+
 27/12/2026. Cả 8 phần. **Chưa có giọng:** mọi giây dưới đây và mọi mốc hình, tiếng là ước lượng, phải xem lại sau khi thu.
 
 ## Kết quả máy kiểm
