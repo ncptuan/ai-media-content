@@ -339,3 +339,12 @@
 - Vấn đề: câu 21 nói "đang có người đem đi kể" chuyện cũ của Xuân, nhưng không nói ai.
   Phương án: (a) vẽ người kể theo research c141; (b) vẽ một cái bóng có dấu hỏi.
   Chọn (b). Lý do: hình không được lộ trước điều lời còn đang treo.
+
+## 27/12/2026, chia cảnh phần 7 có khung dọc (chạy tự động)
+
+- Vấn đề: phần 7 chỉ có khung ngang.
+  Phương án: (a) chia cảnh lại từ đầu; (b) giữ cảnh đã có, thêm khung dọc và sửa chỗ sai.
+  Chọn (b). Lý do: cảnh cũ xem ảnh thấy dùng được.
+- Vấn đề: cảnh cuối ghi "đối thủ: 0", nhưng lời hiện tại còn nhà vô địch Xiêm ở bên kia lưới.
+  Phương án: (a) chỉ bỏ chữ đỏ; (b) thêm nhà vô địch Xiêm, Xuân mừng rồi giật mình, chữ đỏ "né được 2 kèo".
+  Chọn (b). Lý do: hình khớp lời và có chỗ cười "lời một đằng, mặt một nẻo" (R6.5).

@@ -1,10 +1,10 @@
 # TP-01, phần 7: lên hạng tài tử quần vợt – chia cảnh
 
-Khoảng 93 giây (ước lượng, chưa có giọng). 19 cảnh, mỗi câu một cảnh, câu 1 đến 19 đếm theo cách công cụ giọng tách câu. Phần này không có khúc Shorts nên chỉ có khung ngang. Chữ đỏ ở câu 2, 5, 19. Câu 8 và 9 (hai vua, bản đồ) vẽ nghiêm.
+Khoảng 93 giây (ước lượng, chưa có giọng). 19 cảnh, mỗi câu một cảnh (cả khung ngang và khung dọc "Phần 7/8"), câu 1 đến 19 đếm theo cách công cụ giọng tách câu. Chữ đỏ ở câu 2, 5, 19. Câu 8 và 9 (hai vua, bản đồ) vẽ nghiêm.
 
 | Câu | Lời rút gọn | Cảnh, nhân vật và nét mặt | Chữ trên hình (đen / **đỏ**) | Tiếng, nhạc |
 |---|---|---|---|---|
-| 1 | Văn Minh lo tiếng cho em gái | Nhà cụ Hồng; Xuân ôm banh, ngạc nhiên; Văn Minh buồn rồi chỉ Xuân; Tuyết | đám tang xong / tiếng của em gái! / thằng nhặt banh | nảy |
+| 1 | Văn Minh lo tiếng cho em gái | Nhà cụ Hồng; Xuân ôm banh, ngạc nhiên; Văn Minh buồn rồi chỉ Xuân; Tuyết | đám tang xong / Xuân Tóc Đỏ / tiếng của em gái! / thằng nhặt banh | nảy |
 | 2 | Nâng cấp chú rể | Mũi tên đi lên; Xuân sợ, giật mình rồi đắc ý | ~~đổi chú rể~~ / **chú rể 2.0** | chuông, tắt nhạc |
 | 3 | Ghi tên ở Tổng cục | Hai người đi vào; Văn Minh ghi giấy; Xuân cầm vợt; biển tên | TÀI TỬ XUÂN / ghi tên! | bút |
 | 4 | Báo chí chụp ảnh | Hai thợ ảnh loé đèn; Xuân chống nạnh; Văn Minh vẫy | HY VỌNG BẮC KỲ / ông bầu | bụp |
@@ -22,7 +22,7 @@ Khoảng 93 giây (ước lượng, chưa có giọng). 19 cảnh, mỗi câu m�
 | 16 | Hô vạn tuế, bị khám | Xuân lỉnh khỏi khung; anh Hải giơ tay; Min Đơ, Min Toa ập vào | “vạn tuế!” / khám túi! / truyền đơn chống Xiêm | reo, uỵch |
 | 17 | Dân tình đồn | Ba người bàn tán; thẻ vẽ áo sơ mi cụt tay | dân tình đồn… / tóm 2 tay quá khích / “đảng sơ mi cụt tay” | bụp, tắt nhạc |
 | 18 | Sáng thi đấu, vẫn ở sở mật thám | Hai quán quân nằm sàn gỗ, rệp bò; mật thám cầm giấy ngơ ngác | sáng thi đấu / sở mật thám / sàn gỗ đầy rệp / “mấy người này là ai?” | – |
-| 19 | Sân còn mỗi mình nó | Sân Rollandes Varreau; Xuân giơ vợt | sân còn 1 người / **đối thủ: 0** | chuông, tắt nhạc |
+| 19 | Sân còn mỗi mình nó, nhà vô địch Xiêm bên kia lưới | Sân Rollandes Varreau; Xuân giơ vợt mừng, nhà vô địch Xiêm hiện ra, Xuân giật mình | sân còn 1 mình / vô địch Xiêm / **né được 2 kèo** | chuông, nảy, tắt nhạc |
 
 ## Ghi chú
 
