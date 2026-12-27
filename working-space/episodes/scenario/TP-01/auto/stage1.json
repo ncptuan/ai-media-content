@@ -160,6 +160,10 @@
   "scenes-review": {
    "turns": 90,
    "secs": 473
+  },
+  "pack": {
+   "turns": 21,
+   "secs": 60
   }
  },
  "failed": {},

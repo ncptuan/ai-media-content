@@ -348,3 +348,15 @@
 - Vấn đề: cảnh cuối ghi "đối thủ: 0", nhưng lời hiện tại còn nhà vô địch Xiêm ở bên kia lưới.
   Phương án: (a) chỉ bỏ chữ đỏ; (b) thêm nhà vô địch Xiêm, Xuân mừng rồi giật mình, chữ đỏ "né được 2 kèo".
   Chọn (b). Lý do: hình khớp lời và có chỗ cười "lời một đằng, mặt một nẻo" (R6.5).
+
+## 27/12/2026, cập nhật gói đăng sang caption TikTok (chạy tự động)
+
+- Vấn đề: gói đăng cũ còn tiêu đề Shorts, luật 2.1.0 đã thay bằng caption TikTok từng phần.
+  Phương án: (a) thêm caption, giữ tiêu đề, mô tả, ảnh bìa đã làm; (b) viết lại cả gói.
+  Chọn (a). Lý do: ba thứ đó vẫn đúng luật và hình nhân vật của tập không đổi.
+- Vấn đề: thư mục `short/` cũ.
+  Phương án: (a) xoá; (b) để lại, ghi trong README.
+  Chọn (b). Lý do: chạy không giám sát thì không xoá; chủ kênh quyết.
+- Vấn đề: câu móc của phần 8.
+  Phương án: (a) nhắc lệnh phải thua; (b) chỉ nhắc trận đấu và việc thua đã nói ở đoạn mở.
+  Chọn (b). Lý do: không lộ đáp án của câu hỏi lớn.
