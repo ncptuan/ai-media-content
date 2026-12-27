@@ -128,3 +128,8 @@ def test_thu_muc_ban_thi_khong_chay(repo):
     (repo / "CLAUDE.md").write_text("đang sửa dở")
     ma, ra = chay(repo, "--tap", "TP-01"); assert ma != 0 and "chưa commit" in ra
     assert (repo / "CLAUDE.md").read_text() == "đang sửa dở"
+
+
+def test_redo_buoc_chua_co_ket_qua_van_chay_ten_sai_thi_bao(repo):
+    ma, ra = chay(repo, "--tap", "TP-01", "--redo", "scenes-08,pack", "--stop-after", "research"); assert ma == 0, ra
+    ma, ra = chay(repo, "--tap", "TP-01", "--redo", "scene-08"); assert ma != 0 and "không có bước scene-08" in ra

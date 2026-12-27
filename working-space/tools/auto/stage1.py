@@ -107,6 +107,9 @@ class Runner:
         return done[key]
 
 
+STEP_KEY = r"(research|research-review|outline|outline-review|write|listen|honesty|apply|fresh|gate|gate-fresh|visual-base|scenes|scenes-review|pack)(-\d+)?"
+
+
 class Episode(Runner):
     def __init__(self, root: Path, repo: Repo, run, found: dict, dry: bool, accept: bool, stop_after: str, redo: list[str]):
         ident = found["id"]
@@ -125,8 +128,9 @@ class Episode(Runner):
             if name == "gate":
                 keys = [k for k in [*self.state["done"], *self.state["failed"]] if re.match(r"(listen|honesty|apply|fresh|gate)-", k)]
                 self.state["gate"] = None
-            if not keys:
-                raise SystemExit(f"redo: {name} chưa chạy lần nào. Đã có: {', '.join(self.state['done']) or 'chưa có gì'}")
+            if not keys and not re.fullmatch(STEP_KEY, name):
+                raise SystemExit(f"redo: không có bước {name}. Đã có: {', '.join(self.state['done']) or 'chưa có gì'}")
+            # bước đúng tên mà chưa có kết quả thì sẽ tự chạy: bấm Re-run sau khi hỏng giữa chừng vẫn đi tiếp được
             for k in keys:
                 self.state["done"].pop(k, None)
                 self.state["failed"].pop(k, None)
