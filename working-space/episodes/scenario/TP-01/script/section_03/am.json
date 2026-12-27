@@ -1,0 +1,13 @@
+{
+  "tat_nhac": [[2, "để dì"], [3, "không cầm"], [5, "nhìn mà"], [6, "cầm chổi"], [9, "như con"], [10, "nhưng"], [11, "nói"], [13, "mọc sừng"], [15, "ông này"], [17, "lát"], [19, "vạn tuế"]],
+  "tieng": [
+    [1, "Âu Hoá", "chuong", 0.4], [1, "bà Phó", "bup", 0.4], [2, "sân quần", "bup", 0.5],
+    [3, "bằng nào", "nay", 0.45], [4, "không đọc", "bup", 0.35],
+    [5, "chữ A", "nay", 0.4], [5, "chữ U", "nay", 0.4], [5, "hoa mắt", "giay", 0.4],
+    [6, "cầm chổi", "giay", 0.45], [7, "Lời hứa", "bup", 0.35], [7, "Ngây thơ", "bup", 0.4], [8, "bộ", "but", 0.35],
+    [9, "con vẹt", "bup", 0.5], [10, "vợ mình", "uych", 0.45], [11, "người khác", "but", 0.35],
+    [13, "mọc sừng", "uych", 0.35], [14, "một chục", "giay", 0.4], [15, "thông báo", "chuong", 0.4],
+    [16, "đưa trước", "xu", 0.45], [17, "ghi sổ", "but", 0.35], [18, "Âu phục", "chuong", 0.45],
+    [19, "vạn tuế", "reo", 0.35]
+  ]
+}

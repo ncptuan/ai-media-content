@@ -196,3 +196,26 @@
 - **Phương án:** (a) thêm, hiện sau lời; (b) không thêm.
 - **Chọn:** (a).
 - **Lý do:** R6.1, R6.5, R6.7; không bị hiểu là tình tiết truyện.
+
+## 27/12/2026 – Chia cảnh phần 3
+
+### 27. Người đóng biển, con vẹt, miếng gỗ
+
+- **Vấn đề:** phần này cần vài hình chưa có trong bảng hình.
+- **Phương án:** (a) thêm kiểu và đồ vào `hinh/`; (b) mượn `DAN` làm người đóng biển, vẽ vẹt, miếng gỗ tam giác, sân quần thu nhỏ ngay trong `canh.js`.
+- **Chọn:** (b).
+- **Lý do:** chỉ dùng ở phần 3; không đụng hình chung.
+
+### 28. "Mọc sừng" trên hình
+
+- **Vấn đề:** diễn chuyện ông phán thế nào cho kín đáo.
+- **Phương án:** (a) vẽ sừng; (b) chỉ nét mặt và câu trích kèm nghĩa.
+- **Chọn:** (b).
+- **Lý do:** R7 (chuyện tình dục lướt kín đáo), dặn chung trong `outline.md`.
+
+### 29. Chữ đỏ chỉ có trên hình (phần 3)
+
+- **Vấn đề:** thêm câu đùa bằng chữ: "tỉ giá: 1 Xuân = 1 sân", "khung vẫn chờ", "mũi nhọn: bụi", "bản sao: đã cài tiếng", "khách tự chọn lời", "quảng cáo trả phí", "phán: thiếu 5đ", "thị trường tiềm năng".
+- **Phương án:** (a) thêm, hiện sau lời; (b) không thêm.
+- **Chọn:** (a).
+- **Lý do:** R6.1, R6.5, R6.7. Chủ kênh xem khi duyệt, chỗ nào không ăn thì bỏ.
