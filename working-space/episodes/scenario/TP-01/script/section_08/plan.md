@@ -1,6 +1,6 @@
 # TP-01, phần 8: hạng cuối, vĩ nhân – chia cảnh
 
-Khoảng 125 giây (ước lượng, chưa có giọng). 29 cảnh. Câu 1 đến 35 đếm theo cách công cụ giọng tách câu. Câu 3 đến 18 là khúc Shorts "Được lệnh phải thua"; câu 3 đến 21 có bố cục dọc (chừa cả tiếng hô). Chữ đỏ chỉ ở câu 21, 27, 29. Vua Xiêm, lệnh của chính phủ và chuyện chiến tranh vẽ nghiêm.
+Khoảng 125 giây (ước lượng, chưa có giọng). 29 cảnh. Câu 1 đến 35 đếm theo cách công cụ giọng tách câu. Cảnh nào cũng có cả khung ngang và khung dọc "Phần 8/8". Chữ đỏ chỉ ở câu 21, 27, 29. Vua Xiêm, lệnh của chính phủ và chuyện chiến tranh vẽ nghiêm.
 
 | Câu | Lời rút gọn | Cảnh, nhân vật và nét mặt | Chữ trên hình (đen / **đỏ**) | Tiếng, nhạc |
 |---|---|---|---|---|
@@ -38,5 +38,5 @@ Khoảng 125 giây (ước lượng, chưa có giọng). 29 cảnh. Câu 1 đế
 
 - Thêm vào `hinh/`: kiểu `QUAN_TA` (quan ta trong câu 6). Hàng rào, chim câu, tấm vé vẽ ngay trong `canh.js`.
 - Cuộn "bản đồ" không vẽ lãnh thổ (R10.7). Huy chương chỉ là tin báo, tờ nghị định để trống.
-- Mũ trắng đội lui nên còn thấy tóc đỏ; đám đông hạ 70 px nên còn thấy xe hơi. Khung dọc: ở đầu khúc Shorts, vợt của Xuân che một phần bảng tỉ số.
+- Mũ trắng đội lui nên còn thấy tóc đỏ; đám đông hạ 70 px nên còn thấy xe hơi. Khung dọc: chữ nằm dưới "Phần 8/8" và trên vùng TikTok che; giấy, huy chương, tự điển đặt cao hơn đầu người.
 - `shorts.json`: khúc "Được lệnh phải thua" dừng ở câu 18, trong khi "vi_sao" ghi kết bằng tiếng hô (câu 19–20). Chưa sửa file đó.
