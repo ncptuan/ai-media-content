@@ -1,6 +1,6 @@
 | dòng.câu | loại | mã | ghi chú |
 |---|---|---|---|
-| 1.1 | theo truyện | c057 |  |
+| 1.1 | theo truyện | c057, c046 |  |
 | 2.1 | theo truyện | c046, c057 |  |
 | 3.1 | theo truyện | c058 | khách sạn của ông chủ từng thuê Xuân thổi loa |
 | 4.1 | theo truyện | c061 |  |
@@ -20,3 +20,4 @@
 | 16.1 | theo truyện | c128 |  |
 | 17.1 | theo truyện | c070 |  |
 | 17.2 | theo truyện + đùa thêm | c035 | đùa: đặt chức giám đốc cạnh việc phủi bụi |
+| 17.3 | theo truyện | c141 | câu treo: lai lịch đang bị đem kể |

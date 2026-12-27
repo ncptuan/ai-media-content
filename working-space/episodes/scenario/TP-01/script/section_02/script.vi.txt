@@ -1,4 +1,4 @@
-Narrator: [wry] Mất việc xong, Xuân quay xe, đi tìm ông thầy, đòi lại một hào tiền bói. [beat]
+Narrator: [wry] Vừa mất chân nhặt banh, Xuân Tóc Đỏ quay xe, đi tìm ông thầy số, đòi lại một hào tiền bói. [beat]
 Narrator: [tense] Trong người nó lúc này, mình tính ra còn chừng chín xu. [beat]
 Narrator: [clear] Người đòi, người không trả, giằng co một hồi là cả hai bị giải về bóp cảnh sát.
 Narrator: [smiling] Cái bóp này được giao chỉ tiêu: mỗi năm phải phạt dân đủ năm nghìn đồng. [beat]
@@ -11,4 +11,4 @@ Narrator: [clear] Ông quản được ông thầy khen tướng, liền xử Xu
 Narrator: [steady] Mình tính ra, số đó đâu chừng hai mươi lần tiền trong người nó. Phải gom hai mươi anh Xuân mới chuộc nổi một anh Xuân. [beat]
 Narrator: [curious] Thì bà Phó Đoan bước vào: giàu, đã mất chồng, ví thật to, ô thật bé, tay ôm con chó nhỏ.
 Narrator: [relieved] Bà nộp đủ tiền phạt, nhận nó là người nhà, rồi bảo: anh có việc làm rồi. [beat]
-Narrator: [smiling] Ông quản tiễn ra tận cổng, dặn theo: lần sau xin quý khách chiếu cố. [beat]
+Narrator: [smiling] Ông quản tiễn ra tận cổng, dặn theo: lần sau xin quý khách chiếu cố. Còn cái việc bà Phó vừa hứa là việc gì thì chưa ai hay. [beat]

@@ -1,6 +1,6 @@
 | dòng.câu | loại | mã | ghi chú |
 |---|---|---|---|
-| 1.1 | theo truyện | c140 |  |
+| 1.1 | theo truyện | c140, c034, c035 |  |
 | 2.1 | theo truyện | c043 |  |
 | 2.2 | theo truyện | c044 |  |
 | 3.1 | theo truyện | c048 |  |

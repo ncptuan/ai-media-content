@@ -18,4 +18,4 @@
 | 12.1 | theo truyện | c108, c090 |  |
 | 13.1 | theo truyện | c109 |  |
 | 14.1 | theo truyện | c110 |  |
-| 15.1 | theo truyện + đùa thêm | c106, c110 | đùa: trả lời câu hỏi nhỏ |
+| 15.1 | theo truyện + đùa thêm | c106, c110, c112 | đùa: trả lời câu hỏi nhỏ |

@@ -285,3 +285,12 @@
 - Vấn đề: tiêu đề khúc Shorts trận đấu.
   Phương án: (a) nhắc lệnh phải thua; (b) nhắc chữ "mi".
   Chọn (b). Lý do: không lộ đáp án của câu hỏi lớn ngay ở tiêu đề.
+
+## 27/12/2026, sửa câu mở và câu cuối từng phần theo chủ kênh (R12.6, chạy tự động)
+
+- Vấn đề: làm câu cuối để lại việc chưa xong ở phần 1, 2, 3, 5, 6, 7.
+  Phương án: (a) thay câu cũ; (b) giữ câu cũ, nối thêm một ý có trong research.
+  Chọn (b). Lý do: giữ được chỗ cười cũ và không mất mốc hình.
+- Vấn đề: câu cuối phần 4 ("bị doạ mất việc thì nó hứa làm").
+  Phương án: (a) giữ nguyên; (b) viết thêm.
+  Chọn (a). Lý do: lời hứa chưa thực hiện đã là việc chưa xong.

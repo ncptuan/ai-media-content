@@ -96,54 +96,9 @@
    "turns": 53,
    "secs": 169
   },
-  "scenes-01": {
-   "turns": 39,
-   "secs": 207,
-   "loi": "50cf57b54f"
-  },
-  "scenes-02": {
-   "turns": 39,
-   "secs": 230,
-   "loi": "32c0de1731"
-  },
-  "scenes-03": {
-   "turns": 44,
-   "secs": 206,
-   "loi": "a4dcc0e6c2"
-  },
-  "scenes-04": {
-   "turns": 45,
-   "secs": 246,
-   "loi": "ab6d38c907"
-  },
-  "scenes-05": {
-   "turns": 57,
-   "secs": 323,
-   "loi": "7afbb475ca"
-  },
-  "scenes-06": {
-   "turns": 45,
-   "secs": 267,
-   "loi": "8de02940ad"
-  },
-  "scenes-07": {
-   "turns": 45,
-   "secs": 269,
-   "loi": "c9df7e62fd"
-  },
-  "scenes-08": {
-   "turns": 35,
-   "secs": 110,
-   "loi": "0e127f7d47"
-  },
-  "scenes-review": {
-   "turns": 101,
-   "secs": 362
-  },
-  "pack": {
-   "turns": 37,
-   "secs": 72,
-   "loi": "f2099d8a55"
+  "apply-4": {
+   "turns": 28,
+   "secs": 157
   }
  },
  "failed": {},
@@ -153,5 +108,6 @@
   "cung": 1,
   "vong": 2,
   "kich_ban": "1187a8bd"
- }
+ },
+ "notes": {}
 }

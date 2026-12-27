@@ -1,6 +1,6 @@
 | dòng.câu | loại | mã | ghi chú |
 |---|---|---|---|
-| 1.1 | theo truyện | c034, c007 |  |
+| 1.1 | theo truyện | c028, c034, c007 |  |
 | 2.1 | theo truyện | c034 |  |
 | 3.1 | theo truyện | c007 |  |
 | 4.1 | theo truyện | c031 |  |
@@ -19,3 +19,4 @@
 | 14.2 | chuyển |  |  |
 | 15.1 | theo truyện | c039 |  |
 | 16.1 | theo truyện | c039 |  |
+| 16.2 | theo truyện | c038, c082 | câu treo: nợ năm đồng |

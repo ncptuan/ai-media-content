@@ -1,6 +1,6 @@
 | dòng.câu | loại | mã | ghi chú |
 |---|---|---|---|
-| 1.1 | theo truyện | c024 |  |
+| 1.1 | theo truyện | c016, c024 |  |
 | 2.1 | theo truyện | c012 | số suy ra, lời kể nói dè: mình tính ra |
 | 3.1 | theo truyện | c023, c024 |  |
 | 4.1 | theo truyện | c019 |  |
@@ -19,3 +19,4 @@
 | 12.1 | theo truyện | c006, c028 |  |
 | 13.1 | theo truyện | c028 |  |
 | 14.1 | theo truyện | c029 |  |
+| 14.2 | chuyển | c028 | câu treo: việc chưa được nói tên |

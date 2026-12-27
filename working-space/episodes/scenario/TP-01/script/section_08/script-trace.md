@@ -1,6 +1,6 @@
 | dòng.câu | loại | mã | ghi chú |
 |---|---|---|---|
-| 1.1 | theo truyện | c091 |  |
+| 1.1 | theo truyện | c091, c110 |  |
 | 2.1 | theo truyện | c092, c012 | số suy ra, lời kể nói dè: mình tính ra |
 | 3.1 | theo truyện | c112 |  |
 | 3.2 | theo truyện | c113 |  |

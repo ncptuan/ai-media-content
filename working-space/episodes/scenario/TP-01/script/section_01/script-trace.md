@@ -22,4 +22,4 @@
 | 12.1 | theo truyện | c015 |  |
 | 13.1 | theo truyện | c016 |  |
 | 13.2 | theo truyện | c016 |  |
-| 14.1 | theo truyện + đùa thêm | c016, c009 | đùa: số đẹp đến chậm |
+| 14.1 | theo truyện + đùa thêm | c016, c009, c012, c013 | đùa: số đẹp đến chậm |
