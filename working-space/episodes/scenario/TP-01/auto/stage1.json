@@ -17,6 +17,10 @@
   "outline-review": {
    "turns": 28,
    "secs": 168
+  },
+  "write": {
+   "turns": 51,
+   "secs": 325
   }
  },
  "failed": {},

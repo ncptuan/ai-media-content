@@ -85,3 +85,20 @@
 - **Phương án:** (a) dừng, chỉ dùng research đang có; (b) đọc cùng địa chỉ đó bằng công cụ đọc web.
 - **Chọn:** (b). Không chạy lại lệnh bị từ chối.
 - **Lý do:** đúng nguồn research đã dùng, chỉ đọc. Nếu chủ kênh không muốn tải file này thì xem lại c138 đến c141.
+
+## 27/12/2026 – Viết kịch bản
+
+### 13. Bản viết đầu dài quá trần
+
+- **Vấn đề:** viết đủ gần hết chi tiết của dàn ý thì được 3.395 tiếng, trần là 2.700 (R12.1).
+- **Phương án:** (a) để dài và ghi lý do; (b) chỉ cắt ở phần 5 và 7 như dàn ý dặn; (c) cắt ở mọi phần.
+- **Chọn:** (c), còn 2.700 tiếng.
+- **Lý do:** chỉ cắt phần 5 và 7 thì không đủ 700 tiếng mà truyện vẫn hiểu được.
+- **Chi tiết dàn ý không còn trong phần của nó:** phần 1: c005, c014. Phần 2: c011, c017, c018, c020, c022. Phần 3: c032. Phần 4: c042, c055, c056. Phần 6: c094, c096. Phần 7: c084, c086, c087. Phần 8: c111, c125, c128 (c128 đã kể ở phần 5).
+- **Hệ quả:** công cụ ước khoảng 12 phút, sát trần 8 đến 12 phút. Cắt c042 cũng bớt một câu nói về việc mong cụ tổ chết.
+
+### 14. Tên nước ngoài và tên khó đọc
+
+- **Phương án:** (a) giữ tên gốc và thêm vào `pronounce.json`; (b) viết theo cách đọc ngay trong lời; (c) bỏ tên.
+- **Chọn:** (b) cho "Vích-to Ban" và "Sác-lô"; (c) cho ông thợ may Typn (gọi là "ông thợ may"), sân Rollandes Varreau.
+- **Lý do:** bớt tên mới cho người nghe. Các tên viết theo cách đọc chưa thử giọng máy.

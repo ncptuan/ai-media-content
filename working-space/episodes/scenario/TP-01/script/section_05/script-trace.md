@@ -1,0 +1,22 @@
+| dòng.câu | loại | mã | ghi chú |
+|---|---|---|---|
+| 1.1 | theo truyện | c057 |  |
+| 2.1 | theo truyện | c004, c046, c057 |  |
+| 3.1 | theo truyện | c058 |  |
+| 3.2 | theo truyện | c058 |  |
+| 4.1 | theo truyện | c061 |  |
+| 5.1 | theo truyện + đùa thêm | c061 | đùa: dẫn vào |
+| 5.2 | theo truyện | c061 |  |
+| 6.1 | theo truyện | c061 |  |
+| 7.1 | theo truyện | c062 |  |
+| 8.1 | theo truyện | c062 |  |
+| 9.1 | theo truyện | c040 |  |
+| 10.1 | theo truyện | c063 |  |
+| 10.2 | theo truyện | c063 |  |
+| 11.1 | theo truyện | c065 |  |
+| 12.1 | theo truyện | c066 |  |
+| 13.1 | theo truyện | c077 |  |
+| 14.1 | theo truyện | c136, c068 |  |
+| 15.1 | theo truyện | c068 |  |
+| 16.1 | theo truyện | c128 |  |
+| 17.1 | theo truyện | c070 |  |
