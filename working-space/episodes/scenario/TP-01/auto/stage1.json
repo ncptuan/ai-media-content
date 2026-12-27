@@ -144,7 +144,8 @@
   },
   "scenes-06": {
    "turns": 43,
-   "secs": 269
+   "secs": 269,
+   "loi": "d0093ad4f9"
   }
  },
  "failed": {},
