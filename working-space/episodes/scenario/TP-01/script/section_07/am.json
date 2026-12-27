@@ -1,0 +1,9 @@
+{
+  "tat_nhac": [[2, "nâng cấp"], [5, "mà lại"], [8, "Trong truyện"], [9, "Mà chính phủ"], [11, "kiểu gì"], [15, "như trả"], [17, "đảng"], [19, "khỏi đánh"]],
+  "tieng": [
+    [1, "nhặt banh", "nay", 0.35], [2, "nâng cấp", "chuong", 0.35], [3, "ghi tên", "but", 0.35], [4, "Báo chí", "bup", 0.4],
+    [6, "vỗ vai", "uych", 0.3], [10, "truyền đơn", "giay", 0.35], [11, "cứ bắt", "bup", 0.35],
+    [13, "giống hệt", "nay", 0.35], [15, "bị bỏ", "giay", 0.35], [15, "nhét sang", "giay", 0.35], [16, "hô vạn", "reo", 0.3], [16, "ập tới", "uych", 0.4],
+    [17, "đảng", "bup", 0.4], [19, "mỗi mình", "chuong", 0.35]
+  ]
+}

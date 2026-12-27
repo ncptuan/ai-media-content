@@ -237,3 +237,15 @@
 - Vấn đề: chữ đỏ ở câu "mới hôm nào định nhổ vào mặt, nay cảm động".
   Phương án: (a) "quay xe cực gắt"; (b) không thêm chữ đỏ.
   Chọn (a). Lý do: `script-trace.md` ghi câu này có đùa thêm; câu đùa nhắm vào thái độ người sống, không chạm tới cái chết.
+
+## 27/12/2026, chia cảnh phần 7 (chạy tự động)
+
+- Vấn đề: hai ông vua và "bản đồ" đòi đất.
+  Phương án: (a) hai vua đứng trang nghiêm, bản đồ chỉ là cuộn giấy có dấu hỏi; (b) không vẽ vua, chỉ để chữ.
+  Chọn (a). Lý do: người xem thấy ai là ai mà không đùa về vua (R1.7), không vẽ lãnh thổ (R10.7).
+- Vấn đề: chữ đỏ chỉ có trên hình.
+  Phương án: (a) thêm "chú rể 2.0", "sếp cũ, vai mới", "đối thủ: 0" ở câu 2, 5, 19, hiện sau lời; (b) không thêm.
+  Chọn (a). Lý do: đúng ba câu `script-trace.md` ghi có đùa thêm (R6.1, R6.7).
+- Vấn đề: từ câu 13 đến 15, mũ trắng che gần hết tóc đỏ của Xuân.
+  Phương án: (a) giữ `XUAN_DON_VUA` theo bảng hình; (b) bỏ mũ Xuân cho dễ nhận.
+  Chọn (a). Lý do: lời nói cả ba mặc giống hệt nhau, và không đổi dáng nhân vật đã có. Chủ kênh xem khi duyệt.
