@@ -65,7 +65,8 @@ step_lemo() {
     lemo_git clone --quiet --no-checkout --depth 1 --filter=blob:none "$LEMO_REPO" "$LEMO_HOME"
     lemo_git -C "$LEMO_HOME" fetch --quiet --depth 1 origin "$LEMO_SHA"
     # Bỏ phần demo và ảnh lớn, như script cài của chính dự án này (cùng danh sách mẫu loại trừ).
-    git -C "$LEMO_HOME" sparse-checkout set --no-cone '/*' '!/styles/*/demo/' '!/styleboard/' '!/docs/readme/' '!/docs/cover.jpg' '!/styles/*/poster.jpg'
+    # Riêng nét vẽ của scifi-toon nằm trong demo/ mà render/toon dùng trực tiếp, nên giữ lại các file .js của nó.
+    git -C "$LEMO_HOME" sparse-checkout set --no-cone '/*' '!/styles/*/demo/' '!/styleboard/' '!/docs/readme/' '!/docs/cover.jpg' '!/styles/*/poster.jpg' '/styles/scifi-toon/demo/*.js'
     # clone dùng --filter=blob:none nên checkout còn tải file lúc này: cũng cần token với repo riêng tư
     lemo_git -C "$LEMO_HOME" checkout --quiet --detach FETCH_HEAD
     [ "$(git -C "$LEMO_HOME" rev-parse HEAD)" = "$LEMO_SHA" ] || die "Sau khi checkout, commit không khớp bản ghim."
@@ -124,6 +125,10 @@ step_check() {
     if command -v "$c" >/dev/null; then printf '%-8s %s\n' "$c" "$("$c" --version 2>&1 | head -1 | cut -c1-70)"; else warn "$c: chưa có"; [ "$c" = rclone ] || FAILED=1; fi
   done
   [ -d "$LEMO_HOME/.git" ] && printf 'lemo     %s\n' "$(git -C "$LEMO_HOME" rev-parse --short HEAD)  (ghim: $(echo "$LEMO_SHA" | cut -c1-7))"
+  # mọi file thư viện mà công cụ vẽ gọi tới phải có mặt
+  for f in $(grep -rhoE "/(core|styles)/[A-Za-z0-9_./-]+\.js" "$HERE/../render/toon" --include='*.js' --include='*.html' | sort -u); do
+    [ -f "$LEMO_HOME$f" ] || { warn "thư viện vẽ thiếu $f"; FAILED=1; }
+  done
   [ "$(git -C "$LEMO_HOME" rev-parse HEAD 2>/dev/null)" = "$LEMO_SHA" ] || { warn "lemo-opuscar không ở đúng commit ghim"; FAILED=1; }
   "$LEMO_HOME/.venv/bin/python" -c 'import numpy, scipy, soundfile, PIL; print("py-mix   numpy", numpy.__version__, "scipy", scipy.__version__, "soundfile", soundfile.__version__)' || FAILED=1
   if [ "$OS" = Linux ]; then

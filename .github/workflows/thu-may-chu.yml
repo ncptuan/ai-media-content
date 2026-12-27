@@ -31,8 +31,10 @@ jobs:
       - name: Lệnh của các skill có chạy được trong Claude Code không (API giả, không tốn hạn mức)
         run: python3 -B working-space/tools/auto/probe_shell.py
       - name: Test
+        if: ${{ !cancelled() }}   # một bước hỏng thì vẫn chạy tiếp, để một lần chạy thấy hết lỗi
         run: uv run --no-project --with pytest,pyyaml,numpy,scipy,soundfile python -m pytest -q tests
       - name: Chạy khô giai đoạn 1
+        if: ${{ !cancelled() }}   # một bước hỏng thì vẫn chạy tiếp, để một lần chạy thấy hết lỗi
         run: python3 -B working-space/tools/auto/stage1.py --dry-run --no-remote --tap TP-02
       - name: Chạy giai đoạn 2 với giọng và video thật
         run: |
