@@ -163,7 +163,8 @@
   },
   "pack": {
    "turns": 21,
-   "secs": 60
+   "secs": 60,
+   "loi": "8f8a082552"
   }
  },
  "failed": {},
@@ -174,8 +175,5 @@
   "vong": 4,
   "chu_kenh": true,
   "kich_ban": "8f8a0825"
- },
- "notes": {
-  "hinh": "File đã có. Chủ kênh yêu cầu đúng những điều sau, chỉ sửa đúng chỗ đó, còn lại giữ nguyên:\nMọi cảnh của cả 8 phần phải có khung dọc trọn vẹn để làm bản TikTok.\nChừa dải trên cùng cho chữ \"Phần N/8\". Khung ngang giữ nguyên nếu không cần sửa."
  }
 }
