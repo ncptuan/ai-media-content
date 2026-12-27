@@ -164,3 +164,19 @@
 - **Phương án:** (a) vẽ kín đáo; (b) không vẽ.
 - **Chọn:** (b).
 - **Lý do:** dàn ý yêu cầu kể kín và không đùa (R7).
+
+## 27/12/2026 – Chia cảnh phần 1
+
+### 23. Nhà bác họ, trận mở đầu, lần bị bắt quả tang
+
+- **Vấn đề:** ba chỗ bảng hình chưa đủ rõ để vẽ.
+- **Phương án:** nhà bác họ: (a) dùng `nha_cu_hong`, (b) vẽ gian nhà thường trong `canh.js`. Trận mở: (a) `XUAN_DON_VUA` như phần 8, (b) `XUAN_VOT` để thấy rõ tóc đỏ. Bắt quả tang: (a) sân trống, (b) thêm buồng thay đồ đóng rèm.
+- **Chọn:** (b), (a), (b).
+- **Lý do:** không lẫn nhà bác với nhà cụ Hồng; một trận đấu giữ một bộ đồ (R4.1), dù mũ che bớt tóc đỏ, chủ kênh xem khi duyệt; rèm đóng nên không vẽ người bên trong (R7).
+
+### 24. Chữ đỏ chỉ có trên hình
+
+- **Vấn đề:** thêm câu đùa bằng chữ: "số đẹp bản dùng thử", "phạm vi hiện tại: sân banh", "đang giao… / đã nhận hàng".
+- **Phương án:** (a) thêm, hiện sau lời; (b) không thêm.
+- **Chọn:** (a).
+- **Lý do:** R6.1, R6.5, R6.7; không bị hiểu là tình tiết truyện.
