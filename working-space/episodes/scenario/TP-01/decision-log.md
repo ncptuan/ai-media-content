@@ -14,3 +14,12 @@
 - **Vấn đề:** đoạn nổi tiếng nhất của truyện giễu một đám tang, mà R7 cấm đùa trên chết chóc.
 - **Phương án:** (a) bỏ; (b) kể thẳng thái độ người sống, không thêm câu đùa nào về cái chết; (c) đùa thoải mái như truyện.
 - **Đề xuất:** (b). Chủ kênh xem khi duyệt.
+
+## 27/12/2026 – Kiểm research
+
+### 3. Chuyện mong cụ tổ chết (mở rộng mục 2), để dàn ý chốt
+
+- **Vấn đề:** ngoài đám tang, nhiều đoạn khác (c041, c042, c049, c050, c094, c095, c137) cũng lấy tiếng cười từ việc con cháu mong cụ tổ chết. R7 cấm đùa trên chết chóc.
+- **Phương án:** (a) bỏ; (b) kể thẳng việc người sống làm, không thêm câu đùa về cái chết; (c) đùa thoải mái như truyện.
+- **Đề xuất:** (b), giống mục 2. Chủ kênh xem khi duyệt.
+- **Lý do:** bỏ thì không hiểu vì sao một câu nói của Xuân lại thành tiền; thêm đùa thì trái R7.
