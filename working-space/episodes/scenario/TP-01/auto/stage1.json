@@ -59,6 +59,12 @@
    "dat": true,
    "gay": 0,
    "cung": 3
+  },
+  "fresh-0": {
+   "gay": 1,
+   "cung": 9,
+   "turns": 15,
+   "secs": 68
   }
  },
  "failed": {},
