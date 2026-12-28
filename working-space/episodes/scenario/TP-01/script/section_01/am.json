@@ -1,0 +1,12 @@
+{
+  "tat_nhac": [[3, "sự đại bại"], [8, "Bậc"], [9, "Xuân"], [10, "Rồi"], [11, "Từ"], [17, "trọn gói"], [19, "nhặt banh"], [23, "thất nghiệp"]],
+  "tieng": [
+    [1, "thua", "nay", 0.5], [2, "la ó", "reo", 0.35], [3, "sự đại bại", "reo", 0.5], [4, "vĩ nhân", "uych", 0.55],
+    [5, "vĩ nhân", "bup", 0.5], [6, "Số Đỏ", "uych", 0.45], [7, "leo rank", "chuong", 0.45],
+    [13, "cái loa", "but", 0.35], [13, "cái rạp", "but", 0.35], [14, "nhặt banh", "nay", 0.4],
+    [15, "còn một", "xu", 0.45], [16, "cái trán", "but", 0.3], [17, "trọn gói", "bup", 0.5],
+    [18, "tiếng tăm", "giay", 0.45], [19, "nhặt banh", "nay", 0.45], [20, "Chim", "bup", 0.4],
+    [21, "bắt quả tang", "uych", 0.4], [22, "Ăn tát", "bup", 0.55], [22, "mất luôn", "giay", 0.35],
+    [23, "thất nghiệp", "uych", 0.45], [23, "tiền bói", "xu", 0.4]
+  ]
+}

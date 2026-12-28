@@ -1,0 +1,179 @@
+{
+ "id": "TP-01",
+ "dry_run": false,
+ "done": {
+  "research": {
+   "turns": 42,
+   "secs": 264
+  },
+  "research-review": {
+   "turns": 30,
+   "secs": 182
+  },
+  "outline": {
+   "turns": 15,
+   "secs": 113
+  },
+  "outline-review": {
+   "turns": 28,
+   "secs": 168
+  },
+  "write": {
+   "turns": 51,
+   "secs": 325
+  },
+  "listen-0": {
+   "gay": 0,
+   "cung": 17,
+   "turns": 15,
+   "secs": 63
+  },
+  "honesty-0": {
+   "gay": 3,
+   "cung": 6,
+   "turns": 8,
+   "secs": 17
+  },
+  "gate-0": {
+   "dat": false,
+   "gay": 3,
+   "cung": 23
+  },
+  "apply-1": {
+   "turns": 38,
+   "secs": 119
+  },
+  "listen-1": {
+   "gay": 0,
+   "cung": 0,
+   "turns": 10,
+   "secs": 34
+  },
+  "honesty-1": {
+   "gay": 0,
+   "cung": 3,
+   "turns": 36,
+   "secs": 123
+  },
+  "gate-1": {
+   "dat": true,
+   "gay": 0,
+   "cung": 3
+  },
+  "fresh-0": {
+   "gay": 1,
+   "cung": 9,
+   "turns": 15,
+   "secs": 68
+  },
+  "gate-fresh-0": {
+   "dat": false,
+   "gay": 1,
+   "cung": 12
+  },
+  "apply-2": {
+   "turns": 28,
+   "secs": 105
+  },
+  "listen-2": {
+   "gay": 0,
+   "cung": 1,
+   "turns": 10,
+   "secs": 33
+  },
+  "honesty-2": {
+   "gay": 0,
+   "cung": 0,
+   "turns": 28,
+   "secs": 104
+  },
+  "gate-2": {
+   "dat": true,
+   "gay": 0,
+   "cung": 1
+  },
+  "visual-base": {
+   "turns": 53,
+   "secs": 169
+  },
+  "apply-4": {
+   "turns": 28,
+   "secs": 157
+  },
+  "listen-4": {
+   "gay": 0,
+   "cung": 1,
+   "turns": 17,
+   "secs": 45
+  },
+  "honesty-4": {
+   "gay": 0,
+   "cung": 1,
+   "turns": 25,
+   "secs": 104
+  },
+  "gate-4": {
+   "dat": true,
+   "gay": 0,
+   "cung": 2
+  },
+  "scenes-01": {
+   "turns": 43,
+   "secs": 275,
+   "loi": "3b15f29a99"
+  },
+  "scenes-02": {
+   "turns": 84,
+   "secs": 283,
+   "loi": "ec93c05a3f"
+  },
+  "scenes-03": {
+   "turns": 71,
+   "secs": 359,
+   "loi": "ed888f20ad"
+  },
+  "scenes-04": {
+   "turns": 45,
+   "secs": 262,
+   "loi": "afff6c62ce"
+  },
+  "scenes-05": {
+   "turns": 65,
+   "secs": 317,
+   "loi": "ec55a59f1b"
+  },
+  "scenes-06": {
+   "turns": 43,
+   "secs": 269,
+   "loi": "d0093ad4f9"
+  },
+  "scenes-07": {
+   "turns": 42,
+   "secs": 274,
+   "loi": "99a1c3b85b"
+  },
+  "scenes-08": {
+   "turns": 59,
+   "secs": 327,
+   "loi": "1f9c792629"
+  },
+  "scenes-review": {
+   "turns": 90,
+   "secs": 473
+  },
+  "pack": {
+   "turns": 21,
+   "secs": 60,
+   "loi": "8f8a082552"
+  }
+ },
+ "failed": {},
+ "gate": {
+  "dat": true,
+  "gay": 0,
+  "cung": 2,
+  "vong": 4,
+  "chu_kenh": true,
+  "kich_ban": "8f8a0825"
+ }
+}
