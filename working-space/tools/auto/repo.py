@@ -93,13 +93,22 @@ class Repo:
         say(f"\nPR: {there or done.stdout.strip()}")
 
     def waiting(self) -> list[str]:
-        """PR đang mở của các lần chạy trước. Tập mới phải chờ chúng."""
+        """Nhánh auto/ chưa merge vào nhánh đang đứng (main), có PR hay chưa. Tập mới phải chờ chúng."""
         if not self.remote:
             return []
-        done = self.gh("pr", "list", "--state", "open", "--json", "headRefName", "--jq", ".[].headRefName")
+        heads = [line.split() for line in self.git("ls-remote", "--heads", "origin", "refs/heads/auto/*").splitlines()]
+        if not heads:
+            return []
+        # merge kiểu squash hay rebase không để lại commit của nhánh trên main, nên hỏi thêm GitHub
+        done = self.gh("pr", "list", "--state", "merged", "--limit", "200", "--json", "headRefOid", "--jq", ".[].headRefOid")
         if done.returncode:
-            raise SystemExit("không hỏi được danh sách PR đang mở")
-        return [b for b in done.stdout.split() if b.startswith("auto/")]
+            raise SystemExit("không hỏi được danh sách PR đã merge")
+        merged, open_ = set(done.stdout.split()), []
+        for sha, ref in heads:
+            branch = ref.removeprefix("refs/heads/")
+            if sha not in merged and self.git("merge-base", self.tip(branch), "HEAD") != sha:
+                open_.append(branch)
+        return open_
 
 
 def row(root: Path, ident: str = "") -> dict | None:

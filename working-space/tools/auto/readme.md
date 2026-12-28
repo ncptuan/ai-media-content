@@ -9,7 +9,9 @@ Hai giai đoạn, hai lần chủ kênh duyệt. Merge Pull Request là duyệt.
 | `Tìm tập` | Bấm tay | Chỉ thêm tập vào bảng planning |
 | `Thử máy chủ` | Bấm tay | Chạy khô cả chuỗi bằng tập mẫu, không tốn hạn mức Claude |
 
-Còn PR `auto/...` chưa merge thì lịch không mở tập mới.
+Còn nhánh `auto/...` chưa merge vào `main` thì không tự làm tập mới, dù đã có PR hay chưa. Bỏ một nhánh thì xoá nó. Chạy tay có ghi mã tập vẫn chạy.
+
+Hỏng, bị huỷ hay quá giờ thì phần đã làm được đẩy lên nhánh `auto/...`. Máy GitHub chết hẳn thì mất bước đang chạy. R2 chỉ giữ video của lần dựng trọn vẹn (`<tập>/`) và nhật ký đã bỏ ảnh, nén gzip (`logs/`).
 
 ## Chưa ưng thì sao
 

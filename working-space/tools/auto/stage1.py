@@ -355,7 +355,7 @@ def main() -> int:
     name = "" if ident else asked
 
     if not asked and not a.only_find and not a.dry_run and (waiting := repo.waiting()):
-        say(f"Chưa làm tập mới: còn PR chờ bạn ({', '.join(waiting)}).")
+        say(f"Chưa làm tập mới: còn nhánh chưa merge vào main ({', '.join(waiting)}). Merge, hoặc xoá nhánh nếu bỏ.")
         return 0
     chosen: list[str] = []
     if not ident and (name or a.only_find or select_episode.queue_length(root) < select_episode.ENOUGH):

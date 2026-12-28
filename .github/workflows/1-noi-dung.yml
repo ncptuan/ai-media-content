@@ -52,6 +52,7 @@ jobs:
       - name: Cài Claude Code
         run: npm install -g --no-audit --no-fund @anthropic-ai/claude-code@2.1.358
       - name: Giai đoạn 1
+        timeout-minutes: 320   # ngắn hơn giờ của job, để còn thời gian cứu code và cất nhật ký
         env:
           GH_TOKEN: ${{ github.token }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -65,6 +66,11 @@ jobs:
           case "$STOP_AFTER" in ""|"(chạy hết)") ;; *) args+=(--stop-after "$STOP_AFTER") ;; esac
           if [ "$DI_TIEP" = 1 ]; then args+=(--di-tiep); fi
           python3 -B working-space/tools/auto/stage1.py "${args[@]}"
+      - name: Cứu phần đang dở
+        if: ${{ failure() || cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B working-space/tools/auto/rescue.py
       # Nhật ký của Claude không in ra log chung. Có khoá R2 thì cất ở đó, không có thì bỏ.
       - name: Cất nhật ký lên R2
         if: ${{ always() }}
@@ -73,9 +79,4 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: |
-          [ -n "$R2_BUCKET" ] || { echo "Chưa có khoá R2, không cất nhật ký"; exit 0; }
-          for d in "$RUNNER_TEMP"/dart-*; do
-            [ -d "$d" ] || continue
-            sh working-space/tools/ci/r2.sh push "$d" "logs/${d##*/dart-}/$GITHUB_RUN_ID" >/dev/null 2>&1 && echo "Đã cất nhật ký" || echo "Không cất được nhật ký"
-          done
+        run: python3 -B working-space/tools/ci/save_logs.py

@@ -149,7 +149,7 @@ def voice(ident: str, note: dict, again: dict[str, list[str]]) -> None:
         out = run(sys.executable, VOICE, s / "script.vi.txt", "--engine", "vieneu", "--out", s / "voice.mp3", *(["--reroll", *again[n]] if n in again else []))
         m = re.search(r"nghe lệch ở dòng: (.*?)\. Nghe lại bằng tai", out)
         note["voice"][n] = {"mark": mark_, "doubt": m[1] if m else ""}
-        save_note(ident, note)
+        save_note(ident, note | {"broken": "dựng bị dừng khi đang thu giọng"})
 
 
 def look(ident: str) -> None:
@@ -172,6 +172,8 @@ def sheet(video: Path, to: Path, width: int = 480) -> None:
 
 
 def make(a) -> int:
+    # đánh dấu dở dang trước tiên: bị huỷ hay hỏng bất ngờ thì finish vẫn biết là chưa đủ video
+    save_note(a.id, load_note(a.id) | {"broken": "dựng bị dừng giữa chừng, xem log của lượt chạy"})
     if why := why_not(a.id, again=True, thu=a.thu):
         raise SystemExit(f"{a.id} chưa dựng được: {why}")
     ident, note, tap = a.id, load_note(a.id), checks.tap(ROOT, a.id)
@@ -206,10 +208,12 @@ def make(a) -> int:
             say(f"- **{name}: hỏng.** {str(exc)[-600:]}")
             code = 1
         note["times"][name] = round(time.time() - started)
-        save_note(ident, note)
+        save_note(ident, note if code or name == steps[-1][0] else note | {"broken": f"dựng bị dừng sau bước {name}"})
         if code:
             return code
         say(f"- {name}: xong, {note['times'][name]} giây")
+    note.pop("broken", None)
+    save_note(ident, note)
     return 0
 
 
@@ -248,29 +252,50 @@ def report(ident: str, title: str, note: dict, links: dict[str, str], branch: st
     return f"{head}{ident}: video ({title})", "\n".join(out)
 
 
+def upload(ident: str) -> dict[str, str]:
+    """Cất video thành phẩm lên R2, trả link xem tạm."""
+    links = {}
+    for v in videos(ident):
+        subprocess.run(["sh", str(R2), "put", str(v), r2_name(ident, v)], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
+        got = subprocess.run(["sh", str(R2), "link", r2_name(ident, v)], cwd=ROOT, capture_output=True, text=True)
+        if got.returncode == 0 and got.stdout.strip().startswith("https://"):
+            links[v.parent.name] = got.stdout.strip()
+    return links
+
+
 def finish(a) -> int:
     ident, note = a.id, load_note(a.id)
     repo, branch = Repo(ROOT, not a.no_remote), f"{'dryrun' if a.thu else 'auto'}/{a.id}-video"
-    title, links = row(ROOT, ident)["title"], {}
-    if repo.remote and not a.thu:
-        for v in videos(ident):
-            subprocess.run(["sh", str(R2), "put", str(v), r2_name(ident, v)], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
-            got = subprocess.run(["sh", str(R2), "link", r2_name(ident, v)], cwd=ROOT, capture_output=True, text=True)
-            if got.returncode == 0 and got.stdout.strip().startswith("https://"):
-                links[v.parent.name] = got.stdout.strip()
-    repo.git("checkout", "-q", "-B", branch)
-    if not note.get("broken"):
-        mark(ROOT, ident, "✅ xong")   # có hiệu lực khi merge, tức là khi chủ kênh duyệt
+    title, links, code = row(ROOT, ident)["title"], {}, 0
     paths = [f"working-space/episodes/scenario/{ident}", f"working-space/publish/media/{ident}", "working-space/channel_planning"]
-    repo.git("add", "-A", "--", *[p for p in paths if (ROOT / p).exists()])
-    if repo.git("diff", "--cached", "--name-only"):
-        repo.as_bot("commit", "-q", "-m", f"{ident}: giọng và video")
+
+    def commit(message: str) -> None:
+        repo.git("add", "-A", "--", *[p for p in paths if (ROOT / p).exists()])
+        if repo.git("diff", "--cached", "--name-only"):
+            repo.as_bot("commit", "-q", "-m", message)
+
+    def push() -> None:
+        if repo.remote:
+            repo.git("push", "-q", "origin", f"HEAD:refs/heads/{branch}")
+
+    # Chữ lên nhánh trước, video lên R2 sau: R2 hỏng thì code vẫn còn.
+    repo.git("checkout", "-q", "-B", branch)
+    commit(f"{ident}: giọng và video")
     if tip := repo.remote and repo.tip(branch):   # nối tiếp lần dựng trước mà giữ nguyên nội dung mới, để không phải đẩy đè
         repo.as_bot("merge", "-q", "-s", "ours", "--no-edit", tip)
-    if repo.remote:
-        repo.git("push", "-q", "origin", f"HEAD:refs/heads/{branch}")
+    push()
+    if not note.get("broken") and repo.remote and not a.thu:   # chỉ cất video khi dựng xong trọn vẹn
+        try:
+            links = upload(ident)
+        except subprocess.CalledProcessError:
+            note["broken"], code = "cất video lên R2 hỏng, xem log của lượt chạy", 1
+            save_note(ident, note)
+    if not note.get("broken"):
+        mark(ROOT, ident, "✅ xong")   # có hiệu lực khi merge, tức là khi chủ kênh duyệt
+    commit(f"{ident}: kết quả giai đoạn 2")
+    push()
     repo.pull_request(branch, *report(ident, title, note, links, branch, a.thu))
-    return 0
+    return code
 
 
 # ---------------------------------------------------------------- get

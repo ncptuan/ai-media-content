@@ -90,6 +90,7 @@ jobs:
       - name: Thu giọng, dựng, ghép, làm bản TikTok
         id: make
         continue-on-error: true
+        timeout-minutes: 300   # ngắn hơn giờ của job, để còn thời gian đẩy code lên nhánh
         env:
           DOC_LAI: ${{ inputs.doc_lai }}
         run: python3 -B working-space/tools/auto/stage2.py make "$ID" --doc-lai "$DOC_LAI"
@@ -101,6 +102,7 @@ jobs:
             working-space/episodes/scenario/${{ env.ID }}/auto/stage2.json
           key: dung-${{ env.ID }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Cất video và mở Pull Request
+        if: ${{ always() && steps.make.outcome != 'skipped' }}   # hỏng hay bị huỷ vẫn đẩy phần đã làm
         env:
           GH_TOKEN: ${{ github.token }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
