@@ -1,0 +1,337 @@
+{
+ "65f5c1996e49": {
+  "voice": "Phạm Tuyên",
+  "text": "Đang lên tới giáo sư quần vợt, Xuân Tóc Đỏ được bà vợ ông thợ may mách: người ta chê nó là hạ lưu, vô học, nhặt banh, từng thổi loa bán thuốc.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "a8f7881c8e3c": {
+  "voice": "Phạm Tuyên",
+  "text": "Bà còn báo tin: cụ bà, tức vợ cụ Hồng, định nhổ vào mặt nó. Xuân kéo đến tận nhà làm mình làm mẩy, đòi cụ bà ra mà nhổ cho bằng được.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "tức→thức"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "vợ→vỡ"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "2d0085d67027": {
+  "voice": "Phạm Tuyên",
+  "text": "Đúng lúc ấy vợ chồng ông phán bước vào. Xuân đang được đà, lại nhớ món tiền thuê, bèn nói: thưa ngài, ngài là một người chồng mọc sừng!",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "bèn→bè",
+     "sừng→rừng"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "bèn→bè"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "e7af072b04fc": {
+  "voice": "Phạm Tuyên",
+  "text": "Cụ tổ nghe được, nấc một cái rồi ngã xuống.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "nấc→nức"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "nấc→nức",
+     "ngã→ngạ"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "ngã→ngạ"
+    ]
+   }
+  }
+ },
+ "1da13c7ca63c": {
+  "voice": "Phạm Tuyên",
+  "text": "Cụ bà vội van quan đốc cứu cụ tổ. Xuân thú thật là mình không biết thuốc, rồi bỏ chạy.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "thú→phú"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "cụ→hụ"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "van→vang"
+    ]
+   }
+  }
+ },
+ "7201f46de93e": {
+  "voice": "Phạm Tuyên",
+  "text": "Ba hôm sau, cụ mất.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "cd6a1a2623c8": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn đây là chuyện của những người ở lại. Xuân trốn biệt, người ta lại tưởng thiếu đốc tờ Xuân là thiếu tất cả.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "đốc tờ→dr"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "đốc tờ→dr"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "đốc tờ→dr"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "đốc tờ→dr"
+    ]
+   },
+   "5": {
+    "wrong": 2,
+    "miss": [
+     "đốc tờ→dr"
+    ]
+   },
+   "6": {
+    "wrong": 2,
+    "miss": [
+     "đốc tờ→dr"
+    ]
+   }
+  }
+ },
+ "2d0b02800d82": {
+  "voice": "Phạm Tuyên",
+  "text": "Danh nó càng to thêm.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "8e812033656f": {
+  "voice": "Phạm Tuyên",
+  "text": "Con cháu tưng bừng đi đưa cáo phó, gọi phường kèn, thuê xe đám ma.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "tưng→từng",
+     "kèn→kèm"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "tưng→từng",
+     "cáo→cả"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "3ecf011da1bd": {
+  "voice": "Phạm Tuyên",
+  "text": "Riêng mấy hôm cụ tổ còn ốm, thằng bồi đã đếm được cụ Hồng nói đúng một nghìn tám trăm bảy mươi hai câu biết rồi, khổ lắm, nói mãi.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "1f3fe66211f4": {
+  "voice": "Phạm Tuyên",
+  "text": "Cô Tuyết mặc đúng bộ Ngây thơ, thêm viền đen, để thiên hạ thấy cô vẫn còn ngây thơ, đúng như tên bộ đồ.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "78acaee9d5a4": {
+  "voice": "Phạm Tuyên",
+  "text": "Hai cảnh sát Min Đơ và Min Toa đang ế, chẳng có ai để phạt, được thuê giữ trật tự thì sướng cực điểm.",
+  "takes": {
+   "1": {
+    "wrong": 4,
+    "miss": [
+     "min đơ→minder",
+     "min toa→mintoa"
+    ]
+   },
+   "2": {
+    "wrong": 4,
+    "miss": [
+     "min đơ→minder",
+     "min toa→mintoa"
+    ]
+   },
+   "3": {
+    "wrong": 4,
+    "miss": [
+     "min đơ→minder",
+     "min toa→minto"
+    ]
+   },
+   "4": {
+    "wrong": 4,
+    "miss": [
+     "min đơ→minder",
+     "min toa→mintoa"
+    ]
+   },
+   "5": {
+    "wrong": 5,
+    "miss": [
+     "min đơ→minder",
+     "min toa→mintoa",
+     "sướng→sớm"
+    ]
+   },
+   "6": {
+    "wrong": 4,
+    "miss": [
+     "min đơ→minder",
+     "min toa→mintoa"
+    ]
+   }
+  }
+ },
+ "3040ade723b3": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi Xuân xuất hiện, kéo theo sáu xe sư và hai vòng hoa đồ sộ. Cụ bà thốt lên: may mà ông Xuân đã nghĩ hộ tôi.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "đồ sộ→đầu sổ"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "3922593d3faf": {
+  "voice": "Phạm Tuyên",
+  "text": "Mới hôm nào định nhổ vào mặt, nay cảm động hết sức.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "nhổ→nhồ"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "3b0111d45883": {
+  "voice": "Phạm Tuyên",
+  "text": "Lúc hạ huyệt, cậu Tú Tân cầm máy ảnh, bắt từng người tạo dáng để chụp.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "0339bf012c5d": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông phán thì được hứa chia thêm vài nghìn đồng, thấy câu nói kia đáng tiền, còn định rủ Xuân hùn vốn đi buôn. Ông khóc hứt, hứt, rồi dúi vào tay Xuân tờ năm đồng gấp tư.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "a1ca9c5be9b6": {
+  "voice": "Phạm Tuyên",
+  "text": "Năm đồng còn nợ, trả đủ, còn chuyện cô Tuyết với thằng nhặt banh thì chưa gỡ xong.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "nhặt→nhật"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "nhặt→nhật"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "nhặt→nhật"
+    ]
+   }
+  }
+ }
+}

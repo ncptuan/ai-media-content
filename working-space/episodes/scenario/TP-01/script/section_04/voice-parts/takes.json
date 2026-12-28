@@ -1,0 +1,302 @@
+{
+ "70952a364785": {
+  "voice": "Phạm Tuyên",
+  "text": "Một hôm, vợ chồng Văn Minh, chủ tiệm may Xuân Tóc Đỏ mới vào làm, đang ở nhà bà Phó thì cụ Hồng, bố của Văn Minh, đến tìm con.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "thì→thị"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "thì→thích"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "làm→làng",
+     "thì→thị"
+    ]
+   }
+  }
+ },
+ "b3c0df256e73": {
+  "voice": "Phạm Tuyên",
+  "text": "Cụ chưa đến năm mươi tuổi, giữa mùa hè vẫn mặc áo bông, làm như mình già lắm rồi. Vì chí lớn cả đời của cụ là được làm cụ cố.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "cả→ca"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "vì→vị"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "vì→vị",
+     "cả→ca"
+    ]
+   }
+  }
+ },
+ "f10ab7331e37": {
+  "voice": "Phạm Tuyên",
+  "text": "Cụ còn có một câu cửa miệng: biết rồi, khổ lắm, nói mãi.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "189c2c17139c": {
+  "voice": "Phạm Tuyên",
+  "text": "Chuyện hôm nay là cụ tổ, ông nội của Văn Minh, đang ốm. Cụ tổ đã làm giấy ở chưởng khế, kiểu phòng công chứng bây giờ: chỉ khi cụ mất, con cháu mới được chia tiền lợi từ mấy chục nóc nhà.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "chưởng→trường"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "chưởng→trường"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "chưởng→trường"
+    ]
+   }
+  }
+ },
+ "edb4ee5f4cc9": {
+  "voice": "Phạm Tuyên",
+  "text": "Cụ Hồng than rằng cha mình ốm nặng lắm, hơn tám mươi rồi mà còn cứ sống mãi.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "29c749d3219d": {
+  "voice": "Phạm Tuyên",
+  "text": "Đang bàn thì Xuân Tóc Đỏ chen vào, tuôn một tràng về bệnh suyễn, bệnh đau dạ dày, trơn như cái máy.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "bàn→vàng"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "đang bàn→đáng bản"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "1c309b49521a": {
+  "voice": "Phạm Tuyên",
+  "text": "Vốn y khoa ấy có từ hồi nó mặc đồ hề Sác-lô, đeo mặt nạ, thổi loa cho một ông vua thuốc lậu. Chính là cái loa mình nhờ bạn nhớ.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "sác→sắc"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "mặc→mắc",
+     "sác→sắc"
+    ]
+   },
+   "3": {
+    "wrong": 4,
+    "miss": [
+     "vốn y khoa ấy→vua nghi khoai"
+    ]
+   }
+  }
+ },
+ "a064b6642af8": {
+  "voice": "Phạm Tuyên",
+  "text": "Văn Minh liền đỡ lời: đấy là một sinh viên trường thuốc, bạn con.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "3a708e1ddcc7": {
+  "voice": "Phạm Tuyên",
+  "text": "Một câu chữa cháy, thằng nhặt banh đậu luôn trường thuốc mà khỏi thi.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "nhặt→nhạt"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "nhặt→nhạt",
+     "trường→trưởng"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "chữa cháy→trợ chảy"
+    ]
+   }
+  }
+ },
+ "b0170500f5a9": {
+  "voice": "Phạm Tuyên",
+  "text": "Cụ tổ thì tin thuốc Thánh đền Bia, và người đi xin thuốc về là Xuân. Thuốc gồm một chai nước ruộng và mấy lá thài lài.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "chai→trái",
+     "thài lài→thai lại"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "thài lài→thải lại"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "tin→tiêm",
+     "thài lài→thải lại"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "tin→tiên",
+     "thài lài→thải lại"
+    ]
+   },
+   "5": {
+    "wrong": 3,
+    "miss": [
+     "tin→tìm",
+     "thài lài→thải lại"
+    ]
+   },
+   "6": {
+    "wrong": 4,
+    "miss": [
+     "chai→trái",
+     "mấy→mây",
+     "thài lài→thai lại"
+    ]
+   }
+  }
+ },
+ "ab34f248a1d8": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy mà cụ tổ khỏi hẳn, công tính hết cho Xuân.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "d2a40b2142e9": {
+  "voice": "Phạm Tuyên",
+  "text": "Từ đó thiên hạ gọi nó là quan đốc, mời được nó ăn cơm là chủ nhà thấy hân hạnh.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "f3705fed9aee": {
+  "voice": "Phạm Tuyên",
+  "text": "Riêng Văn Minh thì oán nó, vì nó chẳng may cứu sống ông nội mình.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "645704f89358": {
+  "voice": "Phạm Tuyên",
+  "text": "Oán mà không nói ra được, vì bằng trường thuốc là chính anh ta cấp bằng mồm. Há miệng mắc quai.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "oán→quán",
+     "bằng→băng",
+     "quai→quài"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "oán→quán"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "oán→quán"
+    ]
+   }
+  }
+ },
+ "6356ecef56f2": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn ông phán, khách đặt hàng mọc sừng, dặn thêm: ngài nhớ nói câu ấy trước mặt cụ Hồng hay cụ tổ. Ông tính cụ tổ nghe được sẽ chết, và ai cũng có tiền.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "7249582799b4": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân bảo thế là giết người, nhưng bị doạ mất việc thì nó hứa làm.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

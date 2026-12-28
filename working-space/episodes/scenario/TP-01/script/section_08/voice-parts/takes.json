@@ -1,0 +1,494 @@
+{
+ "9981ab0df597": {
+  "voice": "Phạm Tuyên",
+  "text": "Gạt xong hai nhà quán quân, Xuân Tóc Đỏ được ra đấu với nhà vô địch Xiêm, trận có hơn ba nghìn người xem, vé hạng bét ba đồng.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "quán→quản",
+     "xiêm→diêm",
+     "hạng→hãng"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "vé→vẽ"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "a59e99ccb145": {
+  "voice": "Phạm Tuyên",
+  "text": "Mình tính ra một vé bằng ba mươi ba lần số tiền trong người Xuân hôm vào bóp.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "466f1928b327": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân Tóc Đỏ, thằng nhặt banh ngày nào, đang đấu với nhà vô địch quần vợt Xiêm, và séc đầu nó thắng sáu một. Séc hai nó thua. Sang séc ba, thấy đấu thủ Xiêm yếu thế, vua Xiêm liền lôi bản đồ đòi đất ra ngắm.",
+  "takes": {
+   "1": {
+    "wrong": 9,
+    "miss": [
+     "nhặt→nhật",
+     "vợt→vượt",
+     "séc→xét",
+     "sáu một séc hai→6 1 xét 2",
+     "séc ba→xét 3"
+    ]
+   },
+   "2": {
+    "wrong": 11,
+    "miss": [
+     "nhặt→nhật",
+     "vô→vua",
+     "vợt xiêm→vượt xiên",
+     "séc→xét",
+     "sáu một séc hai→6 1 xét 2",
+     "séc ba→xét 3"
+    ]
+   },
+   "3": {
+    "wrong": 9,
+    "miss": [
+     "nhặt→nhật",
+     "vợt→vượt",
+     "séc→xét",
+     "sáu một séc hai→6 1 xét 2",
+     "séc ba→xét 3"
+    ]
+   },
+   "4": {
+    "wrong": 10,
+    "miss": [
+     "nhặt→nhật",
+     "vô→vua",
+     "vợt→vượt",
+     "séc→xét",
+     "sáu một séc hai→6 1 xét 2",
+     "séc ba→xét 3"
+    ]
+   },
+   "5": {
+    "wrong": 9,
+    "miss": [
+     "thằng→thẳng",
+     "vợt→vượt",
+     "séc→xét",
+     "sáu một séc hai→6 1 xét 2",
+     "séc ba→xét 3"
+    ]
+   },
+   "6": {
+    "wrong": 11,
+    "miss": [
+     "nhặt banh→nhạt manh",
+     "quần vợt→quân vượt",
+     "séc→xét",
+     "sáu một séc hai→6 1 xét 2",
+     "séc ba→xét 3"
+    ]
+   }
+  }
+ },
+ "e759879eb3e3": {
+  "voice": "Phạm Tuyên",
+  "text": "Trong truyện, chính phủ cả Tây lẫn ta lập tức ra lệnh: phải thua ngay, sẽ được bù hậu hĩ. Vì ta mà thắng Xiêm về quần vợt thì thế nào cũng có chiến tranh.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "hĩ→hỷ",
+     "xiêm→riêng"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "hĩ→hỷ"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "bù→bổ"
+    ]
+   }
+  }
+ },
+ "b43f73f5e814": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông bầu gọi nó: thua đi, nhường đi, được thì chết!",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "a05d03f80bc4": {
+  "voice": "Phạm Tuyên",
+  "text": "Đang bảy đều, rồi bảy tám.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "c927c12de4f2": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân lốp quả cuối vào hàng rào. Thua bảy chín.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "lốp→lộ"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "lốp→lúp"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "lốp→lúc"
+    ]
+   }
+  }
+ },
+ "d7b56350192f": {
+  "voice": "Phạm Tuyên",
+  "text": "Khán đài nổ tung: quốc sỉ, về nhà bò!",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "đài→đai",
+     "sỉ→sĩ"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "sỉ→sĩ"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "đài→đai",
+     "sỉ→sĩ"
+    ]
+   }
+  }
+ },
+ "eb46af5143b8": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân trèo lên nóc xe hơi bà Phó, ông bầu nhắc đâu, nó nói đó.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "trèo→chào"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "trèo lên→chào lấy",
+     "bầu→bổ"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "bầu→bổ"
+    ]
+   }
+  }
+ },
+ "6e98fb3e1a70": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông bầu mào đầu rằng Xuân thua không phải vì kém. Rồi Xuân tuyên bố: ta đã hy sinh danh vọng riêng của ta, nhường giải để giữ hoà bình. Ta phải tránh cho mi nạn chiến tranh!",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "mào→màu"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "mào→màu",
+     "nhường→nhưng"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "mào→màu"
+    ]
+   }
+  }
+ },
+ "3a32958177d6": {
+  "voice": "Phạm Tuyên",
+  "text": "Nó gọi mấy nghìn người là mi, mà càng bị gọi là mi, họ càng phục.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "mi→my",
+     "mi→my"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "mi→my",
+     "mi→my"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "b9d1e04953bb": {
+  "voice": "Phạm Tuyên",
+  "text": "Cái mồm từng thổi loa bán thuốc, chạy hiệu rạp hát, hôm nay được ra sân lớn.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "02c71ec04512": {
+  "voice": "Phạm Tuyên",
+  "text": "Và đám đông hô: Xuân Tóc Đỏ vạn tuế! Sự đại bại vạn tuế!",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "0c8dde2d6b23": {
+  "voice": "Phạm Tuyên",
+  "text": "Vạn tuế lần này không ai bị bắt.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "190912ce05cd": {
+  "voice": "Phạm Tuyên",
+  "text": "Cụ Hồng khen với cụ bà: con rể thua một cách đắc thắng, là vĩ nhân, là anh hùng cứu quốc.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "con rể→còn dễ",
+     "vĩ→vị"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "976676195737": {
+  "voice": "Phạm Tuyên",
+  "text": "Quan hầu toàn quyền báo tin nó với ông bầu được thưởng Bắc đẩu bội tinh hạng năm, nghị định thì chưa thảo. Cụ Hồng tuyên bố nhận lời gả cô Tuyết.",
+  "takes": {
+   "1": {
+    "wrong": 4,
+    "miss": [
+     "hầu→hậu",
+     "thưởng bắc đẩu→thường bắt đầu"
+    ]
+   },
+   "2": {
+    "wrong": 5,
+    "miss": [
+     "hầu→hồ",
+     "nó→nói",
+     "bắc đẩu→bắt đầu",
+     "gả→gà"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "bắc đẩu→bắt đầu",
+     "nghị→nghĩ"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "nó→nói",
+     "bắc đẩu→bắt đầu"
+    ]
+   },
+   "5": {
+    "wrong": 4,
+    "miss": [
+     "tin→tim",
+     "bắc đẩu→bắt đầu",
+     "gả→gà"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "nó→nói",
+     "bắc đẩu→bắt đầu"
+    ]
+   }
+  }
+ },
+ "cf93029da7b1": {
+  "voice": "Phạm Tuyên",
+  "text": "Hội Khai trí Tiến đức mời nó vào hội, còn xin ghi mấy câu chửi của nó vào tự điển.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "dbbd0dd154f6": {
+  "voice": "Phạm Tuyên",
+  "text": "Cái này mình không bịa. Người ta từng chê nó hạ lưu, giờ lại xin nó từ vựng.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "bịa→bị ạ",
+     "xin→sim"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "từ vựng→tử vự"
+    ]
+   },
+   "3": {
+    "wrong": 4,
+    "miss": [
+     "bịa→bị ạ",
+     "từ vựng→tử vự"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "từ vựng→tử vự"
+    ]
+   },
+   "5": {
+    "wrong": 3,
+    "miss": [
+     "bịa→biết ạ",
+     "từ→tử"
+    ]
+   },
+   "6": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "30a17192dfc2": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông thầy số cũng đến nhắc: năm tháng trước tôi đoán rồi nhé. Một hào ấy, hoá ra rẻ.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "nhé→nha"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "hào→hảo"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "hào→hảo"
+    ]
+   }
+  }
+ },
+ "fe346d658793": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông phán thay mặt những người chồng mọc sừng, chúc Xuân lấy được người vợ chung thủy.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "a174ba4dec0c": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy vì sao thua mà thành vĩ nhân? Vì trận thua ấy đúng thứ chính phủ cần, và nó với ông bầu biết kể một trận thua thành một sự hy sinh.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "thứ→thư"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "3be05b9205e8": {
+  "voice": "Phạm Tuyên",
+  "text": "Theo mình, Xuân leo cao không hẳn vì lừa giỏi, mà vì ai kéo nó lên cũng đang được lợi. Bà chủ, tiệm may, ông phán, rồi cả chính phủ.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "c695ceedc767": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn theo bạn, Xuân khôn thật, hay chỉ gặp đúng lúc người ta cần nó?",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

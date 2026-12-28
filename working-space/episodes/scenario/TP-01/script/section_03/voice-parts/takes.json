@@ -1,0 +1,247 @@
+{
+ "3253cfba2d7e": {
+  "voice": "Phạm Tuyên",
+  "text": "Ra khỏi bóp cảnh sát, Xuân Tóc Đỏ được bà Phó Đoan, giàu có, cho việc làm ở tiệm may Âu Hoá, tiệm của vợ chồng Văn Minh, cháu gọi bà bằng dì.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "dì→gì"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "bóp→bóc",
+     "dì→gì"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "dì→gì"
+    ]
+   }
+  }
+ },
+ "670438e14316": {
+  "voice": "Phạm Tuyên",
+  "text": "Bà gửi nó vào, đổi lại bà xây một cái sân quần vợt ở nhà để dì cháu cùng tập.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "5a79c0636879": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông chủ Văn Minh đi du học về, không cầm theo mảnh bằng nào.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "ông→công"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "7c82a908778a": {
+  "voice": "Phạm Tuyên",
+  "text": "Đứng trước cửa tiệm, Xuân không đọc nổi chữ tân thời trên biển hiệu.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "ab695dce37d7": {
+  "voice": "Phạm Tuyên",
+  "text": "Người đóng biển cũng rối, vì một miếng gỗ tam giác, xoay chiều này là chữ A, xoay chiều kia tính là chữ U, nhìn mà hoa mắt.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "bb9f5be0fa5a": {
+  "voice": "Phạm Tuyên",
+  "text": "Việc đầu tiên của Xuân trong cuộc cải cách xã hội là cầm chổi phất trần phủi bụi mấy con ma-nơ-canh.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "ac8caa469f20": {
+  "voice": "Phạm Tuyên",
+  "text": "Trong tiệm, bộ đồ nào cũng có tên riêng: Lời hứa, Chinh phục, Dậy thì, Ngây thơ. Nhớ giúp mình bộ Ngây thơ.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "bộ→mở",
+     "dậy→dạy"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "dậy→dạy",
+     "ngây→nghề",
+     "ngây→nghề"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "dậy→dạy"
+    ]
+   }
+  }
+ },
+ "17f982318170": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân vừa phủi bụi vừa đọc to mấy cái tên, thuộc làu như con vẹt.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "vẹt→vẻ"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "làu→lầu"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "làu→lầu",
+     "vẹt→vẹn"
+    ]
+   }
+  }
+ },
+ "44275d5b8598": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông thợ may kiêm nhà mỹ thuật trong tiệm hô hào phụ nữ ăn mặc tân thời, nhưng cấm vợ mình. Lý lẽ của ông: phụ nữ tân thời là nói vợ con người khác.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "d8d5755d2734": {
+  "voice": "Phạm Tuyên",
+  "text": "Một hôm, một ông phán ở sở dây thép, tức bưu điện, rể nhà Văn Minh, ghé tiệm nói nhỏ với Xuân.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "bưu→đu"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "2d9c2cbdbda1": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông tự khai mình bị mọc sừng, nghĩa là bị vợ phản bội.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "sừng→rừng"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "881dce8b1e52": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi ông đặt hàng: tôi thuê ngài một chục bạc, hễ gặp tôi thì ngài chỉ mặt mà nói đúng câu ấy.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "hễ→hãy"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "hễ→thế"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "hễ→hãy"
+    ]
+   }
+  }
+ },
+ "508ca19e2539": {
+  "voice": "Phạm Tuyên",
+  "text": "Chuyện người ta giấu còn không kịp, ông này bỏ tiền thuê người thông báo.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "4fd95d7fb859": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông đưa trước năm đồng, còn nợ năm đồng. Món nợ này mình ghi sổ, lát đòi.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "864832f3a658": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân đem tiền đi may Âu phục.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "phục→phụ"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "d7b7efbb474d": {
+  "voice": "Phạm Tuyên",
+  "text": "Trong bụng nó hô thầm: vạn tuế những người chồng mọc sừng! Mà năm đồng còn lại, ông phán vẫn chưa trả.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}
