@@ -3,7 +3,7 @@
 
 --truoc-dung: gói viết trước khi có video. Chưa đòi moc.json, mà đòi mô tả có đúng một dòng [MỐC CHƯƠNG] để dien_moc.py điền sau.
 """
-import json, re, subprocess, sys
+import json, re, sys
 from pathlib import Path
 
 GOC = Path(__file__).resolve().parents[4]; WS = GOC / "working-space"
@@ -39,6 +39,17 @@ def kiem_caption(d: str, i: int, n: int, phong_tac: bool) -> list[str]:
     return loi
 
 
+def co_jpg(f: Path) -> str:
+    """"rộng,cao" đọc thẳng từ file JPEG, chuỗi rỗng nếu không phải JPEG. Không gọi ffprobe: bước chọn tập trên GitHub không cài ffmpeg."""
+    b = f.read_bytes(); i = 2
+    if b[:2] != b"\xff\xd8": return ""
+    while i + 9 <= len(b) and b[i] == 0xFF:
+        m = b[i + 1]
+        if 0xC0 <= m <= 0xCF and m not in (0xC4, 0xC8, 0xCC): return f"{int.from_bytes(b[i + 7:i + 9], 'big')},{int.from_bytes(b[i + 5:i + 7], 'big')}"
+        i += 1 if m == 0xFF else 2 + int.from_bytes(b[i + 2:i + 4], "big")
+    return ""
+
+
 def main() -> int:
     truoc = "--truoc-dung" in sys.argv; ts = [x for x in sys.argv[1:] if x != "--truoc-dung"]
     if len(ts) != 1: sys.exit(__doc__)
@@ -57,7 +68,7 @@ def main() -> int:
     b = out / "bia/bia.jpg"
     if not b.exists(): loi.append("thiếu bia/bia.jpg")
     else:
-        co = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(b)], capture_output=True, text=True).stdout.strip()
+        co = co_jpg(b)
         if co != "1280,720": loi.append(f"ảnh bìa {co}, cần 1280,720")
         if b.stat().st_size > 2_000_000: loi.append("ảnh bìa trên 2 MB")
     phan = sorted((tap / "script").glob("section_[0-9][0-9]"))

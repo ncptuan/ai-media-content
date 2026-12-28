@@ -33,6 +33,12 @@ jobs:
       - name: Test
         if: ${{ !cancelled() }}   # một bước hỏng thì vẫn chạy tiếp, để một lần chạy thấy hết lỗi
         run: uv run --no-project --with pytest,pyyaml,numpy,scipy,soundfile python -m pytest -q tests
+      - name: Dọn dữ liệu tập thật khỏi máy thử
+        if: ${{ !cancelled() }}
+        run: |
+          python3 -B tests/auto/lam_sach.py .
+          git add -A
+          git -c user.name=thu -c user.email=thu@example.invalid commit -qm "dọn để chạy thử"
       - name: Chạy khô giai đoạn 1
         if: ${{ !cancelled() }}   # một bước hỏng thì vẫn chạy tiếp, để một lần chạy thấy hết lỗi
         run: python3 -B working-space/tools/auto/stage1.py --dry-run --no-remote --tap TP-01

@@ -4,6 +4,9 @@ from pathlib import Path
 
 import pytest
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lam_sach import lam_sach
+
 GOC = Path(__file__).resolve().parents[2]
 AUTO = "working-space/tools/auto"
 PLAN = "working-space/channel_planning/phrase_01_planning.md"
@@ -21,6 +24,7 @@ def mau(tmp_path_factory):
     d.mkdir()
     for x in (".agents", "tests", "working-space", "CLAUDE.md", ".gitignore"):
         (shutil.copytree(GOC / x, d / x, ignore=bo, symlinks=True) if (GOC / x).is_dir() else shutil.copy(GOC / x, d / x))
+    lam_sach(d)
     git(d, "init", "-q", "-b", "main"); git(d, "add", "-A"); git(d, "commit", "-qm", "gốc")
     return d
 
