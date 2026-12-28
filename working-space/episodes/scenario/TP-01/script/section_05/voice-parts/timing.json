@@ -1,0 +1,216 @@
+{
+ "source": "part_01.mp3",
+ "total": 101.39,
+ "sentences": [
+  {
+   "file": "voice-parts/s_001.mp3",
+   "start": 0.0,
+   "dur": 7.39,
+   "speech": [
+    0.0,
+    7.12
+   ],
+   "text": "Cô Tuyết, em gái Văn Minh, muốn thoát đám đã dạm hỏi, nên nhờ Xuân Tóc Đỏ, đốc tờ dỏm, giả vờ tán tỉnh mình cho thiên hạ đồn."
+  },
+  {
+   "file": "voice-parts/s_002.mp3",
+   "start": 7.39,
+   "dur": 3.96,
+   "speech": [
+    7.54,
+    10.68
+   ],
+   "text": "Thế là quan đốc Xuân nhận thêm một vai mới: người yêu giả."
+  },
+  {
+   "file": "voice-parts/s_003.mp3",
+   "start": 11.35,
+   "dur": 6.9,
+   "speech": [
+    11.5,
+    17.72
+   ],
+   "text": "Đôi người yêu giả ra khách sạn Bồng Lai bên hồ, khách sạn của ông chủ từng trả Xuân hai hào một ngày để thổi loa."
+  },
+  {
+   "file": "voice-parts/s_004.mp3",
+   "start": 18.25,
+   "dur": 4.4,
+   "speech": [
+    18.4,
+    21.98
+   ],
+   "text": "Rồi một thi sĩ xuất hiện, đem thơ ra theo đuổi cô Tuyết."
+  },
+  {
+   "file": "voice-parts/s_005.mp3",
+   "start": 22.65,
+   "dur": 2.95,
+   "speech": [
+    22.8,
+    25.46
+   ],
+   "text": "Xuân không biết làm thơ, nhưng nó thuộc quảng cáo."
+  },
+  {
+   "file": "voice-parts/s_006.mp3",
+   "start": 25.6,
+   "dur": 4.25,
+   "speech": [
+    25.74,
+    29.56
+   ],
+   "text": "Nó ngâm đáp nguyên bài bán thuốc cảm, có câu: nhức đầu giải cảm liệu đời dùng ngay."
+  },
+  {
+   "file": "voice-parts/s_007.mp3",
+   "start": 29.85,
+   "dur": 2.52,
+   "speech": [
+    30.0,
+    31.68
+   ],
+   "text": "Thi sĩ nghe xong, xin hàng."
+  },
+  {
+   "file": "voice-parts/s_008.mp3",
+   "start": 32.37,
+   "dur": 4.9,
+   "speech": [
+    32.52,
+    36.86
+   ],
+   "text": "Cô Tuyết khen thơ trào phúng như Tú Mỡ, rồi hỏi sao nghe nhiều mùi thuốc thế."
+  },
+  {
+   "file": "voice-parts/s_009.mp3",
+   "start": 37.27,
+   "dur": 5.46,
+   "speech": [
+    37.42,
+    42.18
+   ],
+   "text": "Hỏi xong cô tự trả lời luôn: vì anh học trường thuốc, thơ cũng phải có mùi khoa học."
+  },
+  {
+   "file": "voice-parts/s_010.mp3",
+   "start": 42.73,
+   "dur": 4.82,
+   "speech": [
+    42.88,
+    47.06
+   ],
+   "text": "Trong lúc đó, cái sân quần bà Phó hứa đã xây xong, tốn gần tám trăm bạc."
+  },
+  {
+   "file": "voice-parts/s_011.mp3",
+   "start": 47.55,
+   "dur": 3.06,
+   "speech": [
+    47.7,
+    50.36
+   ],
+   "text": "Ngày khánh thành, lưới sân đang phơi quần của bà."
+  },
+  {
+   "file": "voice-parts/s_012.mp3",
+   "start": 50.61,
+   "dur": 4.74,
+   "speech": [
+    50.76,
+    54.54
+   ],
+   "text": "Bà vú già giải thích: gọi là sân quần thì ai chả tưởng để phơi quần."
+  },
+  {
+   "file": "voice-parts/s_013.mp3",
+   "start": 55.35,
+   "dur": 5.76,
+   "speech": [
+    55.5,
+    60.4
+   ],
+   "text": "Rồi cụ Hồng cãi nhau với vợ, tức mình tuyên bố: tôi sẽ gả con Tuyết cho thằng Xuân."
+  },
+  {
+   "file": "voice-parts/s_014.mp3",
+   "start": 61.11,
+   "dur": 6.56,
+   "speech": [
+    61.26,
+    67.2
+   ],
+   "text": "Còn Xuân, sinh viên trường thuốc thì ai nỡ bắt đi nhặt banh, nên nó nhảy một bước lên giáo sư quần vợt."
+  },
+  {
+   "file": "voice-parts/s_015.mp3",
+   "start": 67.67,
+   "dur": 5.12,
+   "speech": [
+    67.82,
+    72.04
+   ],
+   "text": "Giờ nó mặc sơ mi cộc tay, giày vải trắng, và có hai đứa trẻ nhặt banh cho nó."
+  },
+  {
+   "file": "voice-parts/s_016.mp3",
+   "start": 72.79,
+   "dur": 6.74,
+   "speech": [
+    72.94,
+    79.16
+   ],
+   "text": "Vợ chồng Văn Minh muốn tách nó khỏi cô Tuyết, nên đề nghị cho nó ở hẳn nhà bà Phó, dạy dỗ cậu Phước, con bà."
+  },
+  {
+   "file": "voice-parts/s_017.mp3",
+   "start": 79.53,
+   "dur": 5.6,
+   "speech": [
+    79.68,
+    84.6
+   ],
+   "text": "Đốc tờ Trực Ngôn, bác sĩ thật, gọi Xuân là bạn đồng nghiệp và bảo nó đủ tư cách dạy."
+  },
+  {
+   "file": "voice-parts/s_018.mp3",
+   "start": 85.13,
+   "dur": 4.66,
+   "speech": [
+    85.28,
+    89.44
+   ],
+   "text": "Còn giữa Xuân với bà chủ nhà thì, nói kín một câu, đã thành tình nhân."
+  },
+  {
+   "file": "voice-parts/s_019.mp3",
+   "start": 89.79,
+   "dur": 4.97,
+   "speech": [
+    89.94,
+    94.62
+   ],
+   "text": "Nó tự giới thiệu: nguyên sinh viên trường thuốc, giáo sư quần vợt, giám đốc hiệu Âu Hoá."
+  },
+  {
+   "file": "voice-parts/s_020.mp3",
+   "start": 94.76,
+   "dur": 2.73,
+   "speech": [
+    94.9,
+    97.26
+   ],
+   "text": "Mới hôm nào còn phủi bụi ma-nơ-canh ở đó."
+  },
+  {
+   "file": "voice-parts/s_021.mp3",
+   "start": 97.49,
+   "dur": 3.9,
+   "speech": [
+    97.64,
+    101.26
+   ],
+   "text": "Chỉ có điều, chuyện nó từng nhặt banh, thổi loa thì đang có người đem đi kể."
+  }
+ ]
+}

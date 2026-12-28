@@ -1,0 +1,1707 @@
+{
+ "s_001.mp3": {
+  "text": "Ra khỏi bóp cảnh sát, Xuân Tóc Đỏ được bà Phó Đoan, giàu có, cho việc làm ở tiệm may Âu Hoá, tiệm của vợ chồng Văn Minh, cháu gọi bà bằng dì.",
+  "words": [
+   {
+    "w": "Ra",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "khỏi",
+    "start": 0.2,
+    "end": 0.44
+   },
+   {
+    "w": "bóp",
+    "start": 0.44,
+    "end": 0.62
+   },
+   {
+    "w": "cảnh",
+    "start": 0.62,
+    "end": 0.84
+   },
+   {
+    "w": "sát,",
+    "start": 0.84,
+    "end": 1.08
+   },
+   {
+    "w": "Xuân",
+    "start": 1.4,
+    "end": 1.54
+   },
+   {
+    "w": "Tóc",
+    "start": 1.54,
+    "end": 1.74
+   },
+   {
+    "w": "Đỏ",
+    "start": 1.74,
+    "end": 2.0
+   },
+   {
+    "w": "được",
+    "start": 2.0,
+    "end": 2.22
+   },
+   {
+    "w": "bà",
+    "start": 2.22,
+    "end": 2.42
+   },
+   {
+    "w": "Phó",
+    "start": 2.42,
+    "end": 2.64
+   },
+   {
+    "w": "Đoan,",
+    "start": 2.64,
+    "end": 2.94
+   },
+   {
+    "w": "giàu",
+    "start": 3.2,
+    "end": 3.4
+   },
+   {
+    "w": "có,",
+    "start": 3.4,
+    "end": 3.62
+   },
+   {
+    "w": "cho",
+    "start": 3.8,
+    "end": 3.92
+   },
+   {
+    "w": "việc",
+    "start": 3.92,
+    "end": 4.1
+   },
+   {
+    "w": "làm",
+    "start": 4.1,
+    "end": 4.3
+   },
+   {
+    "w": "ở",
+    "start": 4.3,
+    "end": 4.46
+   },
+   {
+    "w": "tiệm",
+    "start": 4.46,
+    "end": 4.66
+   },
+   {
+    "w": "may",
+    "start": 4.66,
+    "end": 4.84
+   },
+   {
+    "w": "Âu",
+    "start": 4.84,
+    "end": 5.06
+   },
+   {
+    "w": "Hoá,",
+    "start": 5.06,
+    "end": 5.36
+   },
+   {
+    "w": "tiệm",
+    "start": 5.52,
+    "end": 5.74
+   },
+   {
+    "w": "của",
+    "start": 5.74,
+    "end": 5.9
+   },
+   {
+    "w": "vợ",
+    "start": 5.9,
+    "end": 6.1
+   },
+   {
+    "w": "chồng",
+    "start": 6.1,
+    "end": 6.28
+   },
+   {
+    "w": "Văn",
+    "start": 6.28,
+    "end": 6.46
+   },
+   {
+    "w": "Minh,",
+    "start": 6.46,
+    "end": 6.62
+   },
+   {
+    "w": "cháu",
+    "start": 6.92,
+    "end": 7.14
+   },
+   {
+    "w": "gọi",
+    "start": 7.14,
+    "end": 7.34
+   },
+   {
+    "w": "bà",
+    "start": 7.34,
+    "end": 7.48
+   },
+   {
+    "w": "bằng",
+    "start": 7.48,
+    "end": 7.7
+   },
+   {
+    "w": "dì.",
+    "start": 7.7,
+    "end": 7.9
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Bà gửi nó vào, đổi lại bà xây một cái sân quần vợt ở nhà để dì cháu cùng tập.",
+  "words": [
+   {
+    "w": "Bà",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "gửi",
+    "start": 0.55,
+    "end": 0.81
+   },
+   {
+    "w": "nó",
+    "start": 0.81,
+    "end": 0.95
+   },
+   {
+    "w": "vào,",
+    "start": 0.95,
+    "end": 1.25
+   },
+   {
+    "w": "đổi",
+    "start": 1.53,
+    "end": 1.69
+   },
+   {
+    "w": "lại",
+    "start": 1.69,
+    "end": 1.87
+   },
+   {
+    "w": "bà",
+    "start": 1.87,
+    "end": 2.05
+   },
+   {
+    "w": "xây",
+    "start": 2.05,
+    "end": 2.29
+   },
+   {
+    "w": "một",
+    "start": 2.29,
+    "end": 2.45
+   },
+   {
+    "w": "cái",
+    "start": 2.45,
+    "end": 2.57
+   },
+   {
+    "w": "sân",
+    "start": 2.57,
+    "end": 2.77
+   },
+   {
+    "w": "quần",
+    "start": 2.77,
+    "end": 2.99
+   },
+   {
+    "w": "vợt",
+    "start": 2.99,
+    "end": 3.23
+   },
+   {
+    "w": "ở",
+    "start": 3.23,
+    "end": 3.35
+   },
+   {
+    "w": "nhà",
+    "start": 3.35,
+    "end": 3.57
+   },
+   {
+    "w": "để",
+    "start": 3.57,
+    "end": 3.77
+   },
+   {
+    "w": "dì",
+    "start": 3.77,
+    "end": 3.93
+   },
+   {
+    "w": "cháu",
+    "start": 3.93,
+    "end": 4.13
+   },
+   {
+    "w": "cùng",
+    "start": 4.13,
+    "end": 4.29
+   },
+   {
+    "w": "tập.",
+    "start": 4.29,
+    "end": 4.49
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Ông chủ Văn Minh đi du học về, không cầm theo mảnh bằng nào.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "chủ",
+    "start": 0.55,
+    "end": 0.73
+   },
+   {
+    "w": "Văn",
+    "start": 0.73,
+    "end": 0.93
+   },
+   {
+    "w": "Minh",
+    "start": 0.93,
+    "end": 1.11
+   },
+   {
+    "w": "đi",
+    "start": 1.11,
+    "end": 1.33
+   },
+   {
+    "w": "du",
+    "start": 1.33,
+    "end": 1.53
+   },
+   {
+    "w": "học",
+    "start": 1.53,
+    "end": 1.71
+   },
+   {
+    "w": "về,",
+    "start": 1.71,
+    "end": 1.99
+   },
+   {
+    "w": "không",
+    "start": 2.21,
+    "end": 2.33
+   },
+   {
+    "w": "cầm",
+    "start": 2.33,
+    "end": 2.53
+   },
+   {
+    "w": "theo",
+    "start": 2.53,
+    "end": 2.69
+   },
+   {
+    "w": "mảnh",
+    "start": 2.69,
+    "end": 2.89
+   },
+   {
+    "w": "bằng",
+    "start": 2.89,
+    "end": 3.07
+   },
+   {
+    "w": "nào.",
+    "start": 3.07,
+    "end": 3.29
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Đứng trước cửa tiệm, Xuân không đọc nổi chữ tân thời trên biển hiệu.",
+  "words": [
+   {
+    "w": "Đứng",
+    "start": 0.15,
+    "end": 0.43
+   },
+   {
+    "w": "trước",
+    "start": 0.43,
+    "end": 0.61
+   },
+   {
+    "w": "cửa",
+    "start": 0.61,
+    "end": 0.85
+   },
+   {
+    "w": "tiệm,",
+    "start": 0.85,
+    "end": 1.15
+   },
+   {
+    "w": "Xuân",
+    "start": 1.43,
+    "end": 1.65
+   },
+   {
+    "w": "không",
+    "start": 1.65,
+    "end": 1.93
+   },
+   {
+    "w": "đọc",
+    "start": 1.93,
+    "end": 2.15
+   },
+   {
+    "w": "nổi",
+    "start": 2.15,
+    "end": 2.33
+   },
+   {
+    "w": "chữ",
+    "start": 2.33,
+    "end": 2.53
+   },
+   {
+    "w": "tân",
+    "start": 2.53,
+    "end": 2.75
+   },
+   {
+    "w": "thời",
+    "start": 2.75,
+    "end": 2.99
+   },
+   {
+    "w": "trên",
+    "start": 2.99,
+    "end": 3.19
+   },
+   {
+    "w": "biển",
+    "start": 3.19,
+    "end": 3.39
+   },
+   {
+    "w": "hiệu.",
+    "start": 3.39,
+    "end": 3.63
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Người đóng biển cũng rối, vì một miếng gỗ tam giác, xoay chiều này là chữ A, xoay chiều kia tính là chữ U, nhìn mà hoa mắt.",
+  "words": [
+   {
+    "w": "Người",
+    "start": 0.15,
+    "end": 0.47
+   },
+   {
+    "w": "đóng",
+    "start": 0.47,
+    "end": 0.67
+   },
+   {
+    "w": "biển",
+    "start": 0.67,
+    "end": 0.83
+   },
+   {
+    "w": "cũng",
+    "start": 0.83,
+    "end": 0.99
+   },
+   {
+    "w": "rối,",
+    "start": 0.99,
+    "end": 1.35
+   },
+   {
+    "w": "vì",
+    "start": 1.55,
+    "end": 1.91
+   },
+   {
+    "w": "một",
+    "start": 1.91,
+    "end": 2.07
+   },
+   {
+    "w": "miếng",
+    "start": 2.07,
+    "end": 2.23
+   },
+   {
+    "w": "gỗ",
+    "start": 2.23,
+    "end": 2.45
+   },
+   {
+    "w": "tam",
+    "start": 2.45,
+    "end": 2.67
+   },
+   {
+    "w": "giác,",
+    "start": 2.67,
+    "end": 2.97
+   },
+   {
+    "w": "xoay",
+    "start": 3.37,
+    "end": 3.53
+   },
+   {
+    "w": "chiều",
+    "start": 3.53,
+    "end": 3.73
+   },
+   {
+    "w": "này",
+    "start": 3.73,
+    "end": 3.89
+   },
+   {
+    "w": "là",
+    "start": 3.89,
+    "end": 4.03
+   },
+   {
+    "w": "chữ",
+    "start": 4.03,
+    "end": 4.23
+   },
+   {
+    "w": "A,",
+    "start": 4.23,
+    "end": 4.43
+   },
+   {
+    "w": "xoay",
+    "start": 4.71,
+    "end": 4.97
+   },
+   {
+    "w": "chiều",
+    "start": 4.97,
+    "end": 5.13
+   },
+   {
+    "w": "kia",
+    "start": 5.13,
+    "end": 5.37
+   },
+   {
+    "w": "tính",
+    "start": 5.37,
+    "end": 5.57
+   },
+   {
+    "w": "là",
+    "start": 5.57,
+    "end": 5.71
+   },
+   {
+    "w": "chữ",
+    "start": 5.71,
+    "end": 5.89
+   },
+   {
+    "w": "U,",
+    "start": 5.89,
+    "end": 6.07
+   },
+   {
+    "w": "nhìn",
+    "start": 6.39,
+    "end": 6.57
+   },
+   {
+    "w": "mà",
+    "start": 6.57,
+    "end": 6.71
+   },
+   {
+    "w": "hoa",
+    "start": 6.71,
+    "end": 6.91
+   },
+   {
+    "w": "mắt.",
+    "start": 6.91,
+    "end": 7.07
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Việc đầu tiên của Xuân trong cuộc cải cách xã hội là cầm chổi phất trần phủi bụi mấy con ma-nơ-canh.",
+  "words": [
+   {
+    "w": "Việc",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "đầu",
+    "start": 0.55,
+    "end": 0.71
+   },
+   {
+    "w": "tiên",
+    "start": 0.71,
+    "end": 1.03
+   },
+   {
+    "w": "của",
+    "start": 1.03,
+    "end": 1.19
+   },
+   {
+    "w": "Xuân",
+    "start": 1.19,
+    "end": 1.41
+   },
+   {
+    "w": "trong",
+    "start": 1.41,
+    "end": 1.61
+   },
+   {
+    "w": "cuộc",
+    "start": 1.61,
+    "end": 1.79
+   },
+   {
+    "w": "cải",
+    "start": 1.79,
+    "end": 1.97
+   },
+   {
+    "w": "cách",
+    "start": 1.97,
+    "end": 2.07
+   },
+   {
+    "w": "xã",
+    "start": 2.07,
+    "end": 2.29
+   },
+   {
+    "w": "hội",
+    "start": 2.29,
+    "end": 2.49
+   },
+   {
+    "w": "là",
+    "start": 2.49,
+    "end": 2.73
+   },
+   {
+    "w": "cầm",
+    "start": 2.73,
+    "end": 3.01
+   },
+   {
+    "w": "chổi",
+    "start": 3.01,
+    "end": 3.29
+   },
+   {
+    "w": "phất",
+    "start": 3.29,
+    "end": 3.49
+   },
+   {
+    "w": "trần",
+    "start": 3.49,
+    "end": 3.69
+   },
+   {
+    "w": "phủi",
+    "start": 3.69,
+    "end": 3.95
+   },
+   {
+    "w": "bụi",
+    "start": 3.95,
+    "end": 4.15
+   },
+   {
+    "w": "mấy",
+    "start": 4.15,
+    "end": 4.33
+   },
+   {
+    "w": "con",
+    "start": 4.33,
+    "end": 4.51
+   },
+   {
+    "w": "ma-nơ-canh.",
+    "start": 4.51,
+    "end": 4.71
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Trong tiệm, bộ đồ nào cũng có tên riêng: Lời hứa, Chinh phục, Dậy thì, Ngây thơ.",
+  "words": [
+   {
+    "w": "Trong",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "tiệm,",
+    "start": 0.55,
+    "end": 0.81
+   },
+   {
+    "w": "bộ",
+    "start": 0.97,
+    "end": 1.05
+   },
+   {
+    "w": "đồ",
+    "start": 1.05,
+    "end": 1.19
+   },
+   {
+    "w": "nào",
+    "start": 1.19,
+    "end": 1.35
+   },
+   {
+    "w": "cũng",
+    "start": 1.35,
+    "end": 1.57
+   },
+   {
+    "w": "có",
+    "start": 1.57,
+    "end": 1.73
+   },
+   {
+    "w": "tên",
+    "start": 1.73,
+    "end": 1.91
+   },
+   {
+    "w": "riêng:",
+    "start": 1.91,
+    "end": 2.19
+   },
+   {
+    "w": "Lời",
+    "start": 2.35,
+    "end": 2.45
+   },
+   {
+    "w": "hứa,",
+    "start": 2.45,
+    "end": 2.81
+   },
+   {
+    "w": "Chinh",
+    "start": 2.95,
+    "end": 3.09
+   },
+   {
+    "w": "phục,",
+    "start": 3.09,
+    "end": 3.33
+   },
+   {
+    "w": "Dậy",
+    "start": 3.59,
+    "end": 3.75
+   },
+   {
+    "w": "thì,",
+    "start": 3.75,
+    "end": 3.95
+   },
+   {
+    "w": "Ngây",
+    "start": 3.95,
+    "end": 4.31
+   },
+   {
+    "w": "thơ.",
+    "start": 4.31,
+    "end": 4.53
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Nhớ giúp mình bộ Ngây thơ.",
+  "words": [
+   {
+    "w": "Nhớ",
+    "start": 0.15,
+    "end": 0.53
+   },
+   {
+    "w": "giúp",
+    "start": 0.53,
+    "end": 0.69
+   },
+   {
+    "w": "mình",
+    "start": 0.69,
+    "end": 0.87
+   },
+   {
+    "w": "bộ",
+    "start": 0.87,
+    "end": 1.07
+   },
+   {
+    "w": "Ngây",
+    "start": 1.07,
+    "end": 1.27
+   },
+   {
+    "w": "thơ.",
+    "start": 1.27,
+    "end": 1.49
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Xuân vừa phủi bụi vừa đọc to mấy cái tên, thuộc làu như con vẹt.",
+  "words": [
+   {
+    "w": "Xuân",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "vừa",
+    "start": 0.55,
+    "end": 0.75
+   },
+   {
+    "w": "phủi",
+    "start": 0.75,
+    "end": 1.03
+   },
+   {
+    "w": "bụi",
+    "start": 1.03,
+    "end": 1.27
+   },
+   {
+    "w": "vừa",
+    "start": 1.27,
+    "end": 1.45
+   },
+   {
+    "w": "đọc",
+    "start": 1.45,
+    "end": 1.65
+   },
+   {
+    "w": "to",
+    "start": 1.65,
+    "end": 1.85
+   },
+   {
+    "w": "mấy",
+    "start": 1.85,
+    "end": 2.09
+   },
+   {
+    "w": "cái",
+    "start": 2.09,
+    "end": 2.19
+   },
+   {
+    "w": "tên,",
+    "start": 2.19,
+    "end": 2.45
+   },
+   {
+    "w": "thuộc",
+    "start": 2.67,
+    "end": 2.99
+   },
+   {
+    "w": "làu",
+    "start": 2.99,
+    "end": 3.23
+   },
+   {
+    "w": "như",
+    "start": 3.23,
+    "end": 3.37
+   },
+   {
+    "w": "con",
+    "start": 3.37,
+    "end": 3.53
+   },
+   {
+    "w": "vẹt.",
+    "start": 3.53,
+    "end": 3.71
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Ông thợ may kiêm nhà mỹ thuật trong tiệm hô hào phụ nữ ăn mặc tân thời, nhưng cấm vợ mình.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "thợ",
+    "start": 0.55,
+    "end": 0.71
+   },
+   {
+    "w": "may",
+    "start": 0.71,
+    "end": 0.93
+   },
+   {
+    "w": "kiêm",
+    "start": 0.93,
+    "end": 1.21
+   },
+   {
+    "w": "nhà",
+    "start": 1.21,
+    "end": 1.39
+   },
+   {
+    "w": "mỹ",
+    "start": 1.39,
+    "end": 1.59
+   },
+   {
+    "w": "thuật",
+    "start": 1.59,
+    "end": 1.81
+   },
+   {
+    "w": "trong",
+    "start": 1.81,
+    "end": 2.01
+   },
+   {
+    "w": "tiệm",
+    "start": 2.01,
+    "end": 2.23
+   },
+   {
+    "w": "hô",
+    "start": 2.23,
+    "end": 2.41
+   },
+   {
+    "w": "hào",
+    "start": 2.41,
+    "end": 2.63
+   },
+   {
+    "w": "phụ",
+    "start": 2.63,
+    "end": 2.85
+   },
+   {
+    "w": "nữ",
+    "start": 2.85,
+    "end": 3.01
+   },
+   {
+    "w": "ăn",
+    "start": 3.01,
+    "end": 3.15
+   },
+   {
+    "w": "mặc",
+    "start": 3.15,
+    "end": 3.33
+   },
+   {
+    "w": "tân",
+    "start": 3.33,
+    "end": 3.51
+   },
+   {
+    "w": "thời,",
+    "start": 3.51,
+    "end": 3.75
+   },
+   {
+    "w": "nhưng",
+    "start": 3.97,
+    "end": 4.31
+   },
+   {
+    "w": "cấm",
+    "start": 4.31,
+    "end": 4.55
+   },
+   {
+    "w": "vợ",
+    "start": 4.55,
+    "end": 4.71
+   },
+   {
+    "w": "mình.",
+    "start": 4.71,
+    "end": 4.91
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Lý lẽ của ông: phụ nữ tân thời là nói vợ con người khác.",
+  "words": [
+   {
+    "w": "Lý",
+    "start": 0.15,
+    "end": 0.49
+   },
+   {
+    "w": "lẽ",
+    "start": 0.49,
+    "end": 0.65
+   },
+   {
+    "w": "của",
+    "start": 0.65,
+    "end": 0.83
+   },
+   {
+    "w": "ông:",
+    "start": 0.83,
+    "end": 1.05
+   },
+   {
+    "w": "phụ",
+    "start": 1.05,
+    "end": 1.29
+   },
+   {
+    "w": "nữ",
+    "start": 1.29,
+    "end": 1.43
+   },
+   {
+    "w": "tân",
+    "start": 1.43,
+    "end": 1.61
+   },
+   {
+    "w": "thời",
+    "start": 1.61,
+    "end": 1.85
+   },
+   {
+    "w": "là",
+    "start": 1.85,
+    "end": 2.01
+   },
+   {
+    "w": "nói",
+    "start": 2.01,
+    "end": 2.17
+   },
+   {
+    "w": "vợ",
+    "start": 2.17,
+    "end": 2.35
+   },
+   {
+    "w": "con",
+    "start": 2.35,
+    "end": 2.53
+   },
+   {
+    "w": "người",
+    "start": 2.53,
+    "end": 2.69
+   },
+   {
+    "w": "khác.",
+    "start": 2.69,
+    "end": 2.91
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Một hôm, một ông phán ở sở dây thép, tức bưu điện, rể nhà Văn Minh, ghé tiệm nói nhỏ với Xuân.",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "hôm,",
+    "start": 0.59,
+    "end": 0.81
+   },
+   {
+    "w": "một",
+    "start": 0.99,
+    "end": 1.07
+   },
+   {
+    "w": "ông",
+    "start": 1.07,
+    "end": 1.21
+   },
+   {
+    "w": "phán",
+    "start": 1.21,
+    "end": 1.55
+   },
+   {
+    "w": "ở",
+    "start": 1.55,
+    "end": 1.77
+   },
+   {
+    "w": "sở",
+    "start": 1.77,
+    "end": 1.99
+   },
+   {
+    "w": "dây",
+    "start": 1.99,
+    "end": 2.19
+   },
+   {
+    "w": "thép,",
+    "start": 2.19,
+    "end": 2.43
+   },
+   {
+    "w": "tức",
+    "start": 2.67,
+    "end": 2.91
+   },
+   {
+    "w": "bưu",
+    "start": 2.91,
+    "end": 3.15
+   },
+   {
+    "w": "điện,",
+    "start": 3.15,
+    "end": 3.35
+   },
+   {
+    "w": "rể",
+    "start": 3.69,
+    "end": 3.85
+   },
+   {
+    "w": "nhà",
+    "start": 3.85,
+    "end": 4.03
+   },
+   {
+    "w": "Văn",
+    "start": 4.03,
+    "end": 4.23
+   },
+   {
+    "w": "Minh,",
+    "start": 4.23,
+    "end": 4.47
+   },
+   {
+    "w": "ghé",
+    "start": 4.79,
+    "end": 5.01
+   },
+   {
+    "w": "tiệm",
+    "start": 5.01,
+    "end": 5.23
+   },
+   {
+    "w": "nói",
+    "start": 5.23,
+    "end": 5.43
+   },
+   {
+    "w": "nhỏ",
+    "start": 5.43,
+    "end": 5.67
+   },
+   {
+    "w": "với",
+    "start": 5.67,
+    "end": 5.83
+   },
+   {
+    "w": "Xuân.",
+    "start": 5.83,
+    "end": 6.05
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Ông tự khai mình bị mọc sừng, nghĩa là bị vợ phản bội.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "tự",
+    "start": 0.59,
+    "end": 0.77
+   },
+   {
+    "w": "khai",
+    "start": 0.77,
+    "end": 1.01
+   },
+   {
+    "w": "mình",
+    "start": 1.01,
+    "end": 1.17
+   },
+   {
+    "w": "bị",
+    "start": 1.17,
+    "end": 1.33
+   },
+   {
+    "w": "mọc",
+    "start": 1.33,
+    "end": 1.53
+   },
+   {
+    "w": "sừng,",
+    "start": 1.53,
+    "end": 1.75
+   },
+   {
+    "w": "nghĩa",
+    "start": 2.01,
+    "end": 2.23
+   },
+   {
+    "w": "là",
+    "start": 2.23,
+    "end": 2.33
+   },
+   {
+    "w": "bị",
+    "start": 2.33,
+    "end": 2.47
+   },
+   {
+    "w": "vợ",
+    "start": 2.47,
+    "end": 2.69
+   },
+   {
+    "w": "phản",
+    "start": 2.69,
+    "end": 2.91
+   },
+   {
+    "w": "bội.",
+    "start": 2.91,
+    "end": 3.15
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Rồi ông đặt hàng: tôi thuê ngài một chục bạc, hễ gặp tôi thì ngài chỉ mặt mà nói đúng câu ấy.",
+  "words": [
+   {
+    "w": "Rồi",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "ông",
+    "start": 0.59,
+    "end": 0.85
+   },
+   {
+    "w": "đặt",
+    "start": 0.85,
+    "end": 1.05
+   },
+   {
+    "w": "hàng:",
+    "start": 1.05,
+    "end": 1.29
+   },
+   {
+    "w": "tôi",
+    "start": 1.57,
+    "end": 1.85
+   },
+   {
+    "w": "thuê",
+    "start": 1.85,
+    "end": 2.09
+   },
+   {
+    "w": "ngài",
+    "start": 2.09,
+    "end": 2.29
+   },
+   {
+    "w": "một",
+    "start": 2.29,
+    "end": 2.45
+   },
+   {
+    "w": "chục",
+    "start": 2.45,
+    "end": 2.63
+   },
+   {
+    "w": "bạc,",
+    "start": 2.63,
+    "end": 2.91
+   },
+   {
+    "w": "hễ",
+    "start": 3.09,
+    "end": 3.27
+   },
+   {
+    "w": "gặp",
+    "start": 3.27,
+    "end": 3.47
+   },
+   {
+    "w": "tôi",
+    "start": 3.47,
+    "end": 3.69
+   },
+   {
+    "w": "thì",
+    "start": 3.69,
+    "end": 3.85
+   },
+   {
+    "w": "ngài",
+    "start": 3.85,
+    "end": 4.15
+   },
+   {
+    "w": "chỉ",
+    "start": 4.15,
+    "end": 4.33
+   },
+   {
+    "w": "mặt",
+    "start": 4.33,
+    "end": 4.59
+   },
+   {
+    "w": "mà",
+    "start": 4.59,
+    "end": 4.77
+   },
+   {
+    "w": "nói",
+    "start": 4.77,
+    "end": 4.95
+   },
+   {
+    "w": "đúng",
+    "start": 4.95,
+    "end": 5.15
+   },
+   {
+    "w": "câu",
+    "start": 5.15,
+    "end": 5.37
+   },
+   {
+    "w": "ấy.",
+    "start": 5.37,
+    "end": 5.49
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Chuyện người ta giấu còn không kịp, ông này bỏ tiền thuê người thông báo.",
+  "words": [
+   {
+    "w": "Chuyện",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "người",
+    "start": 0.55,
+    "end": 0.69
+   },
+   {
+    "w": "ta",
+    "start": 0.69,
+    "end": 0.83
+   },
+   {
+    "w": "giấu",
+    "start": 0.83,
+    "end": 1.09
+   },
+   {
+    "w": "còn",
+    "start": 1.09,
+    "end": 1.29
+   },
+   {
+    "w": "không",
+    "start": 1.29,
+    "end": 1.49
+   },
+   {
+    "w": "kịp,",
+    "start": 1.49,
+    "end": 1.81
+   },
+   {
+    "w": "ông",
+    "start": 2.11,
+    "end": 2.33
+   },
+   {
+    "w": "này",
+    "start": 2.33,
+    "end": 2.47
+   },
+   {
+    "w": "bỏ",
+    "start": 2.47,
+    "end": 2.69
+   },
+   {
+    "w": "tiền",
+    "start": 2.69,
+    "end": 2.95
+   },
+   {
+    "w": "thuê",
+    "start": 2.95,
+    "end": 3.23
+   },
+   {
+    "w": "người",
+    "start": 3.23,
+    "end": 3.39
+   },
+   {
+    "w": "thông",
+    "start": 3.39,
+    "end": 3.59
+   },
+   {
+    "w": "báo.",
+    "start": 3.59,
+    "end": 3.81
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Ông đưa trước năm đồng, còn nợ năm đồng.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "đưa",
+    "start": 0.59,
+    "end": 0.77
+   },
+   {
+    "w": "trước",
+    "start": 0.77,
+    "end": 0.93
+   },
+   {
+    "w": "năm",
+    "start": 0.93,
+    "end": 1.11
+   },
+   {
+    "w": "đồng,",
+    "start": 1.11,
+    "end": 1.33
+   },
+   {
+    "w": "còn",
+    "start": 1.49,
+    "end": 1.57
+   },
+   {
+    "w": "nợ",
+    "start": 1.57,
+    "end": 1.75
+   },
+   {
+    "w": "năm",
+    "start": 1.75,
+    "end": 1.93
+   },
+   {
+    "w": "đồng.",
+    "start": 1.93,
+    "end": 2.19
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Món nợ này mình ghi sổ, lát đòi.",
+  "words": [
+   {
+    "w": "Món",
+    "start": 0.11,
+    "end": 0.27
+   },
+   {
+    "w": "nợ",
+    "start": 0.27,
+    "end": 0.45
+   },
+   {
+    "w": "này",
+    "start": 0.45,
+    "end": 0.63
+   },
+   {
+    "w": "mình",
+    "start": 0.63,
+    "end": 0.83
+   },
+   {
+    "w": "ghi",
+    "start": 0.83,
+    "end": 1.03
+   },
+   {
+    "w": "sổ,",
+    "start": 1.03,
+    "end": 1.27
+   },
+   {
+    "w": "lát",
+    "start": 1.51,
+    "end": 1.71
+   },
+   {
+    "w": "đòi.",
+    "start": 1.71,
+    "end": 1.97
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Xuân đem tiền đi may Âu phục.",
+  "words": [
+   {
+    "w": "Xuân",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "đem",
+    "start": 0.59,
+    "end": 0.87
+   },
+   {
+    "w": "tiền",
+    "start": 0.87,
+    "end": 1.13
+   },
+   {
+    "w": "đi",
+    "start": 1.13,
+    "end": 1.27
+   },
+   {
+    "w": "may",
+    "start": 1.27,
+    "end": 1.43
+   },
+   {
+    "w": "Âu",
+    "start": 1.43,
+    "end": 1.63
+   },
+   {
+    "w": "phục.",
+    "start": 1.63,
+    "end": 1.81
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Trong bụng nó hô thầm: vạn tuế những người chồng mọc sừng!",
+  "words": [
+   {
+    "w": "Trong",
+    "start": 0.15,
+    "end": 0.57
+   },
+   {
+    "w": "bụng",
+    "start": 0.57,
+    "end": 0.75
+   },
+   {
+    "w": "nó",
+    "start": 0.75,
+    "end": 0.93
+   },
+   {
+    "w": "hô",
+    "start": 0.93,
+    "end": 1.13
+   },
+   {
+    "w": "thầm:",
+    "start": 1.13,
+    "end": 1.45
+   },
+   {
+    "w": "vạn",
+    "start": 1.83,
+    "end": 1.99
+   },
+   {
+    "w": "tuế",
+    "start": 1.99,
+    "end": 2.23
+   },
+   {
+    "w": "những",
+    "start": 2.23,
+    "end": 2.39
+   },
+   {
+    "w": "người",
+    "start": 2.39,
+    "end": 2.67
+   },
+   {
+    "w": "chồng",
+    "start": 2.67,
+    "end": 2.91
+   },
+   {
+    "w": "mọc",
+    "start": 2.91,
+    "end": 3.17
+   },
+   {
+    "w": "sừng!",
+    "start": 3.17,
+    "end": 3.35
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Mà năm đồng còn lại, ông phán vẫn chưa trả.",
+  "words": [
+   {
+    "w": "Mà",
+    "start": 0.09,
+    "end": 0.49
+   },
+   {
+    "w": "năm",
+    "start": 0.49,
+    "end": 0.65
+   },
+   {
+    "w": "đồng",
+    "start": 0.65,
+    "end": 0.87
+   },
+   {
+    "w": "còn",
+    "start": 0.87,
+    "end": 1.05
+   },
+   {
+    "w": "lại,",
+    "start": 1.05,
+    "end": 1.29
+   },
+   {
+    "w": "ông",
+    "start": 1.55,
+    "end": 1.65
+   },
+   {
+    "w": "phán",
+    "start": 1.65,
+    "end": 1.91
+   },
+   {
+    "w": "vẫn",
+    "start": 1.91,
+    "end": 2.09
+   },
+   {
+    "w": "chưa",
+    "start": 2.09,
+    "end": 2.29
+   },
+   {
+    "w": "trả.",
+    "start": 2.29,
+    "end": 2.53
+   }
+  ]
+ }
+}

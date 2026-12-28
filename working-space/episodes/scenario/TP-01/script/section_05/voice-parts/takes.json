@@ -1,0 +1,286 @@
+{
+ "bb3a0f72d49e": {
+  "voice": "Phạm Tuyên",
+  "text": "Cô Tuyết, em gái Văn Minh, muốn thoát đám đã dạm hỏi, nên nhờ Xuân Tóc Đỏ, đốc tờ dỏm, giả vờ tán tỉnh mình cho thiên hạ đồn.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "đốc→đúc"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "dỏm→giòm"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "đốc tờ dỏm→dr dòm"
+    ]
+   }
+  }
+ },
+ "7918adf77350": {
+  "voice": "Phạm Tuyên",
+  "text": "Thế là quan đốc Xuân nhận thêm một vai mới: người yêu giả.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "quan→quán",
+     "vai→vài"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "vai→vài"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "83037bff0511": {
+  "voice": "Phạm Tuyên",
+  "text": "Đôi người yêu giả ra khách sạn Bồng Lai bên hồ, khách sạn của ông chủ từng trả Xuân hai hào một ngày để thổi loa.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "a4dffd2c8edc": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi một thi sĩ xuất hiện, đem thơ ra theo đuổi cô Tuyết.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "2ae37c7c5742": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân không biết làm thơ, nhưng nó thuộc quảng cáo. Nó ngâm đáp nguyên bài bán thuốc cảm, có câu: nhức đầu giải cảm liệu đời dùng ngay.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "788fdb632814": {
+  "voice": "Phạm Tuyên",
+  "text": "Thi sĩ nghe xong, xin hàng.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "thi→thì",
+     "hàng→hạc"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "5f1a91eda251": {
+  "voice": "Phạm Tuyên",
+  "text": "Cô Tuyết khen thơ trào phúng như Tú Mỡ, rồi hỏi sao nghe nhiều mùi thuốc thế.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "tú→tủ"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "ca3f60e98ea0": {
+  "voice": "Phạm Tuyên",
+  "text": "Hỏi xong cô tự trả lời luôn: vì anh học trường thuốc, thơ cũng phải có mùi khoa học.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "5def5974ec06": {
+  "voice": "Phạm Tuyên",
+  "text": "Trong lúc đó, cái sân quần bà Phó hứa đã xây xong, tốn gần tám trăm bạc.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "1cf02916046c": {
+  "voice": "Phạm Tuyên",
+  "text": "Ngày khánh thành, lưới sân đang phơi quần của bà. Bà vú già giải thích: gọi là sân quần thì ai chả tưởng để phơi quần.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "vú già→vũ gia"
+    ]
+   },
+   "2": {
+    "wrong": 4,
+    "miss": [
+     "ngày→ngay",
+     "lưới→lười",
+     "vú già→vũ gia"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "lưới→lời",
+     "vú già→vũ gia"
+    ]
+   },
+   "4": {
+    "wrong": 5,
+    "miss": [
+     "ngày→ngay",
+     "thành lưới→thanh lười",
+     "vú già→vũ gia"
+    ]
+   },
+   "5": {
+    "wrong": 2,
+    "miss": [
+     "vú già→vũ gia"
+    ]
+   },
+   "6": {
+    "wrong": 2,
+    "miss": [
+     "ngày→này",
+     "già→ra"
+    ]
+   }
+  }
+ },
+ "b5fb50e110b2": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi cụ Hồng cãi nhau với vợ, tức mình tuyên bố: tôi sẽ gả con Tuyết cho thằng Xuân.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "826a77d9a0e8": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn Xuân, sinh viên trường thuốc thì ai nỡ bắt đi nhặt banh, nên nó nhảy một bước lên giáo sư quần vợt.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "81c0335621fd": {
+  "voice": "Phạm Tuyên",
+  "text": "Giờ nó mặc sơ mi cộc tay, giày vải trắng, và có hai đứa trẻ nhặt banh cho nó.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "6c72444d61c0": {
+  "voice": "Phạm Tuyên",
+  "text": "Vợ chồng Văn Minh muốn tách nó khỏi cô Tuyết, nên đề nghị cho nó ở hẳn nhà bà Phó, dạy dỗ cậu Phước, con bà.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "muốn→môn"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "e298155da7d8": {
+  "voice": "Phạm Tuyên",
+  "text": "Đốc tờ Trực Ngôn, bác sĩ thật, gọi Xuân là bạn đồng nghiệp và bảo nó đủ tư cách dạy.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "897dfc80e4e3": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn giữa Xuân với bà chủ nhà thì, nói kín một câu, đã thành tình nhân.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "tình→tỉnh"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "cfa50862a09a": {
+  "voice": "Phạm Tuyên",
+  "text": "Nó tự giới thiệu: nguyên sinh viên trường thuốc, giáo sư quần vợt, giám đốc hiệu Âu Hoá. Mới hôm nào còn phủi bụi ma-nơ-canh ở đó. Chỉ có điều, chuyện nó từng nhặt banh, thổi loa thì đang có người đem đi kể.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "vợt→vật",
+     "hoá→hòa"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "âu→ô",
+     "mới→mời",
+     "thổi→hồi"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "vợt→vật",
+     "nhặt→nhập"
+    ]
+   },
+   "4": {
+    "wrong": 1,
+    "miss": [
+     "nó→đó"
+    ]
+   }
+  }
+ }
+}

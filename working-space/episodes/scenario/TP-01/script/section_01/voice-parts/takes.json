@@ -1,0 +1,251 @@
+{
+ "a204b4504f12": {
+  "voice": "Phạm Tuyên",
+  "text": "Hơn ba nghìn người đi xem một trận quần vợt, và đấu thủ nước nhà thua. Khán đài la ó, đuổi anh ta về nhà.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "f6aa1acb6fac": {
+  "voice": "Phạm Tuyên",
+  "text": "Một lúc sau, vẫn đám đông ấy hô: sự đại bại vạn tuế! Và anh chàng vừa thua trận được gọi là vĩ nhân.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "d456b10ce584": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy vì sao thua một trận quần vợt mà thành vĩ nhân?",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "210163b8c048": {
+  "voice": "Phạm Tuyên",
+  "text": "Anh chàng đó là Xuân Tóc Đỏ, trong truyện Số Đỏ của Vũ Trọng Phụng. Và đây là đường leo rank của nó.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "phụng→phụ",
+     "leo rank→lioran"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "phụng→phụ",
+     "leo rank→lioran"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "phụng→phụ",
+     "leo rank→liêu răng"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "leo rank→liorang"
+    ]
+   },
+   "5": {
+    "wrong": 2,
+    "miss": [
+     "leo rank→liêu ren"
+    ]
+   },
+   "6": {
+    "wrong": 2,
+    "miss": [
+     "leo rank→liorang"
+    ]
+   }
+  }
+ },
+ "d3c6f43bf76c": {
+  "voice": "Phạm Tuyên",
+  "text": "Bậc chót thì mình không đùa. Xuân mồ côi, chín tuổi ở nhờ nhà bác họ, bị nuôi như đầy tớ, mà cả họ còn khen nhà bác biết cưu mang cháu mồ côi.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "mồ→mổ",
+     "cưu→kêu",
+     "mồ→mổ"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "mồ→mổ",
+     "cưu→cứu",
+     "mồ→mổ"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "3f3e98418783": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi nó phạm một lỗi nhìn trộm, bị đánh một trận và bị đuổi đi. Từ đó nó ngủ đầu hè, lấy quả sấu ngoài phố, con cá Hồ Gươm làm bữa.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "trộm→trộn"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "7d56189d4219": {
+  "voice": "Phạm Tuyên",
+  "text": "Nó bán lạc rang, bán báo, chạy hiệu cho rạp hát, bán thuốc trên xe lửa, thổi loa quảng cáo. Nhớ giúp mình cái loa với cái rạp hát.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "rạp→giáp",
+     "với→về",
+     "rạp→giáp"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "6d005502dc13": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi nó lên được một bậc: nhặt banh ở sân quần vợt, làm chừng một năm.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "nhặt→nhạt"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "9f05639fc7ef": {
+  "voice": "Phạm Tuyên",
+  "text": "Một hôm ở vỉa hè gần sân, nó ngồi xem số với một ông thầy già mang chiếu, mang ô, giá mặc cả từ hai hào còn một.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "mang→mắng"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "già→giả"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "58d226de86fe": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông thầy ngắm cái trán, cái quai hàm rồi phán: hậu vận khá, chỉ tiếc tóc không được đen. Tức là số đẹp, nhưng chưa trọn gói.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "e899538fabe5": {
+  "voice": "Phạm Tuyên",
+  "text": "Trước đó ông còn đọc hẳn một câu: tiếng tăm rậy khắp giang sơn một thời. Người nghe câu ấy đang làm nghề nhặt banh.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "nhặt→nhạt"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "380dfcfb5488": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân cũng có mơ ước nghề nghiệp: giá mà có ông bầu, nó sẽ oai như hai danh thủ quần vợt Chim và Giao.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "vợt→vượt"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "vợt→vật"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "vợt→vật"
+    ]
+   }
+  }
+ },
+ "6aa7be31b4b7": {
+  "voice": "Phạm Tuyên",
+  "text": "Ngay chiều đó, nó bị bắt quả tang nhìn trộm một cô đầm thay váy. Ăn tát, mất việc, mất luôn lương tháng.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "5c957c0e294e": {
+  "voice": "Phạm Tuyên",
+  "text": "Được khen số đẹp xong, cái đến trước là thất nghiệp, còn một hào tiền bói thì đã nằm bên ông thầy.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "đến→đêm"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

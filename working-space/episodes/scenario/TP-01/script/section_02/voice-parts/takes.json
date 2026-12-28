@@ -1,0 +1,226 @@
+{
+ "ed533da166f7": {
+  "voice": "Phạm Tuyên",
+  "text": "Vừa mất chân nhặt banh, Xuân Tóc Đỏ quay xe, đi tìm ông thầy số, đòi lại một hào tiền bói.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "7e93458b8c18": {
+  "voice": "Phạm Tuyên",
+  "text": "Trong người nó lúc này, mình tính ra còn chừng chín xu.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "6d2d385f67f0": {
+  "voice": "Phạm Tuyên",
+  "text": "Người đòi, người không trả, giằng co một hồi là cả hai bị giải về bóp cảnh sát.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "co→có"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "11f3635d9590": {
+  "voice": "Phạm Tuyên",
+  "text": "Cái bóp này được giao chỉ tiêu: mỗi năm phải phạt dân đủ năm nghìn đồng.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "6520ceb4edae": {
+  "voice": "Phạm Tuyên",
+  "text": "Dân không phạm đủ lỗi, nên người trong sở quay sang phạt lẫn nhau, ông Cẩm là sếp bị phạt trước. Cái này mình không bịa.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "cẩm→cầm"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "cẩm→cầm",
+     "bịa→bị ạ"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "cẩm→cầm",
+     "bịa→bị ạ"
+    ]
+   }
+  }
+ },
+ "2f7f8275c717": {
+  "voice": "Phạm Tuyên",
+  "text": "Đúng lúc đang đói chỉ tiêu thì có hai vị khách được giải tới. Xuân vào phòng giam còn chê nhỏ như lỗ mũi, rồi khoe mình bị bắt ít ra là lần thứ mười lăm.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "655d8619cf87": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông thầy khai: bẩm quan, nó đánh con ạ. Xuân cãi ngay: không phải đánh, tôi chỉ định bóp cổ. Luật sư nghe xong chắc xin về.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "thầy→thấy"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "cãi→gãi"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "nó→nói"
+    ]
+   }
+  }
+ },
+ "09b6657b84b5": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi nó kể khổ với ông quản, người đang xử vụ này: lão khen tương lai con khá lắm, mà vừa đoán xong con mất việc.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "quản→quảng"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "02afe8d864b6": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông thầy, mười năm nghiên cứu lý số, đáp: tương lai là mai sau, chứ có phải ngay lúc ấy đâu.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "34fd9703a348": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông quản được ông thầy khen tướng, liền xử Xuân thua, phạt một đồng tám.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "liền→liên"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "quản→quảng"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "quản→quảng"
+    ]
+   }
+  }
+ },
+ "fcaa871327c7": {
+  "voice": "Phạm Tuyên",
+  "text": "Mình tính ra, số đó đâu chừng hai mươi lần tiền trong người nó. Phải gom hai mươi anh Xuân mới chuộc nổi một anh Xuân.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "91d1813ef82e": {
+  "voice": "Phạm Tuyên",
+  "text": "Thì bà Phó Đoan bước vào: giàu, đã mất chồng, ví thật to, ô thật bé, tay ôm con chó nhỏ.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "thì→khi",
+     "ví→vì"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "ví→vì",
+     "ô→cô"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "ví→vĩ"
+    ]
+   }
+  }
+ },
+ "051938ddf3f6": {
+  "voice": "Phạm Tuyên",
+  "text": "Bà nộp đủ tiền phạt, nhận nó là người nhà, rồi bảo: anh có việc làm rồi.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "67d067344dc2": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông quản tiễn ra tận cổng, dặn theo: lần sau xin quý khách chiếu cố. Còn cái việc bà Phó vừa hứa là việc gì thì chưa ai hay.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "tiễn→tiện"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "chiếu→chiêu"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

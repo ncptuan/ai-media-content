@@ -1,0 +1,232 @@
+{
+ "29b07be2db43": {
+  "voice": "Phạm Tuyên",
+  "text": "Đám tang cụ tổ xong, Văn Minh phải lo cho tiếng của em gái: không thể để cô lấy một thằng nhặt banh như Xuân Tóc Đỏ.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "tang→tăng"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "nhặt→nhạt"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "nhặt→nhạt"
+    ]
+   }
+  }
+ },
+ "0922faa0de92": {
+  "voice": "Phạm Tuyên",
+  "text": "Giải pháp không phải đổi chú rể, mà là nâng cấp chú rể. Anh ta đưa Xuân đến Tổng cục thể thao, ghi tên làm tài tử quần vợt.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "64d22ba4a66b": {
+  "voice": "Phạm Tuyên",
+  "text": "Báo chí bắt đầu chụp ảnh, gọi nó là hy vọng của Bắc Kỳ, còn Văn Minh làm ông bầu. Ông bầu trong mơ đã tới, mà lại là ông chủ cũ.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "f3809d0efb3b": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân vỗ vai ông bầu, hứa rằng rồi nó sẽ cất nhắc anh lên đường công danh.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "7fc34cc6f7bf": {
+  "voice": "Phạm Tuyên",
+  "text": "Phát đạt rồi, nó không quên ơn: mời ông thầy số đi ăn hiệu cao lâu.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "57fbc926e9ea": {
+  "voice": "Phạm Tuyên",
+  "text": "Trong truyện, lúc này Hà Nội sắp đón hai vị vua, vua nước nhà và vua Xiêm, và sắp có giải quần vợt. Mà chính phủ Xiêm vừa vẽ bản đồ đòi đất đến tận dãy Hoành Sơn.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "giải→giày",
+     "đòi→đói"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "quần→quân"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "4cbcabd923b0": {
+  "voice": "Phạm Tuyên",
+  "text": "Quay lại bàn ăn ở hiệu cao lâu: Xuân nghe bên kia vách người chồng hụt của Tuyết bàn nhét truyền đơn vào túi nó, cho nó vào tù, lỡ giải.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "81876d8ca3fc": {
+  "voice": "Phạm Tuyên",
+  "text": "Cũng ở đó, nó nghe mật thám bàn nhau: ai hô vạn tuế kiểu gì cũng cứ bắt.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "hô→hồ",
+     "bắt→bách"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "95ae40ef578d": {
+  "voice": "Phạm Tuyên",
+  "text": "Xuân còn một vấn đề: nó biết mình kém xa hai nhà vô địch là anh Hải và anh Thụ.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "c5e8596948cd": {
+  "voice": "Phạm Tuyên",
+  "text": "Thế là nó rủ hai anh, hôm đón vua mặc giống hệt nó: quần trắng, sơ mi cộc tay, mũ trắng, cho ra dáng nhà thể thao.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "mi cộc→mì cục"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "227cb3704de7": {
+  "voice": "Phạm Tuyên",
+  "text": "Nó mượn khăn tay trong túi hai anh cho thân mật. Đến khi bị bỏ truyền đơn vào túi, nó chia làm hai, nhét sang túi hai anh, như trả lại mùi soa.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "truyền→chuyến"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "truyền→chuyển"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "042c36de0399": {
+  "voice": "Phạm Tuyên",
+  "text": "Nó lỉnh đi, anh Hải hô vạn tuế, cảnh binh ập tới khám, hai nhà quán quân bị bắt vì truyền đơn chống Xiêm.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "lỉnh→lình"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "624a5e933672": {
+  "voice": "Phạm Tuyên",
+  "text": "Dân tình đồn: chính phủ vừa tóm hai tay quá khích thuộc đảng sơ mi trắng cụt tay.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "quá→qua"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "f4bf3bf50217": {
+  "voice": "Phạm Tuyên",
+  "text": "Sáng thi đấu, hai quán quân vẫn nằm trên sàn gỗ đầy rệp ở sở mật thám, sở cũng không biết mình đang giữ ai.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "quán→quan",
+     "rệp→dẹp",
+     "mật→mặt"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "rệp→dẹp"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "rệp→dẹp"
+    ]
+   }
+  }
+ },
+ "10e25cab9993": {
+  "voice": "Phạm Tuyên",
+  "text": "Đánh không lại thì khỏi đánh, sân giờ còn mỗi mình nó, với nhà vô địch Xiêm ở bên kia lưới.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

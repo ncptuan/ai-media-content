@@ -1,0 +1,59 @@
+{
+ "id": "TP-01",
+ "voice": {
+  "01": {
+   "mark": "8e4bcbea1dd8",
+   "doubt": "4 (leo rank→liorang); 12 (vợt→vượt)"
+  },
+  "02": {
+   "mark": "6aa450f62b48",
+   "doubt": "5 (cẩm→cầm); 7 (thầy→thấy); 10 (liền→liên); 12 (ví→vĩ)"
+  },
+  "03": {
+   "mark": "fc63ce80ccbe",
+   "doubt": "1 (dì→gì); 7 (dậy→dạy); 8 (vẹt→vẻ); 12 (hễ→hãy)"
+  },
+  "04": {
+   "mark": "789b9fd2ed09",
+   "doubt": "1 (thì→thị); 2 (cả→ca); 4 (chưởng→trường); 7 (sác→sắc); 9 (nhặt→nhạt); 10 (thài lài→thải lại); 14 (oán→quán)"
+  },
+  "05": {
+   "mark": "c1f412fc0556",
+   "doubt": "1 (đốc→đúc); 10 (vú già→vũ gia); 17 (nó→đó)"
+  },
+  "06": {
+   "mark": "b621b6132de2",
+   "doubt": "4 (nấc→nức); 5 (thú→phú); 7 (đốc tờ→dr); 12 (min đơ→minder, min toa→mintoa); 17 (nhặt→nhật)"
+  },
+  "07": {
+   "mark": "c850b720e10f",
+   "doubt": "1 (tang→tăng); 14 (rệp→dẹp)"
+  },
+  "08": {
+   "mark": "7da8b91c5974",
+   "doubt": "3 (nhặt→nhật, vợt→vượt, séc→xét, sáu một séc hai→6 1 xét 2, séc ba→xét 3); 4 (hĩ→hỷ); 7 (lốp→lộ); 8 (sỉ→sĩ); 9 (trèo→chào); 10 (mào→màu); 16 (bắc đẩu→bắt đầu, nghị→nghĩ); 19 (nhé→nha)"
+  }
+ },
+ "times": {
+  "giọng": 4696,
+  "kiểm hình": 90,
+  "dựng": 2474,
+  "video dài": 619,
+  "TikTok": 2362,
+  "kiểm gói đăng": 87
+ },
+ "long": "13.3 phút, -14.0 LUFS, đỉnh -2.0 dB",
+ "tiktok": [
+  "phan_01: Phần 1/8, 93.4 giây",
+  "phan_02: Phần 2/8, 85.9 giây",
+  "phan_03: Phần 3/8, 89.1 giây",
+  "phan_04: Phần 4/8, 98.5 giây",
+  "phan_05: Phần 5/8, 102.0 giây",
+  "phan_06: Phần 6/8, 99.4 giây",
+  "phan_07: Phần 7/8, 99.2 giây",
+  "phan_08: Phần 8/8, 133.1 giây"
+ ],
+ "wait": [
+  "[BẠN ĐIỀN LINK]"
+ ]
+}
