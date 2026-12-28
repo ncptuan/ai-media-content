@@ -1,9 +1,9 @@
 # Giai đoạn 1: từ một dòng planning tới Pull Request có đủ lời kể, chia cảnh, tiêu đề, ảnh bìa. Giai đoạn duy nhất dùng Claude.
-# Chạy tay: tab Actions > 1. Nội dung > Run workflow. Chạy theo lịch: 02:00 thứ 4 giờ Việt Nam, chỉ khi biến repo AUTO_CRON = 1.
+# Chạy tay: tab Actions > 1. Nội dung > Run workflow. Chạy theo lịch: 00:17 thứ 4 giờ Việt Nam (cron bên dưới tính theo UTC), chỉ khi biến repo AUTO_CRON = 1.
 name: 1. Nội dung
 on:
   schedule:
-    - cron: "0 19 * * 2"
+    - cron: "17 17 * * 2"
   workflow_dispatch:
     inputs:
       tap:
