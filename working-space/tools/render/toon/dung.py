@@ -2,10 +2,12 @@
 """Dựng một đoạn hoạt hình từ canh.js + giọng đã đọc.
 
   dung.py <đoạn> kiem [--doc]             máy kiểm chữ: quá dài, quá nhỏ, tràn khung, đè nhau, hình đứng im
+  dung.py <đoạn> kiem --nhip              thêm: đổi cảnh quá dày hay lật trang quá nhiều là LỖI (R10.8), dùng khi chia cảnh
   dung.py <đoạn> anh [giây ...] [--doc]   ảnh kiểm (không ghi giây: 2 giây một ảnh, kèm bảng ảnh)
   dung.py <đoạn> video [--doc]            video hoàn chỉnh có tiếng
   dung.py <đoạn> video --doc --tu 8.2 --den 23.6   dựng riêng một khúc
-  dung.py <thư mục có bia.js> bia         ảnh bìa 1280x720 (bia.jpg)
+  dung.py <thư mục có bia.js> bia         ảnh bìa ngang 1280x720 (bia.jpg)
+  dung.py <thư mục có bia.js> bia --doc   ảnh bìa dọc 1080x1920 (bia.jpg)
 Đoạn = thư mục có canh.js, words.json, voice.mp3, voice-parts/timing.json; am.json nếu có nhạc và tiếng động.
 Chưa thu giọng thì kiem và anh vẫn chạy được từ script.vi.txt, với mốc giờ ước lượng.
 Hình dùng chung cả tập để ở <tập>/hinh/*.js. Kết quả nằm trong <đoạn>/build/ (không commit). Thư viện: LEMO_DIR, mặc định ~/lemo-opuscar.
@@ -18,7 +20,9 @@ DAY = Path(__file__).resolve().parent
 LEMO = Path(os.environ.get("LEMO_DIR", Path.home() / "lemo-opuscar"))
 PIN = DAY.parents[1] / "ci" / "lemo.pin"
 CUOI = 0.6            # giây giữ hình sau chữ cuối, để không cắt cụt
-TOC_DO = 4.5          # tiếng mỗi giây lúc đang đọc (chưa tính quãng nghỉ), đo trên hai đoạn thật; chỉ dùng khi chưa có giọng
+CHAM = 0.9            # bằng VIENEU_TEMPO của tools/voice/render_voice.py (test canh hai số này bằng nhau)
+TOC_DO = 4.5 * CHAM   # tiếng mỗi giây lúc đang đọc (chưa tính quãng nghỉ), đo trên hai đoạn thật; chỉ dùng khi chưa có giọng
+CANH_TB, LAT_MAX = 6, 2   # R10.8: mỗi cảnh trung bình ít nhất 6 giây, lật trang tối đa 2 lần mỗi phần
 CAU = re.compile(r"(?<=[.?!…])(?<!\b[A-Z]\.)\s+")     # giống SENTENCE_RE của tools/voice/render_voice.py
 
 
@@ -40,7 +44,7 @@ def uoc_luong(kich_ban: str) -> dict:
     for loi, nghi in cac_cau(kich_ban):
         tu = [{"w": w, "t": round(t + i / TOC_DO, 3), "het": round(t + (i + 1) / TOC_DO, 3)} for i, w in enumerate(loi.split())]
         cau.append({"t": round(t, 3), "loi": loi, "tu": tu})
-        t = tu[-1]["het"] + 0.2 + (0.4 + 0.3 * (nghi - 1) if nghi else 0)
+        t = tu[-1]["het"] + (0.2 + (0.4 + 0.3 * (nghi - 1) if nghi else 0)) / CHAM
     return {"dai": round(t + CUOI, 3), "cau": cau, "uoc_luong": True}
 
 
@@ -75,15 +79,26 @@ def loi_hinh(k: dict) -> tuple[list[str], list[str]]:
     return loi, xem
 
 
+def nhip_canh(k: dict) -> list[str]:
+    """Đổi cảnh có quá dày không (R10.8). Từ kết quả window.KIEM()."""
+    canh, ra = k["canh"], []
+    if len(canh) > 1 and k["dai"] / len(canh) < CANH_TB:
+        ra.append(f"{len(canh)} cảnh trong {k['dai']:.0f} giây, trung bình {k['dai'] / len(canh):.1f} giây một cảnh, cần từ {CANH_TB}: gộp còn tối đa {max(1, int(k['dai'] / CANH_TB))} cảnh (R10.8)")
+    if (lat := [f"{c['t']:.1f}s" for c in canh[1:] if c["chuyen"] == "lat"])[LAT_MAX:]:
+        ra.append(f"lật trang {len(lat)} lần ({', '.join(lat)}), tối đa {LAT_MAX} (R10.8)")
+    return ra
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("doan", type=Path); p.add_argument("viec", choices=["kiem", "anh", "video", "bia"]); p.add_argument("giay", nargs="*")
     p.add_argument("--doc", action="store_true", help="khung dọc 1080x1920 cho TikTok"); p.add_argument("--phan", default="", help="chữ trên cùng của khung dọc, ví dụ 'Phần 3/8'")
     p.add_argument("--tu", type=float, default=0, help="cắt khúc: từ giây"); p.add_argument("--den", type=float, default=0, help="cắt khúc: tới giây")
+    p.add_argument("--nhip", action="store_true", help="kiem: đổi cảnh quá dày là LỖI, không chỉ XEM")
     p.add_argument("--workers", default="3")
     a = p.parse_args()
     doan = a.doan.resolve(); bia = a.viec == "bia"; co = "1080x1920" if a.doc else "1920x1080"
-    khuc = a.tu > 0 or a.den > 0; ten = "bia" if bia else ("doc" if a.doc else "ngang") + (f"-{a.tu:g}-{a.den:g}" if khuc else "")
+    khuc = a.tu > 0 or a.den > 0; ten = "bia" + ("-doc" if a.doc else "") if bia else ("doc" if a.doc else "ngang") + (f"-{a.tu:g}-{a.den:g}" if khuc else "")
     if not (LEMO / "core/render/still.mjs").exists():
         sys.exit(f"Không thấy thư viện vẽ ở {LEMO} (đặt LEMO_DIR)")
     ghim = next((x.split("=", 1)[1].strip() for x in PIN.read_text().splitlines() if x.startswith("LEMO_SHA=")), "") if PIN.exists() else ""
@@ -101,8 +116,8 @@ def main():
             sys.exit(f"{f} trùng tên với file có sẵn của công cụ, đổi tên khác")
         shutil.copy(f, trang / f.name)
     if bia:
-        chay("node", LEMO / "core/render/still.mjs", trang, "0", "--q", "bia=1", "--out", ra, "--prefix", "bia_", cwd=LEMO)
-        chay("ffmpeg", "-y", "-v", "error", "-i", ra / "bia_0.jpg", "-vf", "scale=1280:720:flags=lanczos", "-q:v", "2", doan / "bia.jpg")
+        chay("node", LEMO / "core/render/still.mjs", trang, "0", "--q", "bia=1" + ("&doc=1" if a.doc else ""), "--size", co, "--out", ra, "--prefix", "bia_", cwd=LEMO)
+        chay("ffmpeg", "-y", "-v", "error", "-i", ra / "bia_0.jpg", "-vf", f"scale={'1080:1920' if a.doc else '1280:720'}:flags=lanczos", "-q:v", "2", doan / "bia.jpg")
         print(doan / "bia.jpg"); return
     d = du_lieu(doan); (trang / "data.json").write_text(json.dumps(d, ensure_ascii=False))
     if d.get("uoc_luong"):
@@ -115,7 +130,7 @@ def main():
         r = subprocess.run(["node", str(DAY / "kiem.mjs"), str(trang), co, qs], capture_output=True, text=True, env={**os.environ, "LEMO_DIR": str(LEMO)})
         dong = next((x for x in r.stdout.splitlines() if x.startswith("KIEM ")), None)
         if not dong: sys.exit(f"Trang lỗi:\n{r.stdout}{r.stderr}")
-        loi, xem = loi_hinh(json.loads(dong[5:]))
+        k = json.loads(dong[5:]); loi, xem = loi_hinh(k); (loi if a.nhip else xem).extend(nhip_canh(k))
         for x in loi: print("LỖI ", x)
         for x in xem: print("XEM ", x)
         print(f"{ten}: {len(loi)} lỗi, {len(xem)} chỗ nên nhìn lại"); sys.exit(1 if loi else 0)

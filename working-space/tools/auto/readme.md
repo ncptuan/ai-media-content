@@ -4,7 +4,7 @@ Hai giai đoạn, hai lần chủ kênh duyệt. Merge Pull Request là duyệt.
 
 | Workflow | Khi nào chạy | Làm gì |
 |---|---|---|
-| `1. Nội dung` | Bấm tay; hoặc 00:17 thứ 4 nếu biến repo `AUTO_CRON` = 1 | Hàng chờ dưới 3 tập thì tìm tập mới. Rồi làm tập `⬜` đầu tiên: research, dàn ý, lời, cổng, chia cảnh, gói đăng. Mở PR để duyệt lời |
+| `1. Nội dung` | Bấm tay; hoặc 00:17 thứ 4 nếu biến repo `AUTO_CRON` = 1 | Hàng chờ dưới 3 tập thì tìm tập mới. Rồi làm tập `⬜` đầu tiên: research, dàn ý, lời, cổng, chia cảnh, gói đăng (tiêu đề và bìa cho video dài và từng phần, có phiên khác chấm lại). Mở PR để duyệt lời |
 | `2. Video` | Tự chạy khi PR trên được merge; bấm tay để làm lại hay đọc lại vài dòng | Thu giọng, dựng, ghép, làm bản TikTok từng phần, điền mốc chương. Không gọi Claude. Mở PR để duyệt video |
 | `Tìm tập` | Bấm tay | Chỉ thêm tập vào bảng planning |
 | `Thử máy chủ` | Bấm tay | Chạy khô cả chuỗi bằng tập mẫu, không tốn hạn mức Claude |

@@ -1,8 +1,8 @@
 # Luật kênh Dart Media: kể lại chuyện ai cũng biết, giọng hài
 
-> **Phiên bản 2.1.0, chủ kênh duyệt ngày 27/12/2026.** Thay luật kênh đồng hồ (bản 1.4.0, còn trong lịch sử git). Bản 2.1.0: bỏ Shorts cắt khúc hay; mỗi phần đăng riêng trên TikTok, cả tập đăng YouTube (R10.2, R12.2, R12.6).
+> **Phiên bản 2.3.0, ngày 28/12/2026, theo góp ý của chủ kênh sau tập TP-01.** Thay luật kênh đồng hồ (bản 1.4.0, còn trong lịch sử git). Bản 2.2.0: giọng và hoạt hình chậm lại 10%, ít chuyển cảnh và chuyển êm hơn, video không vào git (R8.7, R10.8, R10.9, R12.1); áp dụng từ TP-02. Bản 2.3.0: thêm R13 về tiêu đề và ảnh bìa, áp dụng cả cho TP-01. Bản 2.1.0: bỏ Shorts cắt khúc hay; mỗi phần đăng riêng trên TikTok, cả tập đăng YouTube (R10.2, R12.2, R12.6).
 > **Dành cho:** chủ kênh và mọi agent làm bất kỳ bước nào.
-> Số R1 đến R12 giữ như cũ vì skill và công cụ đang gọi theo số.
+> Số R1 đến R12 giữ như cũ, R13 là mục mới, vì skill và công cụ đang gọi theo số.
 
 **PHẢI** và **KHÔNG ĐƯỢC** là luật cứng: vi phạm thì tập không qua. **NÊN** là mặc định: làm khác thì ghi lý do vào `decision-log.md` của tập. Con số có dấu (*) là mức tạm đặt, chỉnh sau tập 1.
 
@@ -139,6 +139,7 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 4. Chữ giọng này đọc sai thì đổi cách nói. Đã biết: "goá" bị đọc thành "quá", nên dùng "đã mất chồng" hoặc cách khác đúng truyện. Gặp chữ mới thì thêm vào danh sách ở `tools/voice/`.
 5. Giọng thu xong phải cho máy nghe lại và so với kịch bản. Câu sai thì thu lại riêng câu đó, tối đa 3 lần, rồi đổi chữ.
 6. Tên nước ngoài: viết trong kịch bản theo cách đọc được, trên hình viết đúng tên gốc.
+7. Giọng và hoạt hình chạy ở 0,9 lần tốc độ gốc. Hai con số đặt sẵn trong công cụ, không chỉnh riêng từng tập.
 
 ## R9. Bản quyền và ghi nguồn
 
@@ -158,6 +159,11 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 5. `CREDITS` liệt kê font, giọng, nhạc, mã của bên thứ ba kèm giấy phép.
 6. Chữ trên hình đọc được trên điện thoại: cao tối thiểu 44 px ở khung 1920×1080 (*).
 7. Có bản đồ Việt Nam hoặc Biển Đông thì phải có Hoàng Sa và Trường Sa.
+8. **Ít chuyển cảnh, chuyển êm.** Xem lâu không được nhức mắt.
+   - Mỗi cảnh trung bình ít nhất 6 giây (*). Chỉ đổi cảnh khi truyện đổi nơi chốn hoặc sang một việc khác. Đổi người, đổi ý thì giữ cảnh, cho nhân vật đổi nét mặt, đi vào hay đi ra, thêm đồ vật.
+   - Mặc định cảnh cũ mờ đi, cảnh mới hiện ra tại chỗ. Lật trang (đẩy ngang cả khung) tối đa 2 lần mỗi phần (*), chỉ khi truyện sang nơi khác hoặc lúc khác.
+   - **KHÔNG ĐƯỢC** để cả khung hình trượt ngang liên tục, kể cả bằng cách di chuyển mọi thứ trong cảnh.
+9. **Video và tiếng không vào git.** Thành phẩm nằm trên R2; git chỉ giữ chữ, cảnh và ảnh nhỏ.
 
 ## R11. Cách agent làm việc
 
@@ -178,7 +184,7 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 
 ## R12. Kịch bản
 
-**1. Độ dài.** Một tập 8 đến 12 phút, khoảng 1.800 đến 2.700 tiếng theo tốc độ giọng đang dùng (466 tiếng trong 2 phút 5 giây). Hết chuyện thì dừng, không kéo cho đủ.
+**1. Độ dài.** Một tập 8 đến 12 phút, khoảng 1.600 đến 2.400 tiếng theo tốc độ giọng đang dùng (khoảng 3,3 tiếng mỗi giây, tính cả quãng nghỉ). Hết chuyện thì dừng, không kéo cho đủ.
 
 **2. Bố cục.** Một tập chia 5 đến 8 phần (*), mỗi phần là một thư mục `section_NN`, dựng và sửa riêng được. Mỗi phần cũng là một tập nhỏ trên TikTok, dài khoảng 1 đến 2,5 phút (*).
 
@@ -207,6 +213,17 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 
 ---
 
+## R13. Tiêu đề và ảnh bìa
+
+1. Video dài và **từng phần** đều có tiêu đề riêng và ảnh bìa riêng: bìa ngang 1280×720 cho YouTube, bìa dọc 1080×1920 cho mỗi phần. Đồ của video ngang nằm trong `long/`, của từng phần trong `short/phan_NN/`.
+2. Tiêu đề nêu một việc cụ thể và ngược đời có thật trong video, làm người chưa đọc truyện cũng muốn hỏi "sao lại thế?". Tả chung chung hoặc tóm tắt là chưa đạt. 20 đến 70 ký tự, không viết hoa cả câu.
+3. Bìa vẽ một tình huống: mặt to, nét mặt mạnh, nền màu đậm, chữ to 2 đến 5 tiếng, đọc được khi thu nhỏ. Bìa không theo kiểu nền giấy (R10.1) và luật màu chữ (R6.1).
+4. Chữ trên bìa thêm ý cho tiêu đề, không lặp lại. Các phần trong một tập khác màu, khác tình huống, khác kiểu câu.
+5. **KHÔNG ĐƯỢC** hứa điều video không có, lộ đáp án câu hỏi lớn, hay lấy nỗi khổ và cái chết ra câu khách (R2, R7).
+6. Người chấm là một phiên khác với người viết (R11.1).
+
+---
+
 ## Kiểm trước khi trình chủ kênh
 
 - [ ] Mỗi câu theo truyện trỏ về một mã trong research
@@ -219,6 +236,7 @@ Quần áo, nhà cửa, tiền bạc **NÊN** hợp thời của truyện. Khôn
 - [ ] Không có chữ giọng máy đọc sai
 - [ ] Từng phần xem riêng vẫn hiểu; câu mở và câu kết đạt R12.6
 - [ ] Khác hai tập gần nhất
+- [ ] Video dài và từng phần đủ tiêu đề, ảnh bìa, đã có phiên khác chấm (R13)
 
 ## Khác gì luật kênh đồng hồ
 

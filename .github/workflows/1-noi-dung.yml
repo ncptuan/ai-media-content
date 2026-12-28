@@ -13,7 +13,7 @@ on:
         description: "Dừng sau bước này"
         type: choice
         default: "(chạy hết)"
-        options: ["(chạy hết)", find, research, research-review, outline, outline-review, write, gate, visual-base, scenes, scenes-review, pack]
+        options: ["(chạy hết)", find, research, research-review, outline, outline-review, write, gate, visual-base, scenes, scenes-review, pack, pack-review]
       redo:
         description: "Làm lại bước đã xong hoặc đã lỗi 2 lần, cách nhau bằng dấu phẩy"
         default: ""

@@ -123,12 +123,13 @@ def visual_base(root, ident, part="", thu=False):
     need(tap(root, ident) / "hinh/bang_hinh.md", tap(root, ident) / "hinh/nhan_vat.js")
 
 
-def scenes(root, ident, part="", thu=False):
+def scenes(root, ident, part="", thu=False, nhip=True):
+    """nhip: đổi cảnh quá dày là chưa đạt (R10.8). Giai đoạn 2 không xét, vì hình đã duyệt và ở đó không ai sửa được."""
     s = tap(root, ident) / f"script/section_{part}"
     need(s / "canh.js", s / "am.json", s / "plan.md")
     json.loads((s / "am.json").read_text(encoding="utf-8"))
     dung = root / "working-space/tools/render/toon/dung.py"
-    tool(root, dung, s, "kiem")
+    tool(root, dung, s, "kiem", *(["--nhip"] if nhip and not thu else []))
     tool(root, dung, s, "kiem", "--doc", "--phan", banner(root, ident, s))   # bản TikTok dựng trọn phần
 
 
@@ -147,7 +148,7 @@ def scenes_review(root, ident, part="", thu=False):
     need(tap(root, ident) / "evaluation/hinh.md")
     for s in sections(root, ident):
         try:
-            scenes(root, ident, s.name[-2:])
+            scenes(root, ident, s.name[-2:], thu)
         except NotMet as exc:
             raise NotMet(f"{s.name}: {exc}") from exc
 
@@ -156,6 +157,11 @@ def pack(root, ident, part="", thu=False):
     tool(root, skill(root, "channel-publish-pack", "check_pack.py"), ident, "--truoc-dung")
 
 
+def pack_review(root, ident, part="", thu=False):
+    has(tap(root, ident) / "evaluation/goi-dang.md", "## Đã chấm")
+    pack(root, ident)
+
+
 CHECKS = {"find": find, "research": research, "research-review": research_review, "outline": outline, "outline-review": outline_review,
           "write": script, "apply": script, "listen": listen, "honesty": honesty, "visual-base": visual_base, "scenes": scenes,
-          "scenes-review": scenes_review, "pack": pack}
+          "scenes-review": scenes_review, "pack": pack, "pack-review": pack_review}

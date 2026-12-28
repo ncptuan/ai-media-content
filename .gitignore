@@ -1,10 +1,11 @@
-# Thành phẩm ghép của mỗi chương. Giữ voice-parts/ và video-parts/.
-working-space/episodes/scenario/*/script/section_*/voice.mp3
-working-space/episodes/scenario/*/script/section_*/video.mp4
-working-space/episodes/scenario/*/script/section_*/video-yt.mp4
-working-space/episodes/scenario/*/script/section_*/side.mp4
-working-space/publish/media/*/short/*/video.mp4
-working-space/publish/media/*/long/video.mp4
+# Video và tiếng không bao giờ vào git, ở bất kỳ thư mục nào: thành phẩm nằm trên R2 (stage2.py get <ID> để tải về)
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.m4a
+*.wav
+
 working-space/tools/voice/test/*
 working-space/episodes/scenario/*/script/*/video-parts/*
 # File sinh ra tự động và file riêng tư
@@ -13,21 +14,14 @@ __pycache__/
 .DS_Store
 .env
 
-# Giọng đọc từng câu: file lớn, lưu ở R2. Giữ lại .txt và .json (văn bản)
-working-space/episodes/scenario/*/script/*/voice-parts/*.mp3
-
 # Kết quả dựng hoạt hình và các bản đọc thử của giọng
 working-space/episodes/scenario/*/script/*/build/
 working-space/episodes/scenario/*/script/*/voice-parts/takes/
-working-space/publish/media/*/bia/build/
+working-space/publish/media/**/build/
 
 # Đoạn mẫu để chủ kênh xem kiểu hình: chỉ giữ kịch bản, cảnh và mốc giờ
-working-space/episodes/scenario/*/doan-mau/*.mp3
-working-space/episodes/scenario/*/doan-mau/*.mp4
-working-space/episodes/scenario/*/doan-mau/*.wav
 working-space/episodes/scenario/*/doan-mau/build/
 working-space/episodes/scenario/*/doan-mau/voice-parts/takes/
-working-space/episodes/scenario/*/doan-mau/voice-parts/*.mp3
 
 # Kết quả dựng thử trên tập mẫu của test
 tests/auto/tap_mau/**/build/

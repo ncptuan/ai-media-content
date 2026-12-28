@@ -39,6 +39,28 @@ def kiem_caption(d: str, i: int, n: int, phong_tac: bool) -> list[str]:
     return loi
 
 
+def kiem_tieu_de(ds: list[tuple[str, str]]) -> list[str]:
+    """[(tên file, tiêu đề)], video dài đứng đầu. Bắt lỗi máy đếm được; hay hay dở do bước chấm quyết."""
+    loi, da = [], {}
+    for f, t in ds:
+        if not 20 <= len(t) <= 70: loi.append(f"{f}: {len(t)} ký tự, cần 20 đến 70 để không bị cắt")
+        if "\n" in t: loi.append(f"{f}: chỉ được một dòng")
+        if t.isupper(): loi.append(f"{f}: không viết hoa cả câu (R13)")
+        if re.search(r"\bphần \d", t, re.I): loi.append(f"{f}: đừng để số phần trong tiêu đề, số phần đã có trên bìa và trong caption (R13)")
+        if (k := t.lower()) in da: loi.append(f"{f}: trùng tiêu đề với {da[k]}")
+        da.setdefault(k, f)
+    return loi
+
+
+def kiem_bia(f: Path, co: str, ten: str) -> list[str]:
+    if not f.exists(): return [f"thiếu {ten}"]
+    loi = []
+    if (that := co_jpg(f)) != co: loi.append(f"{ten}: cỡ {that}, cần {co}")
+    if f.stat().st_size > 2_000_000: loi.append(f"{ten}: trên 2 MB")
+    if not f.with_name("bia.js").exists(): loi.append(f"{ten}: thiếu bia.js để vẽ lại")
+    return loi
+
+
 def co_jpg(f: Path) -> str:
     """"rộng,cao" đọc thẳng từ file JPEG, chuỗi rỗng nếu không phải JPEG. Không gọi ffprobe: bước chọn tập trên GitHub không cài ffmpeg."""
     b = f.read_bytes(); i = 2
@@ -57,24 +79,20 @@ def main() -> int:
     def doc(f):
         if not f.exists(): loi.append(f"thiếu {f.relative_to(out)}"); return ""
         return f.read_text().strip()
-    def ten(f):
-        t = doc(f)
-        if t and not 20 <= len(t) <= 70: loi.append(f"{f.relative_to(out)}: {len(t)} ký tự, cần 20 đến 70 để không bị cắt")
-    ten(out / "long/title.txt"); m = "null" if truoc else doc(out / "long/moc.json"); d = doc(out / "long/description.txt")
+    tieu_de = [("long/title.txt", doc(out / "long/title.txt"))]; m = "null" if truoc else doc(out / "long/moc.json"); d = doc(out / "long/description.txt")
     ol = (tap / "outline.md").read_text() if (tap / "outline.md").exists() else ""
     khung = re.search(r"Khung:\**\s*(.+)", ol)
     ke_xau = bool(khung and "kẻ xấu" in khung.group(1).lower())
     if d and m: loi += kiem_mo_ta(d, json.loads(m), ke_xau)
-    b = out / "bia/bia.jpg"
-    if not b.exists(): loi.append("thiếu bia/bia.jpg")
-    else:
-        co = co_jpg(b)
-        if co != "1280,720": loi.append(f"ảnh bìa {co}, cần 1280,720")
-        if b.stat().st_size > 2_000_000: loi.append("ảnh bìa trên 2 MB")
+    loi += kiem_bia(out / "long/bia.jpg", "1280,720", "long/bia.jpg")
+    if la := sorted(x.name for x in out.glob("*/") if x.name not in ("long", "short", "hinh")): loi.append(f"thư mục lạ {la}: chỉ dùng long/ (video ngang) và short/phan_NN/ (từng phần)")
     phan = sorted((tap / "script").glob("section_[0-9][0-9]"))
     for i, s in enumerate(phan, 1):
-        f = out / f"tiktok/phan_{s.name[-2:]}/caption.txt"; c = doc(f)
-        if c: loi += [f"{f.relative_to(out)}: {x}" for x in kiem_caption(c, i, len(phan), ke_xau)]
+        d_phan = f"short/phan_{s.name[-2:]}"; c = doc(out / d_phan / "caption.txt"); t = doc(out / d_phan / "title.txt"); tieu_de.append((f"{d_phan}/title.txt", t))
+        if c: loi += [f"{d_phan}/caption.txt: {x}" for x in kiem_caption(c, i, len(phan), ke_xau)]
+        if c and t and c.splitlines()[0].strip() != t: loi.append(f"{d_phan}/caption.txt: dòng đầu phải đúng bằng title.txt, vì TikTok chỉ có ô caption")
+        loi += kiem_bia(out / d_phan / "bia.jpg", "1080,1920", f"{d_phan}/bia.jpg")
+    loi += kiem_tieu_de([(f, t) for f, t in tieu_de if t])
     for x in loi: print("LỖI ", x)
     for x in re.findall(r"\[[^\]\n]*BẠN ĐIỀN[^\]\n]*\]", d): print("CHỜ BẠN ", x)
     print(f"{len(loi)} lỗi"); return 1 if loi else 0

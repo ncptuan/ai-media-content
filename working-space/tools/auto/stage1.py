@@ -30,7 +30,7 @@ from repo import Repo, mark, row, say  # noqa: E402
 from run_step import StepFailed  # noqa: E402
 
 ROUNDS = 3   # R11.4: tối đa 3 vòng sửa cho cả tập, chừa vòng cuối cho lỗi mà người nghe mới tìm ra
-ORDER = ["find", "research", "research-review", "outline", "outline-review", "write", "gate", "visual-base", "scenes", "scenes-review", "pack"]
+ORDER = ["find", "research", "research-review", "outline", "outline-review", "write", "gate", "visual-base", "scenes", "scenes-review", "pack", "pack-review"]
 OWNER = ("loi", "hinh", "goi-dang")
 FIND_BRANCH = "auto/tim-tap"
 PLANNING = "working-space/channel_planning"
@@ -107,7 +107,7 @@ class Runner:
         return done[key]
 
 
-STEP_KEY = r"(research|research-review|outline|outline-review|write|listen|honesty|apply|fresh|gate|gate-fresh|visual-base|scenes|scenes-review|pack)(-\d+)?"
+STEP_KEY = r"(research|research-review|outline|outline-review|write|listen|honesty|apply|fresh|gate|gate-fresh|visual-base|scenes|scenes-review|pack|pack-review)(-\d+)?"
 
 
 class Episode(Runner):
@@ -240,8 +240,12 @@ class Episode(Runner):
         words = self.digest(*[s / "script.vi.txt" for s in checks.sections(self.root, self.id)])
         if "pack" in done and done["pack"].get("loi") != words:
             done.pop("pack")
+        if "pack" not in done:   # viết lại thì chấm lại
+            done.pop("pack-review", None)
         self.do("pack", "pack", note=self.state.get("notes", {}).get("goi-dang", ""))
         done["pack"]["loi"] = words
+        self.reached("pack")
+        self.do("pack-review", "pack-review")
 
     # --- ý chủ kênh
     def owner(self) -> None:
@@ -285,6 +289,16 @@ class Episode(Runner):
             return str(stop)
 
     # --- Pull Request
+    def covers(self) -> list[str]:
+        """Bảng tiêu đề kèm ảnh bìa, để chủ kênh duyệt ngay trong PR."""
+        rel, gh = f"working-space/publish/media/{self.id}", os.environ.get("GITHUB_REPOSITORY", "")
+        out = ["", "**Tiêu đề và ảnh bìa:**", "", "| Video | Tiêu đề | Bìa |", "|---|---|---|"]
+        for name, title, cover in [("Dài", "long/title.txt", "long/bia.jpg"), *((d.name, f"short/{d.name}/title.txt", f"short/{d.name}/bia.jpg") for d in sorted((self.root / rel / "short").glob("phan_*")))]:
+            if (f := self.root / rel / title).is_file():
+                shown = f'<img src="https://github.com/{gh}/raw/{self.branch}/{rel}/{cover}" width="{240 if name == "Dài" else 120}">' if gh else f"`{cover}`"
+                out.append(f"| {name} | {f.read_text(encoding='utf-8').strip().replace('|', '/')} | {shown} |")
+        return out
+
     def report(self, why: str) -> tuple[str, str]:
         d, g = self.state["done"], self.state.get("gate")
         tag = "[CHẠY THỬ] " if self.dry else ""
@@ -308,6 +322,7 @@ class Episode(Runner):
             out.append(f"- Cảnh từng phần, bằng chữ: `{self.rel}/script/section_*/plan.md`")
         if "pack" in d:
             out.append(f"- Ảnh bìa, tiêu đề, mô tả: `working-space/publish/media/{self.id}/`")
+            out += self.covers()
         out += ["", "**Merge = duyệt lời, máy bắt đầu thu giọng và dựng.** Chưa ưng thì tạo "
                 f"`{self.rel}/owner-review.md` trên nhánh `{self.branch}`, viết vào mục `## loi`, `## hinh` hoặc `## goi-dang`, rồi chạy lại workflow này với mã {self.id}."]
         return f"{tag}{self.id}: lời và hình ({self.title})", "\n".join(out)

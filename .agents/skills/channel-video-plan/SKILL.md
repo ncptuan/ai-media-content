@@ -30,7 +30,15 @@ export const XUAN = { da: '#D9A273', dad: '#BF8557', toc: 'vuot', mau_toc: '#C86
 
 ## Bước 2. Chia cảnh từng phần
 
-Mỗi cảnh 3 đến 8 giây, đổi khi đổi nơi chốn, người hoặc ý. Với mỗi câu, chọn **hình thêm được gì**:
+**Ít cảnh, mỗi cảnh sống lâu (R10.8).** Mỗi cảnh thường 6 đến 12 giây, gồm 1 đến 3 câu; phần 90 giây có tối đa 15 cảnh, nên nhắm 9 đến 12. Tập TP-01 đổi cảnh khoảng 4,5 giây một lần và chủ kênh xem thấy nhức đầu.
+
+- Chỉ mở cảnh mới khi truyện sang nơi khác hoặc một việc khác. Hai cảnh liền cùng nơi chốn thì gộp làm một.
+- Trong một cảnh, làm mới hình bằng `khoa` (nét mặt, tư thế), nhân vật đi vào hay đi ra, đồ vật bật lên, chữ mới. Giữ chỗ đứng của nhân vật còn ở lại.
+- Chữ và đồ vật của câu trước mà không cần nữa thì cho biến mất (chỉ vẽ khi `t < ...`), để cảnh dài không bị chật.
+- Chuyển cảnh để mặc định: cảnh cũ mờ đi, cảnh mới hiện ra tại chỗ. `chuyen: 'lat'` (đẩy trang sang trái) tối đa 2 lần mỗi phần, chỉ khi sang nơi khác hay lúc khác. `chuyen: 'cat'` (đổi ngay) cho cú bất ngờ của câu cười.
+- Không cho cả bố cục trượt ngang trong cảnh.
+
+Với mỗi câu, chọn **hình thêm được gì**:
 
 | Kiểu | Ví dụ |
 |---|---|
@@ -41,6 +49,7 @@ Mỗi cảnh 3 đến 8 giây, đổi khi đổi nơi chốn, người hoặc ý
 
 Không tìm được thì giữ cảnh cũ và chỉ đổi nét mặt; đừng vẽ thêm cho có.
 
+- Mọi giây viết trong `canh.js` (ví dụ `+ .5`) tự chạy chậm theo nhịp chung của kênh, đừng nhân thêm.
 - Mốc giờ luôn ghi bằng chữ: `luc(câu, 'cụm chữ')`, `cau(n)`. Câu đếm từ 1 trong phần. Không gõ số giây.
 - **Câu cười:** nét mặt đổi đúng lúc hoặc ngay sau chữ gây cười; chữ đỏ không hiện trước lời (R6.7).
 - Chữ đen cho theo truyện, chữ đỏ cho đùa thêm, tra theo `script-trace.md`. Tối đa 8 chữ, và không chép lại nguyên câu đang đọc.
@@ -56,12 +65,12 @@ Không tìm được thì giữ cảnh cũ và chỉ đổi nét mặt; đừng 
 ## Bước 3. Nhìn rồi mới xong
 
 ```sh
-python3 working-space/tools/render/toon/dung.py <section> kiem     # hết LỖI; mỗi XEM sửa hoặc nói vì sao
+python3 working-space/tools/render/toon/dung.py <section> kiem --nhip     # hết LỖI; mỗi XEM sửa hoặc nói vì sao
 python3 working-space/tools/render/toon/dung.py <section> anh      # mở build/bang-ngang.jpg và NHÌN
 python3 working-space/tools/render/toon/dung.py <section> kiem --doc --phan "Phần 3/8"  # bản TikTok, cũng hết LỖI
 python3 working-space/tools/render/toon/dung.py <section> anh --doc --phan "Phần 3/8"   # mở build/bang-doc.jpg và NHÌN
 ```
 
-Chưa có giọng thì hai lệnh này tự ước lượng mốc giờ. Khi nhìn bảng ảnh, tìm: người bị đồ vật che mặt, chân lơ lửng, tay cầm không trúng, chữ đè lên mặt, hai cảnh liền giống hệt nhau. Thấy là sửa.
+Chưa có giọng thì hai lệnh này tự ước lượng mốc giờ. Khi nhìn bảng ảnh, tìm: người bị đồ vật che mặt, chân lơ lửng, tay cầm không trúng, chữ đè lên mặt, hai cảnh liền giống hệt nhau. Chuyển cảnh thì xuất ảnh ngay sau mốc đổi cảnh 0,2 giây để xem lúc hai cảnh chồng lên nhau có rối không. Thấy là sửa.
 
-Ghi `LOG.md`. Báo chủ kênh: số cảnh, nhân vật và nơi chốn mới vẽ, chỗ nào hình còn yếu.
+Ghi `LOG.md`. Báo chủ kênh: số cảnh và số giây trung bình mỗi cảnh, nhân vật và nơi chốn mới vẽ, chỗ nào hình còn yếu.

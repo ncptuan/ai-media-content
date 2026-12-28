@@ -32,3 +32,21 @@ def test_loi_hinh_bat_chu_dai_nho_tran_va_dung_im():
         {"s": "nhỏ", "t0": 1, "co": 30, "hop": [100, 100, 200, 130]}, {"s": "tràn", "t0": 1, "co": 90, "hop": [1800, 100, 2000, 190]}]}
     loi, xem = loi_hinh(k)
     assert len(loi) == 4 and len(xem) == 1
+
+
+def test_nhip_canh_bat_doi_canh_day_va_lat_trang_nhieu():
+    from dung import nhip_canh
+    canh = lambda n, kieu: [{"t": i * 5.0, "chuyen": kieu} for i in range(n)]
+    assert nhip_canh({"dai": 90, "canh": canh(12, "tan")}) == []
+    assert "tối đa 15 cảnh" in nhip_canh({"dai": 90, "canh": canh(20, "tan")})[0]   # nhịp của TP-01
+    assert "lật trang 3 lần" in nhip_canh({"dai": 90, "canh": canh(4, "lat")})[0]   # cảnh đầu không tính là chuyển
+    assert nhip_canh({"dai": 90, "canh": canh(3, "lat")}) == []
+
+
+def test_giong_va_hinh_cung_cham_nhu_nhau():
+    import re
+    import dung
+    goc = Path(dung.__file__).parents[2]
+    giong = float(re.search(r"^VIENEU_TEMPO = ([\d.]+)", (goc / "voice/render_voice.py").read_text(), re.M)[1])
+    hinh = float(re.search(r"const NHIP = ([\d.]+)", (goc / "render/toon/trang.js").read_text())[1])
+    assert giong == hinh == dung.CHAM

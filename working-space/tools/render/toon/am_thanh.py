@@ -37,8 +37,8 @@ def tram(m, d=.4, v=1.0):
     return (np.sin(2 * np.pi * f * t) + .3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 6) * np.minimum(1, t / .006) * np.minimum(1, (d - t) / .03) * v
 
 
-def nhac(dai):   # điệu nhún nhảy, giọng Đô trưởng, 104 nhịp/phút, vòng 4 ô
-    b = 60 / 104; x = np.zeros(int((dai + 2) * SR)); vong = [(48, [60, 64, 67]), (45, [60, 64, 69]), (53, [60, 65, 69]), (55, [59, 62, 67])]
+def nhac(dai):   # điệu nhún nhảy, giọng Đô trưởng, 94 nhịp/phút (chậm theo giọng), vòng 4 ô
+    b = 60 / 94; x = np.zeros(int((dai + 2) * SR)); vong = [(48, [60, 64, 67]), (45, [60, 64, 69]), (53, [60, 65, 69]), (55, [59, 62, 67])]
     giai = [[76, None, 79, 76, None, 74, 72, None], [72, None, 76, 72, None, 69, None, None], [77, None, 81, 77, 76, None, 74, None], [74, 76, None, 74, 71, None, None, None]]
     def dat(s, at, g):
         i = int(at * SR)

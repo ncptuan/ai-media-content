@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Dựng bản dọc 1080x1920 của từng phần để đăng TikTok, mỗi phần một tập nhỏ: build_tiktok.py <ID> [NN ...] [--lam-lai]
+"""Dựng bản dọc 1080x1920 của từng phần để đăng TikTok và YouTube Shorts, mỗi phần một tập nhỏ: build_tiktok.py <ID> [NN ...] [--lam-lai]
 
 Hình xếp lại cho khung dọc (không cắt từ video ngang), trên cùng có chữ "Phần N/M". Khung Kẻ xấu tự kể thì thêm "phóng tác" (R2.5).
-Phần không đổi thì bỏ qua. Ra working-space/publish/media/<ID>/tiktok/phan_NN/video.mp4. Thoát 1 khi có phần hỏng.
+Phần không đổi thì bỏ qua. Ra working-space/publish/media/<ID>/short/phan_NN/video.mp4. Thoát 1 khi có phần hỏng.
 """
 import argparse, hashlib, re, shutil, subprocess, sys
 from pathlib import Path
@@ -26,7 +26,7 @@ def nhan_phan(tap: Path, s: Path) -> str:
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("id"); p.add_argument("phan", nargs="*"); p.add_argument("--lam-lai", action="store_true"); a = p.parse_args()
-    tap = WS / "episodes/scenario" / a.id; ds = sorted((tap / "script").glob("section_[0-9][0-9]")); ra_goc = WS / "publish/media" / a.id / "tiktok"; hong = 0
+    tap = WS / "episodes/scenario" / a.id; ds = sorted((tap / "script").glob("section_[0-9][0-9]")); ra_goc = WS / "publish/media" / a.id / "short"; hong = 0
     if not ds: sys.exit("không có phần nào để dựng")
     for cu in ra_goc.glob("phan_*/video.mp4"):   # video của phần không còn nữa
         if int(cu.parent.name[5:]) > len(ds): cu.unlink()

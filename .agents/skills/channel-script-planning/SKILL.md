@@ -18,7 +18,7 @@ Kết quả là `working-space/episodes/scenario/{ID}/outline.md`. Người vi�
 
 1. **Câu hỏi lớn.** Một câu người lạ cũng tò mò, đáp án nằm trong truyện và chưa lộ ở đầu.
 2. **Chi tiết mở màn.** Chỗ vô lý mạnh nhất mà kể ra không làm lộ đáp án.
-3. **Các phần, 5 đến 8.** Mỗi phần có đúng một việc xảy ra làm nhân vật khác đi. Phần chỉ tả tình cảnh thì gộp vào phần khác. Mỗi phần còn đăng riêng trên TikTok, dài khoảng 150 đến 550 tiếng và xem riêng vẫn hiểu (R12.6). Theo khung:
+3. **Các phần, 5 đến 8.** Mỗi phần có đúng một việc xảy ra làm nhân vật khác đi. Phần chỉ tả tình cảnh thì gộp vào phần khác. Mỗi phần còn đăng riêng trên TikTok, dài khoảng 200 đến 480 tiếng và xem riêng vẫn hiểu (R12.6). Theo khung:
    - *Leo hạng:* mỗi phần một bậc; ghi rõ leo bằng cái gì. Có ít nhất một lần rớt.
    - *Kẻ xấu tự kể:* mỗi phần một lời chối, chối sau khó tin hơn chối trước. Ghi chỗ báo phóng tác (30 giây đầu) và chỗ nói truyện gốc kể khác ở đâu.
    - *Vì sao:* mỗi phần loại một đáp án dễ nghĩ hoặc thêm một mảnh của đáp án thật.
@@ -55,7 +55,7 @@ Kết quả là `working-space/episodes/scenario/{ID}/outline.md`. Người vi�
 | Phần | Trạng thái | Còn thiếu / chú ý |
 ```
 
-Trạng thái chỉ có ba giá trị: `sẵn sàng`, `sẵn sàng, có giới hạn` (ghi rõ câu nào phải bỏ hoặc nói dè), `chưa sẵn sàng` (ghi điều duy nhất còn thiếu). Phần dựa vào chi tiết `chưa kiểm chứng` là chưa sẵn sàng. Tổng độ dài 1.800 đến 2.700 tiếng; hết chuyện thì dừng, không kéo.
+Trạng thái chỉ có ba giá trị: `sẵn sàng`, `sẵn sàng, có giới hạn` (ghi rõ câu nào phải bỏ hoặc nói dè), `chưa sẵn sàng` (ghi điều duy nhất còn thiếu). Phần dựa vào chi tiết `chưa kiểm chứng` là chưa sẵn sàng. Tổng độ dài 1.600 đến 2.400 tiếng; hết chuyện thì dừng, không kéo.
 
 Chạy `uv run .agents/skills/channel-script-planning-review/scripts/check_outline.py <outline.md>` tới khi thoát 0. Ghi một dòng vào `LOG.md` của tập. Không đổi Status.
 

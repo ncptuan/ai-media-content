@@ -199,6 +199,14 @@ Hạn mức Claude cho một tập chỉ biết khi chạy thật ở chặng 5.
 | Chặng 5, giai đoạn 1 | Thêm `CLAUDE_CODE_OAUTH_TOKEN`; bật Settings, Actions, General, "Allow GitHub Actions to create and approve pull requests" (đang tắt) |
 | Chặng 5, giai đoạn 2 | Tạo kho R2 riêng cho kênh này, thêm 4 khoá R2 |
 
+**Góp ý của bạn sau TP-01 (28/12/2026), áp dụng từ TP-02:**
+
+- Giọng và hoạt hình chậm lại 10%.
+- Ít chuyển cảnh hơn: trung bình ít nhất 6 giây một cảnh (TP-01 khoảng 4,5 giây). Mặc định mờ dần tại chỗ, không còn đẩy ngang liên tục.
+- Video chỉ nằm trên R2, không vào git. Bản dọc nằm trong `short/phan_NN/`, một bản cho cả TikTok và Shorts.
+- Mỗi phần có tiêu đề và ảnh bìa riêng (R13); thêm bước chấm `channel-publish-pack-review`. Đã làm lại cho TP-01.
+- Giọng chậm hơn nên lời ngắn lại, 1.600 đến 2.400 tiếng, để tập vẫn dài 8 đến 12 phút.
+
 ## 7. Bạn đã trả lời
 
 | # | Câu hỏi | Bạn chốt ngày 27/12/2026 |

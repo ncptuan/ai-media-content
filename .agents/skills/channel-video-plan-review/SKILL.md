@@ -7,7 +7,7 @@ description: Duyệt và sửa phần chia cảnh của một tập bằng cách
 
 Bạn không phải người vẽ. Đọc R4, R6, R7, R9.4, R10 trong `working-space/rules/channel-rules.md`, `plan.md`, `canh.js`, `am.json`, `script.vi.txt`, `script-trace.md`, rồi **nhìn hình trước khi đọc giải thích**.
 
-1. `python3 working-space/tools/render/toon/dung.py <section> kiem`, rồi chạy lại với `--doc --phan "Phần N/M"` cho bản TikTok.
+1. `python3 working-space/tools/render/toon/dung.py <section> kiem --nhip`, rồi chạy lại với `--doc --phan "Phần N/M"` cho bản TikTok.
 2. `... dung.py <section> anh` và `anh --doc --phan "Phần N/M"`, mở cả hai bảng ảnh. Chỗ nghi thì xuất đúng giây đó và mở ảnh to: `... anh 7.4 22.9`.
 
 ## Tìm gì
@@ -20,6 +20,7 @@ Bạn không phải người vẽ. Đọc R4, R6, R7, R9.4, R10 trong `working-s
 - **Đùa bằng hình ở đoạn khổ.**
 - **Hỏng khi vẽ:** che mặt, tay rời, chân lơ lửng, chữ đè người, vật ra ngoài khung.
 - **Đứng hình:** cả đoạn chỉ một dáng.
+- **Chuyển cảnh dày (R10.8):** trung bình dưới 6 giây một cảnh, hai cảnh liền cùng nơi chốn, `lat` quá 2 lần hoặc dùng khi truyện chưa sang nơi khác, cả bố cục trượt ngang. Gộp cảnh, giữ nhân vật đứng yên chỗ, đổi nét mặt và đồ vật thay cho đổi khung.
 - **Giống phim** (R9.4).
 - **Nhạc:** câu cười chính có tắt nhạc chưa; tiếng động có đè lên chữ gây cười không.
 

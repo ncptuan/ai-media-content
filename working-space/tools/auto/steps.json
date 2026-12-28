@@ -50,6 +50,10 @@
   },
   "pack": {
     "skill": "channel-publish-pack", "hinh": true, "max_turns": 120,
-    "task": "Làm gói đăng của {ID} trước khi có video: tiêu đề, mô tả, ảnh bìa, caption TikTok của từng phần, README.md. Chưa có long/moc.json: ở chỗ mốc chương viết đúng một dòng `[MỐC CHƯƠNG]`, script điền sau khi dựng. Kiểm bằng check_pack.py {ID} --truoc-dung."
+    "task": "Làm gói đăng của {ID} trước khi có video: tiêu đề, mô tả, ảnh bìa ngang, và tiêu đề, bìa dọc, caption của từng phần trong short/phan_NN, README.md. Chưa có long/moc.json: ở chỗ mốc chương viết đúng một dòng `[MỐC CHƯƠNG]`, script điền sau khi dựng. Kiểm bằng check_pack.py {ID} --truoc-dung."
+  },
+  "pack-review": {
+    "skill": "channel-publish-pack-review", "hinh": true, "max_turns": 120,
+    "task": "Chấm và sửa tiêu đề, ảnh bìa, caption của {ID} như người đang lướt, ghi {TAP}/evaluation/goi-dang.md. Mở từng ảnh bìa và nhìn. Không sửa mô tả, trừ hai câu đầu. Kiểm bằng check_pack.py {ID} --truoc-dung."
   }
 }

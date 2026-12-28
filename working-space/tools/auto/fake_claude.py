@@ -87,4 +87,6 @@ def run(root: Path, step: str, ident: str, claude: dict, transcript: Path, part:
     elif step == "pack":
         chep("dang", ws / f"publish/media/{ident}")
         (ws / f"publish/media/{ident}/README.md").write_text("# Chạy khô\n", encoding="utf-8")
+    elif step == "pack-review":
+        (tap / "evaluation/goi-dang.md").write_text("# Chạy khô\n\n## Đã chấm\n", encoding="utf-8")
     return {"turns": 0, "secs": 0, "denied": []}

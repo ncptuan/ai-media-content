@@ -48,7 +48,7 @@ def test_vi_sao_chua_duoc_dung(tap):
 
 
 def test_bao_cao_noi_ro_cho_hong_va_cho_can_nghe(tap):
-    note = {"voice": {"02": {"doubt": "5 (dân)"}}, "times": {"giọng": 9}, "long": "9.1 phút", "tiktok": ["phan_01: a"]}
+    note = {"voice": {"02": {"doubt": "5 (dân)"}}, "times": {"giọng": 9}, "long": "9.1 phút", "short": ["phan_01: a"]}
     ten, than = stage2.report("TP-01", "Xuân", note, {"long": "https://x"}, "auto/TP-01-video", False)
     assert ten.startswith("[NGHE KỸ]") and "phần 2, dòng 5 (dân)" in than and "https://x" in than
     ten, than = stage2.report("TP-01", "Xuân", note | {"broken": "kiểm hình: section_01"}, {}, "b", False)
@@ -94,3 +94,13 @@ def test_workflow_goi_dung_file_va_ghim_action():
                 if s.get("run"): assert subprocess.run(["bash", "-n"], input=s["run"], text=True).returncode == 0
     tuan = yaml.safe_load((GOC / ".github/workflows/1-noi-dung.yml").read_text())
     assert "vars.AUTO_CRON == '1'" in tuan["jobs"]["noi-dung"]["if"]
+
+
+def test_video_khong_bao_gio_vao_git():
+    """Đã xảy ra ở TP-01: bản TikTok lọt vào git vì .gitignore chỉ ghi tên thư mục cũ."""
+    goc = "working-space/publish/media/TP-99/"
+    ds = [goc + "long/video.mp4", goc + "short/phan_01/video.mp4", goc + "kieu-moi/a.mp4", "working-space/episodes/scenario/TP-99/script/section_01/voice.mp3"]
+    bo_qua = subprocess.run(["git", "check-ignore", "--no-index", *ds], cwd=GOC, capture_output=True, text=True).stdout.split()
+    assert bo_qua == ds
+    theo_doi = subprocess.run(["git", "ls-files", "*.mp4", "*.mp3", "*.wav"], cwd=GOC, capture_output=True, text=True).stdout
+    assert theo_doi == ""

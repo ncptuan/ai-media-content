@@ -41,7 +41,8 @@ Cuối lệnh in ra những dòng whisper vẫn nghe lệch. **Nghe các dòng �
 | Thử một câu | `~/.venvs/vieneu/bin/python working-space/tools/voice/vieneu_tts.py "Xin chào." --out /tmp/t.wav` |
 | Xem hoặc thử giọng khác | `vieneu_tts.py --list-voices`, rồi `--vieneu-voice "Tên giọng"` |
 
-- **Không chỉnh được tốc độ đọc.** Các thẻ cảm xúc như `[wry]` chỉ để người viết nhớ, giọng này không đọc theo.
+- **Tốc độ:** model không tự đọc chậm được, nên bản ghép xong (cả quãng nghỉ) được kéo còn 0,9 lần, giữ nguyên cao độ. Đổi cho cả kênh ở `VIENEU_TEMPO` trong `render_voice.py` (và `CHAM` trong `tools/render/toon/dung.py`); nghe thử thì thêm `--tempo 1`.
+- Các thẻ cảm xúc như `[wry]` chỉ để người viết nhớ, giọng này không đọc theo.
 - **Bản đã duyệt không tự đổi.** Cùng chữ, cùng giọng, cùng số bản thì ra đúng một file. `voice-parts/takes.json` ghi mỗi dòng đang dùng bản số mấy; giữ file này trong git là dựng lại được y hệt.
 - **Ghi nguồn khi đăng:** "Giọng đọc tạo bằng máy (VieNeu-TTS)". Đừng ghi "giọng Phạm Tuyên", người xem dễ tưởng là nhạc sĩ Phạm Tuyên.
 

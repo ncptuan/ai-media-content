@@ -25,8 +25,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(HERE))
+sys.path[:0] = [str(HERE), str(HERE.parent / "voice")]
 import checks  # noqa: E402
+from render_voice import VIENEU_TEMPO  # noqa: E402
 from repo import Repo, mark, row, say  # noqa: E402
 
 WS = ROOT / "working-space"
@@ -140,8 +141,8 @@ def voice(ident: str, note: dict, again: dict[str, list[str]]) -> None:
         raise SystemExit(f"đọc lại: không có phần {', '.join(sorted(lost))}")
     for s in secs:
         n = s.name[-2:]
-        # đổi lời, cách đọc tên hoặc công cụ giọng thì thu lại; còn lại giữ
-        mark_ = hashlib.sha1(b"".join(f.read_bytes() for f in (s / "script.vi.txt", VOICE.with_name("pronounce.json"), VOICE.with_name("vieneu_tts.py")))).hexdigest()[:12]
+        # đổi lời, cách đọc tên, tốc độ hoặc công cụ giọng thì thu lại; còn lại giữ
+        mark_ = hashlib.sha1(b"".join(f.read_bytes() for f in (s / "script.vi.txt", VOICE.with_name("pronounce.json"), VOICE.with_name("vieneu_tts.py"))) + str(VIENEU_TEMPO).encode()).hexdigest()[:12]
         have = all((s / f).is_file() for f in ("voice.mp3", "words.json", "voice-parts/timing.json"))
         if have and note["voice"].get(n, {}).get("mark") == mark_ and n not in again:
             print(f"phần {n}: giữ giọng cũ")
@@ -157,7 +158,7 @@ def look(ident: str) -> None:
     wrong = []
     for s in checks.sections(ROOT, ident):
         try:
-            checks.scenes(ROOT, ident, s.name[-2:])
+            checks.scenes(ROOT, ident, s.name[-2:], nhip=False)
         except checks.NotMet as exc:
             wrong.append(f"{s.name}: {exc}")
     if wrong:
@@ -181,7 +182,7 @@ def make(a) -> int:
 
     def tiktok():
         out = run(sys.executable, checks.skill(ROOT, "channel-publish-tiktok", "build_tiktok.py"), ident)
-        note["tiktok"] = re.findall(r"^phan_\d+: .*$", out, re.M)
+        note["short"] = re.findall(r"^phan_\d+: .*$", out, re.M)
 
     def join():
         out = run(sys.executable, checks.skill(ROOT, "channel-publish-long-video", "build_long.py"), ident)
@@ -192,7 +193,7 @@ def make(a) -> int:
         out = run(sys.executable, checks.skill(ROOT, "channel-publish-pack", "check_pack.py"), ident)
         note["wait"] = re.findall(r"^CHỜ BẠN\s+(.*)$", out, re.M)
         for v in videos(ident):
-            sheet(v, tap / f"auto/xem-nhanh/{v.parent.name}.jpg", 270 if v.parent.parent.name == "tiktok" else 480)
+            sheet(v, tap / f"auto/xem-nhanh/{v.parent.name}.jpg", 270 if v.parent.parent.name == "short" else 480)
 
     steps = [("giọng", lambda: voice(ident, note, rereads(a.doc_lai))), ("kiểm hình", lambda: look(ident)),
              ("dựng", lambda: run(sys.executable, checks.skill(ROOT, "channel-video-render", "render_tap.py"), tap)),
@@ -219,7 +220,7 @@ def make(a) -> int:
 
 # ---------------------------------------------------------------- finish
 def videos(ident: str) -> list[Path]:
-    return [p for p in [out_dir(ident) / "long/video.mp4", *sorted(out_dir(ident).glob("tiktok/phan_*/video.mp4"))] if p.is_file()]
+    return [p for p in [out_dir(ident) / "long/video.mp4", *sorted(out_dir(ident).glob("short/phan_*/video.mp4"))] if p.is_file()]
 
 
 def r2_name(ident: str, video: Path) -> str:
@@ -236,7 +237,7 @@ def report(ident: str, title: str, note: dict, links: dict[str, str], branch: st
                 f"Hình hỏng thì tạo `{rel}/owner-review.md` với mục `## hinh` trên nhánh mới từ main, ghi lại lỗi trên, chạy lại giai đoạn 1 với mã {ident}: máy sửa hình theo giọng đã thu."]
     if note.get("long") and not broken:
         out.append(f"- Video dài: {note['long']}")
-    out += [f"- {x}" for x in note.get("tiktok", []) if not broken]
+    out += [f"- {x}" for x in note.get("short", []) if not broken]
     if links:
         out += ["", "**Xem video** (link sống 7 ngày):", *[f"- [{n}]({u})" for n, u in links.items()], "",
                 f"Tải về máy: `python3 working-space/tools/auto/stage2.py get {ident}`"]
@@ -301,7 +302,7 @@ def finish(a) -> int:
 # ---------------------------------------------------------------- get
 def get(a) -> int:
     names = subprocess.run(["sh", str(R2), "files", a.id], cwd=ROOT, capture_output=True, text=True)
-    files = [n for n in names.stdout.splitlines() if n.endswith("video.mp4")]
+    files = [n for n in names.stdout.splitlines() if re.fullmatch(r"(long|short/phan_\d+)/video\.mp4", n)]
     if names.returncode or not files:
         raise SystemExit(f"{a.id}: không thấy video trên R2, hoặc máy này chưa có khoá R2. {names.stderr.strip()[-200:]}")
     with tempfile.TemporaryDirectory() as t:

@@ -373,6 +373,7 @@ def render_longtake(args: argparse.Namespace) -> None:
 
 VIENEU_VOICE = "Phạm Tuyên"  # the channel's voice, picked by the owner on 2026-12-26
 VIENEU_PAUSE = 0.6  # seconds between lines; the listening test the owner approved used 0.5-0.7
+VIENEU_TEMPO = 0.9  # the joined reading, pauses included, is slowed to this speed at the same pitch (owner's call after TP-01, 2026-12-28)
 BEAT = 0.3         # added to the pause by each [beat]
 
 
@@ -419,12 +420,12 @@ def loudness(path: Path) -> float:
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1])
 
 
-def level_take(src: Path, dst: Path, target: float = -17) -> None:
+def level_take(src: Path, dst: Path, target: float = -17, tempo: float = 1) -> None:
     """VieNeu speaks quietly (about -23 LUFS). SPEECH_FILTER adds 3 dB later, so -17 here gives a voice.mp3 near -14."""
     gain = target - loudness(src)
     for _ in range(4):  # the limiter eats part of the gain, so measure and correct
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af",
-                        f"volume={gain:.2f}dB,alimiter=limit=0.66:attack=5:release=50:level=disabled",
+                        f"atempo={tempo},volume={gain:.2f}dB,alimiter=limit=0.66:attack=5:release=50:level=disabled",
                         "-ar", "48000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "192k", str(dst)], check=True)
         off = target - loudness(dst)
         if abs(off) < 0.2:
@@ -491,8 +492,8 @@ def render_vieneu(args: argparse.Namespace) -> None:
     gaps = [args.pause + BEAT * beats for _, beats in rows[:-1]] + [0]
     joined, part = wav_dir / "joined.wav", part_dir / "part_01.mp3"
     run(py, HERE / "vieneu_tts.py", ["--join"], {"out": str(joined), "takes": [{"wav": str(wav(*c)), "gap": g} for c, g in zip(chosen, gaps)]})
-    level_take(joined, part)
-    (part_dir / "part_01.txt").write_text(f"vieneu|{args.vieneu_voice}|{gaps}\n" + "\n".join(t for t, _ in rows), encoding="utf-8")
+    level_take(joined, part, tempo=args.tempo)
+    (part_dir / "part_01.txt").write_text(f"vieneu|{args.vieneu_voice}|{args.tempo}|{gaps}\n" + "\n".join(t for t, _ in rows), encoding="utf-8")
     for f in [joined, job_file, *(f for f in wav_dir.glob("*_*.wav") if f not in {wav(*c) for c in chosen})]:
         f.unlink()  # any take can be read again, identical, from its number
 
@@ -554,6 +555,7 @@ def main() -> None:
     ap.add_argument("--mode", choices=["auto", "longtake", "sentence"], default="auto",
                     help="longtake = whole chapter in one request, then align_longtake.py cuts it (elevenlabs only, default there); "
                          "sentence = one request per sentence (default for edge/azure; also for elevenlabs when trying one line)")
+    ap.add_argument("--tempo", type=float, default=VIENEU_TEMPO, help=f"vieneu: speed of the finished reading, 1 = as the model speaks (default {VIENEU_TEMPO})")
     ap.add_argument("--pause", type=float, default=None,
                     help=f"seconds of silence between sentences (default 0.25); vieneu: between script lines (default {VIENEU_PAUSE})")
     args = ap.parse_args()

@@ -17,7 +17,7 @@ Mỗi phần một lệnh:
 python3 working-space/tools/voice/render_voice.py <section>/script.vi.txt --engine vieneu --out <section>/voice.mp3
 ```
 
-Lệnh tự nghe lại và đọc lại dòng sai. Dòng cuối cùng vẫn bị báo lệch thì thử `--reroll <dòng>`; tối đa 3 lần, rồi đề nghị đổi chữ (R8.5) và thêm chữ đó vào `working-space/tools/voice/tu_tranh.json`. Không tự đổi lời đã duyệt.
+Giọng tự được làm chậm còn 0,9 lần (R8.7), không thêm `--tempo`. Lệnh tự nghe lại và đọc lại dòng sai. Dòng cuối cùng vẫn bị báo lệch thì thử `--reroll <dòng>`; tối đa 3 lần, rồi đề nghị đổi chữ (R8.5) và thêm chữ đó vào `working-space/tools/voice/tu_tranh.json`. Không tự đổi lời đã duyệt.
 
 ## 2. Kiểm hình theo giọng thật
 

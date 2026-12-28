@@ -83,7 +83,7 @@ def main(argv=None) -> int:
         if co_chu(c, loi_doc) > 2: xem.append(f"\"{c}\" dùng {co_chu(c, loi_doc)} lần, tối đa 2 (R7)")
     if co_chu("mình không bịa", loi_doc) > 2: loi.append("\"mình không bịa\" quá 2 lần (R7)")
     if not a.thu:
-        if not 1800 <= tong <= 2700: xem.append(f"cả tập {tong} tiếng, mức thường là 1.800 đến 2.700 (R12.1)")
+        if not 1600 <= tong <= 2400: xem.append(f"cả tập {tong} tiếng, mức thường là 1.600 đến 2.400 (R12.1)")
         if not 5 <= len(phan) <= 8: xem.append(f"{len(phan)} phần, mức thường là 5 đến 8 (R12.2)")
         for n, g in gio.items():
             if not 60 <= g["dai"] <= 150: xem.append(f"{n}: khoảng {g['dai']:.0f} giây, mỗi phần nên 60 đến 150 (R12.2)")
