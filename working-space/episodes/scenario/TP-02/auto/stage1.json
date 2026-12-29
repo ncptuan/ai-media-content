@@ -91,6 +91,10 @@
    "dat": false,
    "gay": 0,
    "cung": 6
+  },
+  "apply-3": {
+   "turns": 36,
+   "secs": 69
   }
  },
  "failed": {},

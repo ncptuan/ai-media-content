@@ -15,7 +15,7 @@
 | 7.2 | đùa thêm + theo truyện | c55 | đùa: tù nhân thành con rể |
 | 8.1 | chuyển | | câu hỏi nhỏ |
 | 8.2 | chuyển | | |
-| 8.3 | theo truyện | c43 | |
+| 8.3 | theo truyện | c37, c43 | nhắc lại Đất là người chỉ cách thắng |
 | 9.1 | theo truyện | c43 | |
 | 9.2 | theo truyện | c43 | |
 | 10.1 | theo truyện | c56 | |

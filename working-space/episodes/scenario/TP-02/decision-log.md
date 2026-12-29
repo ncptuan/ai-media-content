@@ -68,3 +68,15 @@
   - Phần 6, gân: "phải có Hermes phụ một tay", không dùng "phải nhờ", vì research không ghi Zeus nhờ.
 - **Lý do:** giải cùng lỗi mà không thêm tình tiết ngoài research.
 - Hai "chỗ muốn thoát" của người nghe không phải lỗi mở, chưa sửa.
+
+## 29/12/2026 – Áp góp ý vòng 3: chỗ viết khác câu gợi ý
+
+- **Vấn đề:** vài câu "Thay:" thêm ý ngoài research, hoặc đụng luật viết.
+- **Các phương án:** (a) chép nguyên câu gợi ý; (b) viết lại để giải cùng lỗi.
+- **Đã chọn:** (b).
+  - Phần 2, câu ra tay: "Cronus vung lưỡi liềm hạ cha", bỏ "chém một nhát rất nặng. Chém vào đâu...", vì research không ghi vậy và câu đó gợi tò mò về chi tiết cần lướt (c12).
+  - Phần 2, anh em bị giam: giữ "mấy người anh em", chỉ đổi trật tự cho rõ ai giam, ai thả, ai trói; không thêm câu.
+  - Phần 4: "thua cậu út, cả mưu lẫn sức", gọn hơn câu gợi ý.
+  - Phần 5, câu kết: "Hoà mãi" thay "Hoà suốt mười năm", để một câu không mang hai con số (R12.3).
+  - Phần 6: "người từng chỉ cách" thay "người vừa chỉ cách".
+- **Lý do:** đúng truyện hơn và đúng luật.

@@ -24,4 +24,4 @@
 | 15.2 | đùa thêm | | |
 | 16.1 | theo truyện | c38 | chỉ một người (Cottus) đáp lời |
 | 16.2 | theo truyện | c38, c40 | |
-| 17.1 | theo truyện | c35, c39 | |
+| 17.1 | theo truyện | c35, c07, c38 | ba ông, mỗi ông trăm tay: ba trăm cánh tay |
