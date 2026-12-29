@@ -41,3 +41,17 @@
 - **Các phương án:** (a) thêm c59 từ ghi chú, ghi rõ chưa mở lại; (b) không kể số phận của Cronus.
 - **Đã chọn:** (a).
 - **Lý do:** ghi chú đó đã qua bước kiểm research. Bước đối chiếu kịch bản nên mở lại H 820 để xác nhận c59; không xác nhận được thì bỏ câu đó.
+
+## 29/12/2026 – Viết lời: tên nước ngoài
+
+- **Vấn đề:** dàn ý dặn viết tên theo cách đọc được và cho giọng máy đọc thử trước (R8.6); bước này chưa đọc thử.
+- **Các phương án:** (a) giữ tên gốc trong kịch bản, ghi cách đọc vào `pronounce.json` riêng của tập; (b) viết phiên âm thẳng vào kịch bản.
+- **Đã chọn:** (a).
+- **Lý do:** skill cho phép cả hai; (a) giữ tên đúng cho bước vẽ hình và không đụng bảng phiên âm chung. Cách đọc còn phải nghe thử ở bước thu giọng.
+
+## 29/12/2026 – Viết lời: câu có c59
+
+- **Vấn đề:** phần 6 nói Cronus bị nhốt cùng các Titan; c59 nằm ở bảng phụ nên script kiểm không thấy.
+- **Các phương án:** (a) chuyển dòng c59 lên bảng chính của research; (b) bỏ câu.
+- **Đã chọn:** (a).
+- **Lý do:** phần 6 cần câu này để trả lời hứa về lời báo thù. c59 vẫn **chưa mở lại bản gốc** (H 820); bước đối chiếu cần xác nhận, không được thì bỏ.
