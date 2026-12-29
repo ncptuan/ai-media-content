@@ -5,6 +5,10 @@
   "research": {
    "turns": 40,
    "secs": 137
+  },
+  "research-review": {
+   "turns": 28,
+   "secs": 115
   }
  },
  "failed": {},
