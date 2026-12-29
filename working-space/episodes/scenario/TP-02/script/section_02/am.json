@@ -1,0 +1,9 @@
+{
+  "tat_nhac": [[4, "Chi"], [7, "Thua"], [13, "Theo"], [17, "Vậy"], [18, "Đoạn"], [19, "Rhea"], [20, "Năm"], [21, "Trong"], [22, "Có"], [23, "Rhea"]],
+  "tieng": [
+    [1, "lưỡi liềm", "sat", 0.3], [2, "Trời", "bup", 0.4], [3, "Trời", "uych", 0.4], [3, "hạ cha", "bup", 0.5],
+    [6, "Ghế", "nay", 0.4], [7, "Titan", "bup", 0.4], [9, "Nhớ", "chuong", 0.4], [11, "sách", "giay", 0.35],
+    [11, "nhốt xuống", "uych", 0.5], [13, "chính sách", "nay", 0.4], [14, "Rhea", "bup", 0.35], [15, "Đất", "bup", 0.4],
+    [15, "con trai", "chuong", 0.35], [17, "tin", "nay", 0.45]
+  ]
+}
