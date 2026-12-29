@@ -80,3 +80,10 @@
   - Phần 5, câu kết: "Hoà mãi" thay "Hoà suốt mười năm", để một câu không mang hai con số (R12.3).
   - Phần 6: "người từng chỉ cách" thay "người vừa chỉ cách".
 - **Lý do:** đúng truyện hơn và đúng luật.
+
+## 29/12/2026 – Bảng hình: dáng nhân vật
+
+- **Vấn đề:** truyện gần như không tả ngoại hình, mà mỗi người cần một dáng để nhận ra (R4.1).
+- **Các phương án:** (a) tự đặt tóc, màu áo, món đồ cho từng người, giữ các dấu truyện có tả (Trời đầy sao, một mắt, trăm tay năm mươi đầu, Rhea tóc đẹp, Hera giày vàng, Athena mặc giáp); (b) theo tranh tượng cổ; (c) theo phim, trò chơi quen mắt.
+- **Đã chọn:** (a).
+- **Lý do:** (c) trái R9.4; (b) các dáng quá giống nhau ở nét vẽ đơn giản. Trăm tay và năm mươi đầu chỉ vẽ tượng trưng (16 tay và 9 đầu nhỏ sau lưng).
