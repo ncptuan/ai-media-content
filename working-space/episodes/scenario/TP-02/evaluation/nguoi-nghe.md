@@ -1,44 +1,36 @@
-# TP-02 – Người nghe, vòng 3
+# TP-02 – Người nghe, vòng 1
 Kịch bản: c1ed9da7
 Ngày: 2026-12-29
 
 ## Kể lại trong 5 câu
-1. Ông Trời ghét con nên giấu chúng trong lòng Đất, Đất đưa lưỡi liềm cho con út Cronus, và Cronus hạ cha để lên làm vua.
-2. Cronus được báo sẽ bị con trai đánh bại nên nuốt từng đứa con, nhưng Rhea giấu được Zeus trên đảo Crete và đưa cho chồng một cục đá quấn tã.
-3. Zeus lớn lên, làm cha nôn cục đá và các anh chị ra, thả các chú một mắt và được tặng sấm sét.
-4. Phe Zeus đánh phe Titan mười năm không xong, nhờ ba ông trăm tay mới thắng, rồi còn hạ thêm quái vật Typhoeus và làm vua.
-5. Zeus cũng nghe lời báo về con trai, nên nuốt Metis khi nàng đang mang thai, Athena vẫn ra đời từ đầu ông, còn đứa con trai thì không hề ra đời.
+1. Trời nhốt đàn con trong lòng Đất, Đất đưa lưỡi liềm cho con út Cronus, Cronus hạ cha và lên ngôi, còn ông Trời dọa sẽ có báo thù.
+2. Cronus được báo là sẽ bị con trai đánh bại nên nuốt con, nhưng vợ là Rhea giấu được Zeus ở đảo Crete và đưa cho chồng cục đá quấn tã.
+3. Zeus lớn lên, Cronus phải nôn cục đá và các anh chị ra, rồi Zeus thả các chú một mắt và được tặng sấm sét.
+4. Đánh phe Titan mười năm không xong, Zeus thả ba ông trăm tay, thắng, nhốt Titan xuống Tartarus, hạ tiếp quái vật Typhoeus rồi làm vua.
+5. Nghe lời báo y như cha, Zeus nuốt luôn vợ là Metis khi nàng đang mang thai, Athena ra đời từ đầu ông, đứa con trai không bao giờ được sinh và không ai lật được ông nữa.
 
 ## Lỗi đang mở
+- [CỨNG] phần 2, dòng 2: "Trời xuống tới nơi, Cronus ra tay. Chi tiết thì mình xin lướt." "Ra tay" chung chung quá, nghe không biết lưỡi liềm đã làm gì, chém, dọa hay giết. Thay: "Trời xuống tới nơi, Cronus vung liềm chém một nhát rất nặng. Chém vào đâu thì mình xin lướt."
+- [CỨNG] phần 2, dòng 6: "Cronus có mấy người anh em đang bị giam, họ vừa được thả thì ông lại trói". Nghe một lần bị rối ai giam, ai thả, ai trói. Thay: "Một cuốn sách đời sau kể, mấy người anh em của Cronus đang bị cha giam thì được thả ra, rồi chính Cronus lại trói họ, nhốt xuống đáy âm phủ. Hesiod không kể đoạn này."
+- [CỨNG] phần 4, dòng 1: "nhanh cỡ nào thì truyện không chịu khai." Định đùa mà rơi, nghe như ghi chú thiếu tư liệu. Thay: "Lớn nhanh lắm, tuổi thơ trôi cái vèo."
+- [CỨNG] phần 4, dòng 3: "Lại thua con trai cả mưu lẫn sức". Tai dễ nghe thành "con trai cả", trong khi Zeus là con út. Thay: "Thế là ông thua luôn cậu út, thua cả về mưu lẫn về sức, phải nôn lũ con ra."
+- [CỨNG] phần 5, dòng 17: "Cuộc đánh giằng co suốt mười năm sắp đổi khác." Giọng báo cáo, câu kết phần mà không gợi ra hình gì. Thay: "Hoà suốt mười năm, giờ phe Zeus có thêm ba trăm cánh tay."
+- [CỨNG] phần 6, dòng 8: "Đất lại sinh thêm một đứa con, tên là Typhoeus." Đất đang giúp Zeus mà tự nhiên đẻ ra quái vật, người nghe khựng lại tưởng nghe nhầm. Thay: "Chưa. Bà nội Đất, người vừa chỉ cách cho Zeus thắng, lại sinh thêm một đứa con, tên là Typhoeus."
 
 ## Chỗ cười
-- phần 3, dòng 11: "Sợ mất ghế tới vậy, mà khâu kiểm hàng thì bỏ qua."
-- phần 6, dòng 11: "Thần sấm mà cũng có ngày đi bảo hành."
-- phần 5, dòng 8: "Ai vào lớp một hôm khai chiến thì giờ đã học cấp ba, mà tỉ số vẫn hoà."
-- phần 1, dòng 6: "ông chồng đầu tiên trong chuyện này được đẻ ra để làm cái chăn."
-- phần 7, dòng 3: "Phe nào cũng tư vấn."
-- phần 6, dòng 9: "Có cả tiếng chó con."
+phần 1, dòng 6: ông chồng đầu tiên được đẻ ra để làm cái chăn.
+phần 2, dòng 7: đổi sếp mà chính sách giữ nguyên.
+phần 3, dòng 11: sợ mất ghế tới vậy mà bỏ qua khâu kiểm hàng.
+phần 4, dòng 8: từ bữa ăn nhầm thành điểm tham quan.
+phần 6, dòng 11: thần sấm cũng có ngày đi bảo hành.
 
 ## Chỗ muốn thoát
-- phần 1, dòng 5 đến 8: từ "Thuở đầu có Hỗn Mang" tới "Nhớ giúp mình ba ông trăm tay". Tên và số con dồn dập ngay sau câu mở hay, câu đùa cái chăn đỡ được một phần.
-- phần 2, dòng 6 đến 7: đoạn rẽ sang cuốn sách đời sau làm truyện đứng lại, ngay sau câu hỏi "nhà này yên chưa".
+phần 1, dòng 5 đến 8: "Thuở đầu có Hỗn Mang, rồi tới Đất." Một loạt tên và số con ngay sau câu hỏi lớn, câu đùa cái chăn đỡ được một phần.
+phần 2, dòng 6: đoạn anh em được thả rồi bị trói lại, nghe rối và đứng ngoài mạch chính.
 
 ## Đã đóng
-- [GÃY] phần 3, dòng 3: nợ gì, "hắn" là ai. Đã nói rõ chồng phải trả giá vì việc làm với ông Trời và mấy đứa con.
-- [CỨNG] phần 1, dòng 7: tên gọi Titan nghe đá nhau với phần 2. Đã sửa thành "sau này bị gọi là Titan".
-- [CỨNG] phần 2, dòng 4: câu báo thù trúc trắc. Đã sửa.
-- [CỨNG] phần 2, dòng 6: không biết anh em của ai. Đã nói rõ là mấy người em của Cronus.
-- [CỨNG] phần 2, dòng 9: câu đùa dài và vòng. Đã gọn.
-- [CỨNG] phần 3, dòng 4: nghe riêng phần không biết câu báo thù nào. Đã nhắc lại.
-- [CỨNG] phần 4, dòng 1: nghe như ghi chú đọc tài liệu. Đã sửa.
-- [CỨNG] phần 4, dòng 3: câu rối về việc Cronus bị lừa. Đã tách câu, nghe theo được.
-- [CỨNG] phần 4, dòng 10: "Hiểu ra" không có chủ. Đã thành "Mình hiểu đó là".
-- [CỨNG] phần 6, dòng 10: "nhận ra" cái gì. Đã sửa thành "phát hiện ra nó".
-- [CỨNG] phần 6, dòng 11: "một người nữa" nghe như quên tên. Đã sửa.
 
 ## Lịch sử
 | Vòng | Mã kịch bản | Gãy | Cứng | Chỗ cười |
-| --- | --- | --- | --- | --- |
-| 1 | 7b031ec3 | 1 | 10 | 6 |
-| 2 | a444548b | 0 | 0 | 6 |
-| 3 | c1ed9da7 | 0 | 0 | 6 |
+|---|---|---|---|---|
+| 1 | c1ed9da7 | 0 | 6 | 5 |
