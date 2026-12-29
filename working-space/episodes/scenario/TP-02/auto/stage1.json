@@ -101,6 +101,12 @@
    "cung": 0,
    "turns": 11,
    "secs": 32
+  },
+  "honesty-3": {
+   "gay": 0,
+   "cung": 0,
+   "turns": 23,
+   "secs": 88
   }
  },
  "failed": {},
