@@ -86,6 +86,11 @@
    "cung": 6,
    "turns": 6,
    "secs": 52
+  },
+  "gate-fresh-0": {
+   "dat": false,
+   "gay": 0,
+   "cung": 6
   }
  },
  "failed": {},
