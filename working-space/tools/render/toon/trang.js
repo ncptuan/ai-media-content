@@ -10,6 +10,8 @@ const cv = document.getElementById('c'); cv.width = W; cv.height = H;
 const g = init(cv);
 // NHIP: cả hoạt hình chạy chậm bằng 0,9 lần (chủ kênh chốt 28/12/2026). Mọi giây trong canh.js, nguoi.js, giay.js là "giây hình" = giây video x NHIP,
 // nên động tác, chữ viết, nét mặt đều chậm lại mà vẫn khớp lời. Tốc độ giọng chỉnh riêng: VIENEU_TEMPO ở tools/voice/render_voice.py.
+// Khung cắt bìa của TikTok giữ khoảng y 375 đến 1815 (đo trên trang đăng), nên cả bìa dọc được vẽ thấp xuống; bia.js không phải tự chừa.
+const HA_BIA = 190;
 const NHIP = .9, DOI = { tan: .5, lat: .6 };   // giây hình của mỗi kiểu chuyển cảnh
 const D = LA_BIA ? { dai: 1, cau: [] } : await fetch('data.json').then(r => r.json());
 const DAI = D.dai;   // giây video
@@ -36,7 +38,7 @@ window.render = t0 => {
   let i = ds.length - 1; while (i > 0 && ds[i].tu > t) i--;
   const ve = (c, dx) => {
     const den = ds[ds.indexOf(c) + 1]?.tu ?? D.dai, lv = t - c.tu, k = LA_BIA ? 1 : 1 + .025 * clamp(lv / (den - c.tu));   // máy quay tiến rất chậm
-    push(); translate(dx, 0);
+    push(); translate(dx, LA_BIA && DOC ? HA_BIA : 0);
     push();
     if (LA_BIA && DOC);   // bìa dọc: vẽ thẳng theo toạ độ 1080x1920
     else if (DOC) { const [fx, z = 1.3] = c.doc || [960]; translate(W / 2, 1500); scale(z * k); translate(-fx, -940); }

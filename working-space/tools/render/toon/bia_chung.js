@@ -5,7 +5,7 @@ export const W = DOC ? 1080 : 1920, H = DOC ? 1920 : 1080;
 export const VANG = '#FFD23F', DO_TUOI = '#E4572E', XANH = '#2E86AB', LA = '#3FA796', TIM = '#7B5EA7', CAM = '#F6913C', TRANG = '#FFFFFF', DEN = '#1B1420';
 // nền một màu, tia sáng toả ra từ (cx, cy), thường đặt sau đầu nhân vật
 export function nen_tia(mau, tia, cx = W / 2, cy = H / 2, n = 14) {
-  fillOnly([[-60, -60], [W + 60, -60], [W + 60, H + 60], [-60, H + 60]], mau, { boil: 0 });
+  fillOnly([[-60, -400], [W + 60, -400], [W + 60, H + 400], [-60, H + 400]], mau, { boil: 0 });   // thừa trên dưới vì bìa dọc bị hạ xuống
   const R = W + H; for (let i = 0; i < n; i++) { const a = i * 2 * Math.PI / n, b = a + Math.PI / n; fillOnly([[cx, cy], [cx + Math.cos(a) * R, cy + Math.sin(a) * R], [cx + Math.cos(b) * R, cy + Math.sin(b) * R]], tia, { boil: 0 }); }
 }
 // chữ to viền đen. x, y = tâm dòng chữ. Tự thu nhỏ nếu rộng quá `rong`; trả về cỡ chữ thật.

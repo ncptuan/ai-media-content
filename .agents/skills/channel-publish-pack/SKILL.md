@@ -55,7 +55,7 @@ python3 working-space/tools/render/toon/dung.py working-space/publish/media/{ID}
 - **Mặt to, nét mặt mạnh** (`s` từ 1.9; nhân vật phụ nhỏ hơn). Đừng dùng `thuong` cho nhân vật chính.
 - **Nền màu đậm** bằng `nen_tia`, không dùng nền giấy. Hai phần liền nhau khác màu; tóc và áo nhân vật không chìm vào nền.
 - **Chữ to 2 đến 5 tiếng** bằng `chu_to`, tối đa 2 dòng, một dòng vàng. Chữ thêm được một ý mà tiêu đề chưa nói, không chép lại tiêu đề.
-- **Khung dọc:** chữ và mặt nằm trong khoảng y 240 đến 1680, vì trang cá nhân TikTok cắt trên dưới. Dòng chữ đầu ở y khoảng 505 để dấu không đè lên nhãn "Phần N/M".
+- **Khung dọc:** TikTok cắt bìa còn tỉ lệ 3:4. Máy đã tự hạ cả bìa dọc xuống 190 px cho lọt khung, nên trong `bia.js` cứ đặt nhãn "Phần N/M" ở y 285, hai dòng chữ ở y 505 và 755, và giữ mặt nhân vật trong khoảng y 850 đến 1480. Đừng tự cộng thêm.
 - Khung Kẻ xấu tự kể thì nhãn ghi thêm "· phóng tác".
 - Tay nhân vật không che chữ, không chạm mặt người khác.
 
