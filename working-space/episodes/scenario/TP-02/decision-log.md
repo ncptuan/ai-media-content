@@ -27,3 +27,17 @@
 - **Các phương án:** (a) 7 phần, Typhoeus gộp với trận cuối; (b) 6 phần, bỏ Typhoeus; (c) 8 phần, tách riêng Typhoeus.
 - **Đã chọn:** (a), mở màn bằng cục đá quấn tã (c22).
 - **Lý do:** (b) mất nhiều chỗ cười và một bậc trước khi Zeus làm vua; (c) dễ quá dài. Cục đá là chỗ vô lý mạnh nhất mà không lộ đáp án.
+
+## 29/12/2026 – Duyệt dàn ý: đoạn mở có lộ đáp án không
+
+- **Vấn đề:** cảnh nuốt cục đá ở đoạn mở đã cho thấy cha của Zeus nuốt con, tức một phần đáp án.
+- **Các phương án:** (a) giữ cục đá làm đoạn mở; (b) mở bằng chi tiết khác (cái đe rơi chín ngày, lưỡi rìu bổ đầu).
+- **Đã chọn:** (a).
+- **Lý do:** đây là chỗ vô lý mạnh nhất. Lý do ông nuốt con và vế "sao tới lượt Zeus thì không ai lật được" vẫn chưa lộ.
+
+## 29/12/2026 – Duyệt dàn ý: thêm c59 mà không mở lại bản gốc
+
+- **Vấn đề:** dàn ý cần nói Cronus bị nhốt cùng các Titan; research chỉ ghi ở mục ghi chú, chưa có mã. Lệnh tải bản gốc trong bước này bị từ chối.
+- **Các phương án:** (a) thêm c59 từ ghi chú, ghi rõ chưa mở lại; (b) không kể số phận của Cronus.
+- **Đã chọn:** (a).
+- **Lý do:** ghi chú đó đã qua bước kiểm research. Bước đối chiếu kịch bản nên mở lại H 820 để xác nhận c59; không xác nhận được thì bỏ câu đó.

@@ -13,6 +13,10 @@
   "outline": {
    "turns": 17,
    "secs": 96
+  },
+  "outline-review": {
+   "turns": 28,
+   "secs": 185
   }
  },
  "failed": {},
