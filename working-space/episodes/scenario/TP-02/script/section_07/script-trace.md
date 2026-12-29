@@ -18,8 +18,7 @@
 | 8.2 | theo truyện | c49 | |
 | 9.1 | theo truyện | c49 | dị bản, đã báo |
 | 9.2 | đùa thêm | | đùa: đồng phục có sẵn |
-| 10.1 | theo truyện | c47, c51 | |
-| 10.2 | theo truyện | c51 | suy ra, nói dè |
+| 10.1 | theo truyện | c47, c51 | suy ra, nói dè bằng "theo những đoạn mình đọc" |
 | 11.1 | chuyển | | đáp câu hỏi lớn |
 | 11.2 | theo truyện | c18, c20, c22, c26 | |
 | 12.1 | chuyển | | đáp vế hai |

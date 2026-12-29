@@ -55,3 +55,16 @@
 - **Các phương án:** (a) chuyển dòng c59 lên bảng chính của research; (b) bỏ câu.
 - **Đã chọn:** (a).
 - **Lý do:** phần 6 cần câu này để trả lời hứa về lời báo thù. c59 vẫn **chưa mở lại bản gốc** (H 820); bước đối chiếu cần xác nhận, không được thì bỏ.
+
+## 29/12/2026 – Áp góp ý vòng 1: chỗ viết khác câu gợi ý
+
+- **Vấn đề:** vài góp ý đụng nhau, hoặc câu "Thay:" còn chỗ dễ hiểu lầm.
+- **Các phương án:** (a) chép nguyên câu gợi ý; (b) ghép hoặc viết lại khi cần, theo thứ tự ưu tiên đối chiếu rồi người nghe.
+- **Đã chọn:** (b).
+  - Phần 1, mười hai Titan: ghép cả hai góp ý, "sau này bị gọi là Titan. Út trong mười hai đứa là Cronus".
+  - Phần 4, ba ông một mắt: dùng câu của đối chiếu ("Mình hiểu đó là..."), vì đây là cách hiểu (c30).
+  - Phần 2, người báo tin: ghi rõ "bố mẹ Cronus" để khỏi hỏi bố mẹ của ai.
+  - Phần 4, Cronus nôn ra: tách hai câu, "bị Đất gài bẫy bằng lời".
+  - Phần 6, gân: "phải có Hermes phụ một tay", không dùng "phải nhờ", vì research không ghi Zeus nhờ.
+- **Lý do:** giải cùng lỗi mà không thêm tình tiết ngoài research.
+- Hai "chỗ muốn thoát" của người nghe không phải lỗi mở, chưa sửa.

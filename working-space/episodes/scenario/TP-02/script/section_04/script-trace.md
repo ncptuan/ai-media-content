@@ -5,6 +5,7 @@
 | 2.1 | theo truyện | c18, c26 | |
 | 2.2 | chuyển | | câu hỏi nhỏ |
 | 3.1 | theo truyện | c26 | |
+| 3.2 | theo truyện | c26 | |
 | 4.1 | theo truyện | c29 | dị bản, đã báo |
 | 4.2 | chuyển | | cài cho phần 7 |
 | 5.1 | theo truyện | c27 | |
@@ -19,7 +20,7 @@
 | 9.1 | chuyển | | |
 | 9.2 | theo truyện | c35, c36 | ghế còn tranh: hai phe còn đánh |
 | 10.1 | theo truyện | c30 | |
-| 10.2 | theo truyện | c30, c06, c08 | suy đoán đã báo bằng "hiểu ra" |
+| 10.2 | theo truyện | c30, c06, c08 | cách hiểu, đã báo bằng "mình hiểu" |
 | 11.1 | theo truyện | c30 | |
 | 11.2 | đùa thêm | c30 | đùa: được tặng nguyên bộ |
 | 12.1 | theo truyện | c34 | |

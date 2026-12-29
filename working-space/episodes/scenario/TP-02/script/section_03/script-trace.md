@@ -4,7 +4,8 @@
 | 2.1 | chuyển | | câu hỏi nhỏ |
 | 3.1 | theo truyện | c20 | |
 | 3.2 | theo truyện | c20 | |
-| 4.1 | ý kiến | c13, c20 | nối lời báo thù, báo bằng "mình nghĩ" |
+| 4.1 | theo truyện | c13 | nhắc lại lời báo thù cho người xem riêng phần |
+| 4.2 | ý kiến | c13, c20 | nối lời báo thù, báo bằng "mình nghĩ" |
 | 5.1 | theo truyện | c21 | |
 | 5.2 | theo truyện | c21 | |
 | 6.1 | theo truyện | c23 | dị bản, đã báo |

@@ -38,6 +38,10 @@
    "dat": false,
    "gay": 1,
    "cung": 14
+  },
+  "apply-1": {
+   "turns": 20,
+   "secs": 73
   }
  },
  "failed": {},
