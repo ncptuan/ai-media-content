@@ -95,6 +95,12 @@
   "apply-3": {
    "turns": 36,
    "secs": 69
+  },
+  "listen-3": {
+   "gay": 0,
+   "cung": 0,
+   "turns": 11,
+   "secs": 32
   }
  },
  "failed": {},
