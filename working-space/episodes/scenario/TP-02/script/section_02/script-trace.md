@@ -6,7 +6,7 @@
 | 2.2 | chuyển | | |
 | 3.1 | theo truyện | c12, c16 | còn sống: về sau vẫn đi báo tin (c16) |
 | 3.2 | theo truyện | c12, c58 | |
-| 4.1 | theo truyện + đùa thêm | c13 | đùa: thua rồi vẫn kịp đặt tên |
+| 4.1 | theo truyện + đùa thêm | c05, c13 | đùa: thua rồi vẫn kịp đặt tên |
 | 4.2 | theo truyện | c13 | |
 | 4.3 | chuyển | | cài cho phần 3, 6 |
 | 5.1 | chuyển | | câu hỏi nhỏ |
