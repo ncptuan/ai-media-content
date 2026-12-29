@@ -6,3 +6,24 @@
 - **Các phương án:** (a) Hesiod, *Theogony*, làm bản chính, Apollodorus bù chi tiết; (b) Apollodorus làm bản chính vì gọn và nhiều chi tiết hơn; (c) trộn hai bản không phân biệt.
 - **Đã chọn:** (a).
 - **Lý do:** Hesiod cũ hơn và kể trọn chuyện ba đời. Chỗ Apollodorus khác được gắn nhãn `dị bản` để kịch bản nói rõ. Phương án (c) dễ làm sai truyện (R2).
+
+## 29/12/2026 – Dàn ý: câu hỏi lớn
+
+- **Vấn đề:** hỏi mỗi "vì sao Zeus lật cha" thì đáp án (Cronus nuốt con) lộ ngay ở phần 2.
+- **Các phương án:** (a) chỉ hỏi theo tên tập; (b) hỏi thêm vế "sao tới lượt Zeus thì không ai lật được nữa".
+- **Đã chọn:** (b). Tên tập giữ nguyên.
+- **Lý do:** vế sau chỉ được đáp ở phần 7, giữ người xem tới cuối.
+
+## 29/12/2026 – Dàn ý: ý kiến cuối tập
+
+- **Vấn đề:** cần một ý kiến thật, người xem cãi được (R5.4).
+- **Các phương án:** (a) Zeus không thắng được nỗi sợ của cha, chỉ làm cùng một việc khéo hơn và sớm hơn; hỏi người xem sẽ làm gì ở ghế đó. (b) Người đáng nể nhất chuyện là Rhea và Đất, không có họ thì không ai lật được ai; hỏi người xem ai mới đáng làm vua.
+- **Đã chọn:** (a).
+- **Lý do:** trả lời thẳng câu hỏi lớn, và kiểu kết khác câu hỏi "khôn hay may" của TP-01 (R12.7).
+
+## 29/12/2026 – Dàn ý: số phần và chi tiết mở màn
+
+- **Vấn đề:** chuyện ba đời nhiều việc, phải vừa 1.600 đến 2.400 tiếng.
+- **Các phương án:** (a) 7 phần, Typhoeus gộp với trận cuối; (b) 6 phần, bỏ Typhoeus; (c) 8 phần, tách riêng Typhoeus.
+- **Đã chọn:** (a), mở màn bằng cục đá quấn tã (c22).
+- **Lý do:** (b) mất nhiều chỗ cười và một bậc trước khi Zeus làm vua; (c) dễ quá dài. Cục đá là chỗ vô lý mạnh nhất mà không lộ đáp án.
