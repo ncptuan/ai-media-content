@@ -33,6 +33,11 @@
    "cung": 4,
    "turns": 33,
    "secs": 134
+  },
+  "gate-0": {
+   "dat": false,
+   "gay": 1,
+   "cung": 14
   }
  },
  "failed": {},
