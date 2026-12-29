@@ -4,7 +4,7 @@ Cập nhật: 27/12/2026. **Trạng thái: xong chặng 1 (luật), 2 (công c�
 
 ## 1. Trả lời nhanh
 
-**Hết 8 tập thì sao?** Chấm kết quả rồi rẽ một trong ba hướng: làm tiếp, chỉnh, hoặc đổi ngách. Tập mới lấy từ một workflow tìm tập, chạy tự động trên GitHub: máy gom ý, chấm điểm và tự chọn; bạn chen vào chọn tay lúc nào cũng được. Skill tìm tập đã có (`channel-find-episodes`); lịch chạy đã viết, đang tắt. Thiết kế ở mục 4.
+**Hết 8 tập thì sao?** Chấm kết quả rồi rẽ một trong ba hướng: làm tiếp, chỉnh, hoặc đổi ngách. Tập mới lấy từ một workflow tìm tập, chạy tự động trên GitHub: máy gom ý, chấm điểm và tự chọn; bạn chen vào chọn tay lúc nào cũng được. Skill tìm tập đã có (`channel-find-episodes`); lịch chạy đã viết, chờ cài lên Cloudflare. Thiết kế ở mục 4.
 
 **Đã có workflow chạy từ đầu đến cuối chưa?** Chạy bằng tay thì có, từ tìm tập tới gói đăng. Workflow GitHub đã viết và chạy khô xong trên máy, chưa chạy lần nào trên GitHub. Từng bước ở mục 5.
 
@@ -151,7 +151,7 @@ Mốc 14/20 là mình đặt, chưa có số nào kiểm chứng. Vì vậy bạ
 | 3. Skill | Sửa bước 2, 4 đến 6, 9 đến 14 ở mục 5; viết mới `channel-find-episodes`; làm bảng ghi kết quả | Mỗi skill chạy thử được trên một đoạn ngắn. **Xong 27/12/2026** phần script; phần Claude viết và chấm thử thật ở chặng 5 |
 | 4. GitHub | Lấy khung hai giai đoạn của kênh tiếng Anh, sửa cho kênh này; thêm workflow tìm tập; thử giọng và dựng hình trên máy chủ GitHub | Chạy khô (không gọi Claude) đi hết chuỗi không lỗi. **Xong 27/12/2026**, đạt cả trên GitHub |
 | 5. **Tập 1 qua workflow** | Chạy thật TP-01 từ đầu đến gói đăng. Sai bước nào sửa bước đó, chạy lại từ đúng bước đó | Có video bạn đồng ý đăng, và danh sách những gì đã sửa |
-| 6. Tập 2 trở đi | Bật lịch chạy hằng tuần | Tập 2 xong mà bạn chỉ phải duyệt lời và duyệt video |
+| 6. Tập 2 trở đi | Bật lịch chạy hằng tuần ([cài hẹn giờ Cloudflare](../tools/timer/readme.md)) | Tập 2 xong mà bạn chỉ phải duyệt lời và duyệt video |
 
 **Chuỗi hoàn chỉnh:**
 
@@ -179,7 +179,7 @@ Tám tập thử giữ nguyên thứ tự đã chốt. Máy tự chọn chỉ b�
 
 **Chặng 4 đã làm gì (27/12/2026):**
 
-- Bốn workflow: `1. Nội dung`, `2. Video`, `Tìm tập`, `Thử máy chủ`. Lịch hằng tuần đang tắt, chỉ bật khi đặt biến `AUTO_CRON` = 1 (chặng 6).
+- Bốn workflow: `1. Nội dung`, `2. Video`, `Tìm tập`, `Thử máy chủ`. Lịch hằng tuần do Cloudflare bấm chạy từ 29/12/2026, vì lịch của GitHub chạy muộn nhiều giờ; code xong, chờ bạn cài theo [hướng dẫn](../tools/timer/readme.md).
 - Chạy khô trên máy bạn, với Claude giả, kho git giả và tập mẫu hai phần: đi từ dòng planning tới video dài, một Short và PR, không lỗi. Thử cả các ca hỏng: hết hạn mức giữa chừng, kịch bản không qua cổng, kết quả sai, bước lỗi hai lần, bạn sửa tay lời, bạn gửi góp ý, hết tập trong hàng chờ.
 - Lệnh của các skill chạy được trong Claude Code thật (nối vào API giả).
 

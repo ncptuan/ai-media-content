@@ -1,0 +1,16 @@
+// Hẹn giờ "1. Nội dung". Cách cài và cách dùng: readme.md cùng thư mục
+// Khoá không nằm ở đây: npx wrangler secret put GITHUB_TOKEN / ALERT_URL
+{
+  "name": "dart-media-timer",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  // Giờ UTC: 00:17, 00:32, 00:47 thứ 4 ở Việt Nam. Cloudflare đếm 1 = Chủ nhật, nên viết TUE.
+  "triggers": { "crons": ["17,32,47 17 * * TUE"] },
+  "vars": {
+    "REPO": "ncptuan/ai-media-content",
+    "WORKFLOW": "1-noi-dung.yml"
+  }
+}

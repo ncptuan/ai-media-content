@@ -93,7 +93,7 @@ def test_workflow_goi_dung_file_va_ghim_action():
             for s in j["steps"]:
                 if s.get("run"): assert subprocess.run(["bash", "-n"], input=s["run"], text=True).returncode == 0
     tuan = yaml.safe_load((GOC / ".github/workflows/1-noi-dung.yml").read_text())
-    assert "vars.AUTO_CRON == '1'" in tuan["jobs"]["noi-dung"]["if"]
+    assert "schedule" not in tuan.get("on", tuan.get(True))   # Cloudflare bấm chạy (tools/timer); thêm lịch ở đây là chạy hai lần
 
 
 def test_video_khong_bao_gio_vao_git():

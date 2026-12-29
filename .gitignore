@@ -25,3 +25,7 @@ working-space/episodes/scenario/*/doan-mau/voice-parts/takes/
 
 # Kết quả dựng thử trên tập mẫu của test
 tests/auto/tap_mau/**/build/
+
+# Hẹn giờ Cloudflare: khoá chạy thử trên máy và file tạm của wrangler
+.dev.vars
+.wrangler/
