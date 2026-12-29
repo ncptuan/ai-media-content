@@ -75,6 +75,11 @@
    "cung": 0,
    "turns": 24,
    "secs": 87
+  },
+  "gate-2": {
+   "dat": true,
+   "gay": 0,
+   "cung": 0
   }
  },
  "failed": {},
