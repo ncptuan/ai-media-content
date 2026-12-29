@@ -16,7 +16,7 @@ Chủ kênh duyệt ngày 2026-12-26: kênh thử hướng này trong 8 tập. D
 | ID | # | Câu chuyện | Khung kể | Lưu ý | Status | Link |
 |---|---|---|---|---|---|---|
 | TP-01 | 1 | Xuân Tóc Đỏ leo rank: từ thằng nhặt banh lên vĩ nhân | Leo hạng | Mới đọc nguyên văn chương 1, 2, 3, 5, 19, 20 | ✅ xong | [đoạn mở đầu](../episodes/scenario/TP-01/nghe-thu/ghi-chu.md) |
-| TP-02 | 2 | Vì sao Zeus phải lật ghế của cha mình | Một câu "vì sao" | | ⬜ chưa làm | |
+| TP-02 | 2 | Vì sao Zeus phải lật ghế của cha mình | Một câu "vì sao" | | 🔎 đang research | [research](deep-research/TP-02.md) |
 | TP-03 | 3 | Bá Kiến kể lại chuyện Chí Phèo | Kẻ xấu tự kể | Được cho nhân vật nói lời tự nghĩ ra; nói rõ là phóng tác ngay đầu tập | ⬜ chưa làm | |
 | TP-04 | 4 | Hòa Thân leo rank: từ thị vệ lên tham quan số một | Leo hạng | Người thật: tách sử với phần đùa | ⬜ chưa làm | |
 | TP-05 | 5 | Vì sao thợ mộc nào cũng nhắc tên Lỗ Ban | Một câu "vì sao" | Bỏ phần bùa chú | ⬜ chưa làm | |
