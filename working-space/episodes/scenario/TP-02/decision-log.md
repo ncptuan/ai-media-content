@@ -87,3 +87,10 @@
 - **Các phương án:** (a) tự đặt tóc, màu áo, món đồ cho từng người, giữ các dấu truyện có tả (Trời đầy sao, một mắt, trăm tay năm mươi đầu, Rhea tóc đẹp, Hera giày vàng, Athena mặc giáp); (b) theo tranh tượng cổ; (c) theo phim, trò chơi quen mắt.
 - **Đã chọn:** (a).
 - **Lý do:** (c) trái R9.4; (b) các dáng quá giống nhau ở nét vẽ đơn giản. Trăm tay và năm mươi đầu chỉ vẽ tượng trưng (16 tay và 9 đầu nhỏ sau lưng).
+
+## 29/12/2026 – Chia cảnh phần 1: đoạn mở dài và cảnh đưa cục đá lên miệng
+
+- **Vấn đề:** câu 1 đến 5 (khoảng 20 giây) cùng ở điện trên mây, dài hơn mức 6 đến 12 giây một cảnh; và có nên vẽ lúc Cronus nuốt cục đá không.
+- **Các phương án:** (a) một cảnh, làm mới hình bằng nét mặt, Zeus đi vào và chữ; (b) cắt làm hai cảnh cùng nơi chốn. Về cục đá: (c) vẽ đưa lên miệng; (d) chỉ cho thấy tay trống.
+- **Đã chọn:** (a) và (c).
+- **Lý do:** skill dặn hai cảnh liền cùng nơi thì gộp. Bảng hình cấm vẽ cảnh nuốt con, còn đây là cục đá, đúng chỗ cười của đoạn mở; hình dừng ở lúc đưa lên miệng.
