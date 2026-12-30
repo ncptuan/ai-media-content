@@ -122,3 +122,10 @@
 - **Các phương án:** (a) giữ một cảnh cho mỗi nơi, làm mới bằng người đi vào, đi ra, đồ vật và chữ; (b) cắt làm hai cảnh cùng nơi. Về gân: (c) chỉ vẽ Zeus xìu và túi buộc kín; (d) vẽ sợi gân. Về lá thăm: (e) vẽ thẻ rộng hơn ngay trong `canh.js`; (f) sửa hàm chung trong `vat_rieng.js`.
 - **Đã chọn:** (a), (c) và (e).
 - **Lý do:** skill dặn hai cảnh liền cùng nơi thì gộp; dàn ý cấm vẽ gân bị cắt; (e) không đụng tới đồ dùng chung.
+
+## 30/12/2026 – Chia cảnh phần 7: nuốt Metis, cảnh dài và chiếc ghế
+
+- **Vấn đề:** vẽ việc nuốt Metis thế nào; đoạn lời báo (khoảng 18 giây) dài hơn mức 6 đến 12 giây một cảnh; dàn ý nhắc "ba chiếc ghế của ba đời".
+- **Các phương án:** (a) chỗ Metis đứng bỗng trống, rồi thấy nàng ở "trong bụng"; (b) vẽ cảnh nuốt. Cho cảnh dài: (c) giữ một cảnh, làm mới bằng bong bóng, người đi vào và chữ; (d) cắt hai cảnh cùng nơi. Về ghế: (e) hai ghế (Cronus, Zeus) ở câu ý kiến và một ghế trống ở câu hỏi cuối; (f) ba ghế, có cả Trời.
+- **Đã chọn:** (a), (c) và (e). Rìu chỉ giơ về phía đầu, không vẽ chạm, không vẽ máu.
+- **Lý do:** bảng hình cấm vẽ cảnh nuốt; skill dặn hai cảnh liền cùng nơi thì gộp; câu ý kiến chỉ so Zeus với cha, thêm Trời thì người xem dễ hiểu là ông cũng làm "cùng một việc".
