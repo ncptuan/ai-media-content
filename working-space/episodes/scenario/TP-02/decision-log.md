@@ -115,3 +115,10 @@
 - **Các phương án:** (a) đá tảng bay qua lại, không trúng ai; (b) sấm và tầm sét. Cho cảnh dài: (c) giữ một cảnh, làm mới bằng người đi vào, đi ra, bảng, bàn tiệc, chữ; (d) cắt thành hai cảnh cùng nơi.
 - **Đã chọn:** (a) và (c).
 - **Lý do:** dàn ý cấm cho Zeus cầm sấm suốt mười năm và cấm đùa về thương vong; skill dặn hai cảnh liền cùng nơi thì gộp.
+
+## 30/12/2026 – Chia cảnh phần 6: cảnh dài, mất gân và lá thăm
+
+- **Vấn đề:** đoạn mở (khoảng 17 giây) và đoạn chia ghế (khoảng 19 giây) dài hơn mức 6 đến 12 giây một cảnh; vẽ chuyện mất gân thế nào; thẻ của `V.thanh_tham` không vừa chữ "ÂM PHỦ".
+- **Các phương án:** (a) giữ một cảnh cho mỗi nơi, làm mới bằng người đi vào, đi ra, đồ vật và chữ; (b) cắt làm hai cảnh cùng nơi. Về gân: (c) chỉ vẽ Zeus xìu và túi buộc kín; (d) vẽ sợi gân. Về lá thăm: (e) vẽ thẻ rộng hơn ngay trong `canh.js`; (f) sửa hàm chung trong `vat_rieng.js`.
+- **Đã chọn:** (a), (c) và (e).
+- **Lý do:** skill dặn hai cảnh liền cùng nơi thì gộp; dàn ý cấm vẽ gân bị cắt; (e) không đụng tới đồ dùng chung.
