@@ -17,6 +17,7 @@ Hỏng, bị huỷ hay quá giờ thì phần đã làm được đẩy lên nh�
 
 - **Lời, hình hoặc gói đăng:** chép [owner-review.md](../../docs/templates/owner-review.md) vào thư mục tập trên nhánh của PR, viết ý, chạy lại `1. Nội dung` với mã tập. Hoặc sửa thẳng `script.vi.txt` trên nhánh rồi chạy lại.
 - **Giọng:** chạy lại `2. Video`, ô đọc lại ghi `phần:dòng`, ví dụ `2:5,7`.
+- **Hết hạn mức 5 giờ của Claude:** máy tự chờ tới giờ mở lại rồi làm tiếp bước đang dở. Không kịp giờ của job (320 phút, `Tìm tập` 70 phút) hoặc hết hạn mức tuần thì dừng, báo giờ mở lại nếu biết. Trong lúc chờ, workflow vẫn hiện là đang chạy; huỷ thì không mất phần đã làm. Chạy trên máy thì không chờ, trừ khi đặt `AUTO_MINUTES`.
 - **Dừng giữa chừng:** chạy lại với đúng mã tập, máy đi tiếp từ bước dở. Bước đã lỗi hai lần thì bị khoá; ghi tên bước vào ô `redo` để mở.
 
 ## Chạy trên máy

@@ -55,6 +55,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           TAP: ${{ inputs.tap }}
+          AUTO_MINUTES: "320"   # bằng timeout-minutes của bước này: hết hạn mức 5 giờ thì chờ mở lại nếu còn kịp
           STOP_AFTER: ${{ inputs.stop_after }}
           REDO: ${{ inputs.redo }}
           DI_TIEP: ${{ inputs.di_tiep && '1' || '0' }}
