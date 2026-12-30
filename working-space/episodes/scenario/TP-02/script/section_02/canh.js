@@ -23,7 +23,7 @@ export function CANH({ luc, cau }) {
   const chinh = luc(2, 'chính cha'), troi = luc(2, 'Trời'), nhot = luc(2, 'nhốt');
   const xuong = cau(3), vung = luc(3, 'vung'), ha = luc(3, 'hạ cha'), luot = luc(4, 'lướt');
   // lên ghế, lời dọa
-  const het = luc(5, 'hết thời'), ghe = luc(6, 'Ghế'), thua = cau(7), mang = luc(7, 'mắng'), titan = luc(7, 'Titan');
+  const song = luc(5, 'không chết'), het = luc(5, 'hết thời'), ghe = luc(6, 'Ghế'), thua = cau(7), mang = luc(7, 'mắng'), titan = luc(7, 'Titan');
   const doa = luc(8, 'dọa'), thu = luc(8, 'báo thù'), nho = cau(9), vay = cau(10), yen = luc(10, 'yên chưa');
   // nhốt lại
   const sach = luc(11, 'sách'), tha = luc(11, 'thả ra'), chinhC = luc(11, 'chính Cronus'), troiL = luc(11, 'trói'), nhotL = luc(11, 'nhốt xuống');
@@ -60,7 +60,7 @@ export function CANH({ luc, cau }) {
           khoa: [k_(0, 'nup', 'quyet'), k_(liem, 'gio_mot', 'quyet'), k_(chinh, 'nup', 'thuong'), k_(nhot, 'nup', 'gian'), k_(xuong + .7, 'nup', 'quyet'), k_(vung, 'gio_mot', 'gian')],
           cam: P => V.liem(P.tp[1][0] + 8, P.tp[1][1], .5, 1.05) });
         V.bui_cay(o(560, 690), 1000, 1.35);
-        if (t > ha) bat(t, ha, 960, 640, () => may_che(o(1000, 960), 640, o(660, 500), 460));
+        if (t > ha) bat(t, ha, 960, 640, () => may_che(o(1080, 1040), 630, o(700, 540), 500));
       },
       chu(t, o) {
         if (t < chinh) {
@@ -94,7 +94,7 @@ export function CANH({ luc, cau }) {
       chu(t, o) {
         const [x, y, c] = o([620, 170, 84], [540, 440, 84]);
         const [a, b, d] = o([1260, 170, 84], [540, 560, 80]);
-        if (t < ghe + .5) chu('còn sống, hết thời', x, y, c, t, het, { giua: true });
+        if (t < ghe + .5) chu(t < het ? 'còn sống' : 'còn sống, hết thời', x, y, c, t, song, { giua: true });
         if (t > ghe + .5 && t < thua) chu('ghế đổi chủ', a, b, d, t, ghe + .5, { giua: true });
         if (t > thua && t < thu) {
           chu('bọn Titan', x, y, c, t, titan, { giua: true });
@@ -110,15 +110,15 @@ export function CANH({ luc, cau }) {
     { tu: cau(11), chuyen: 'lat', doc: [960, 1.02],
       ve(t, o) {
         V.tartarus(t);
-        const gx = o(770, 850);
+        const gx = o(770, 790);
         [[-165, N.TRAM_TAY[0]], [0, N.MOT_MAT[1]], [165, N.TRAM_TAY[2]]].forEach(([d, kieu]) => {
           bong(gx + d, 930, 150);
           N.dien({ kieu, x: gx + d, y: 930, s: .43, t,
             khoa: [k_(0, 'xiu', 'buon'), k_(tha, 'gio_hai_tay', 'dac_y'), k_(chinhC + .3, 'buong', 'ngac_nhien'), k_(troiL, 'xiu', 'do_nguoi')] });
         });
-        V.cong_dong(gx, 940, ss((t - nhotL) / .7), 1.35);
+        V.cong_dong(gx, 940, ss((t - nhotL) / .7), o(1.35, 1.15));
         if (t > chinhC) {
-          const cx = di(t, chinhC, 2150, o(1420, 1370), .5);
+          const cx = di(t, chinhC, 2150, o(1420, 1290), .5);
           bong(cx, 944, 220);
           N.dien({ kieu: N.CRONUS_VUA, x: cx, y: 944, s: .9, t,
             khoa: [k_(0, 'buong', 'thuong'), k_(troiL, 'chi_tay', 'quyet'), k_(hes, 'chong_nanh', 'thuong'), k_(doi, 'chong_nanh', 'dac_y')] });
@@ -128,7 +128,7 @@ export function CANH({ luc, cau }) {
         const [x, y, c] = o([960, 95, 76], [540, 440, 80]);
         if (t < hes) chu('theo sách đời sau', x, y, c, t, sach, { giua: true });
         else if (t < cau(13)) chu('Hesiod không kể', x, y, c, t, hes + .2, { giua: true });
-        chuDo('đổi sếp, chính sách cũ', x, y, c, t, doi + .5, { giua: true });
+        chuDo('đổi sếp, chính sách cũ', x, y, c, t, doi + .2, { giua: true });
       } },
     // 4. Câu 14-17: lấy Rhea, rồi bố mẹ tới báo tin
     { tu: cau(14), doc: [960, 1.02],
@@ -175,7 +175,7 @@ export function CANH({ luc, cau }) {
           V.ghe(cx, 920, .9); bong(cx, 944, 240);
           N.dien({ kieu: N.CRONUS_VUA, x: cx, y: 944, s: 1.0, t, khoa: [k_(0, 'buong', 'thuong'), k_(nuot, 'buong', 'gian')] });
         } else {
-          for (let i = 0; i < 5; i++) if (t > nam + i * .15) V.ta_trong(o(900, 850) + i * o(180, 140), 885, o(1.4, 1.1));
+          for (let i = 0; i < 5; i++) if (t > nam + i * .15) V.ta_trong(o(900, 800) + i * o(180, 125), 885, o(1.4, 1.1));
         }
       },
       chu(t, o) {
