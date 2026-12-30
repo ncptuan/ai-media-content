@@ -101,3 +101,10 @@
 - **Các phương án:** (a) một cảnh ở điện, làm mới hình bằng Rhea đi vào, cục đá đổi tay, nét mặt và chữ; (b) cắt làm hai cảnh cùng nơi chốn. Cho đoạn cuối: (c) một cảnh đảo, "trong bụng" bật lên thành khung tròn; (d) đổi cảnh qua lại hai nơi.
 - **Đã chọn:** (a) và (c).
 - **Lý do:** skill dặn hai cảnh liền cùng nơi thì gộp; (d) đổi cảnh quá dày (R10.8). Vẽ Cronus đưa cục đá lên miệng như đã chọn ở phần 1; không vẽ cảnh nuốt con.
+
+## 30/12/2026 – Chia cảnh phần 4: một cảnh dài ở điện và cảnh nôn
+
+- **Vấn đề:** câu 5 đến 13 (khoảng 25 giây) cùng ở điện trên mây, dài hơn mức 6 đến 12 giây một cảnh; truyện nói Cronus nôn cục đá và các con ra.
+- **Các phương án:** (a) một cảnh, làm mới hình bằng người đi vào, đi ra, ly thuốc, cục đá, anh chị lần lượt bật lên; (b) cắt làm hai, ba cảnh cùng nơi chốn. Về cảnh nôn: (c) vẽ đồ và người ra từ miệng; (d) cho bật ra cạnh ghế, Cronus chỉ ôm bụng, ôm mặt.
+- **Đã chọn:** (a) và (d). Chữ đỏ ở câu cười "cục đá được về trước" là "cục đá: ưu tiên".
+- **Lý do:** skill dặn hai cảnh liền cùng nơi thì gộp; luật bảo lướt chi tiết ghê (R7), còn chữ đỏ không chép lại câu đang đọc.
