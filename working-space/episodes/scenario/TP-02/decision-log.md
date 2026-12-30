@@ -94,3 +94,10 @@
 - **Các phương án:** (a) một cảnh, làm mới hình bằng nét mặt, Zeus đi vào và chữ; (b) cắt làm hai cảnh cùng nơi chốn. Về cục đá: (c) vẽ đưa lên miệng; (d) chỉ cho thấy tay trống.
 - **Đã chọn:** (a) và (c).
 - **Lý do:** skill dặn hai cảnh liền cùng nơi thì gộp. Bảng hình cấm vẽ cảnh nuốt con, còn đây là cục đá, đúng chỗ cười của đoạn mở; hình dừng ở lúc đưa lên miệng.
+
+## 30/12/2026 – Chia cảnh phần 3: cảnh đánh tráo dài và khung "trong bụng"
+
+- **Vấn đề:** câu 12 đến 18 (khoảng 23 giây) cùng ở điện trên mây, dài hơn mức 6 đến 12 giây một cảnh; câu 20 và 21 nói hai nơi cùng lúc.
+- **Các phương án:** (a) một cảnh ở điện, làm mới hình bằng Rhea đi vào, cục đá đổi tay, nét mặt và chữ; (b) cắt làm hai cảnh cùng nơi chốn. Cho đoạn cuối: (c) một cảnh đảo, "trong bụng" bật lên thành khung tròn; (d) đổi cảnh qua lại hai nơi.
+- **Đã chọn:** (a) và (c).
+- **Lý do:** skill dặn hai cảnh liền cùng nơi thì gộp; (d) đổi cảnh quá dày (R10.8). Vẽ Cronus đưa cục đá lên miệng như đã chọn ở phần 1; không vẽ cảnh nuốt con.
