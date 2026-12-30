@@ -7,7 +7,7 @@
 | 1-2 | Phe Zeus có thêm ba ông chú trăm tay, không nương tay nữa | **1. Đỉnh Olympus.** Titan giận, Zeus quyết; ba ông trăm tay bật ra | đen: "thêm ba ông chú" | bụp |
 | 3 | Sét liên tiếp, đất cháy, biển sôi | Zeus giơ sét; chớp giáng, lửa, vũng nước sôi; Titan ôm mặt | đen: "Zeus bung hết sức" | uỵch |
 | 4 | Ném đá, chôn rồi xiềng | Ba ông ném; đá bay, chất đống che Titan; xiềng hiện ra; Zeus đắc ý | đen: "300 tảng đá", "chôn rồi xiềng" | uỵch, sắt |
-| 5-6 | Bị nhốt xuống Tartarus, có Cronus; lời báo thù đã trả | **2. Tartarus.** Cronus và hai Titan buồn, xìu | đen: "Tartarus: dưới cả âm phủ", "lời báo thù của Trời"; đỏ: "mình chấm: trả xong" | nảy |
+| 5-6 | Bị nhốt xuống Tartarus, có Cronus; lời báo thù đã trả | **2. Tartarus.** Cronus (không còn vương miện) và hai Titan buồn, xìu | đen: "Tartarus: dưới cả âm phủ", "lời báo thù của Trời"; đỏ: "mình chấm: trả xong" | nảy |
 | 7-9 | Thả đe đồng, ngày thứ mười mới tới | **3. Mặt cắt đất.** Cái đe rơi, số ngày chạy từ 1 đến 10 | đen: "thả đe đồng", "ngày N"; đỏ: "giao hàng siêu chậm" | uỵch; nhạc tắt |
 | 10-11 | Poseidon lắp cổng, ba ông làm cai ngục | **4. Cổng đồng.** Cổng bật lên, đóng lại; Poseidon cầm đinh ba; ba ông chống nạnh | đen: "Poseidon lắp cổng đồng", "cai ngục mới"; đỏ: "đổi ca: giờ tới lượt gác" | sắt; nhạc tắt |
 | 12-13 | Một ông được gả con gái | Cô dâu đi vào, trái tim; ông bên phải vẫy | đen: "cưới con gái Poseidon"; đỏ: "tù nhân → con rể" | chuông; nhạc tắt |

@@ -77,7 +77,7 @@ export function CANH({ luc, cau }) {
       ve(t, o) {
         V.tartarus(t);
         [0, 1].forEach(i => nguoi_(N.TITAN[i], o(520 + i * 1000, 640 + i * 640), o(.7, .45), t, [k_(0, 'xiu', 'buon'), k_(cro, 'xiu', 'nham')]));
-        nguoi_(N.CRONUS_VUA, 960, o(.9, .64), t, [k_(0, 'xiu', 'buon'), k_(cro, 'buong', 'do_nguoi'), k_(bao, 'om_mat', 'nham'), k_(xong, 'xiu', 'buon')]);
+        nguoi_(N.CRONUS, 960, o(.9, .64), t, [k_(0, 'xiu', 'buon'), k_(cro, 'buong', 'do_nguoi'), k_(bao, 'om_mat', 'nham'), k_(xong, 'xiu', 'buon')]);
       },
       chu(t, o) {
         const [x, y, c] = o([960, 170, 80], [540, 450, 76]);

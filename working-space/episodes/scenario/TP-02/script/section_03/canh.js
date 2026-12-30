@@ -11,7 +11,7 @@ const bat = (t, t0, x, y, ve) => { const k = nay(t, t0); if (k <= 0) return; pus
 const k_ = (t, the, mat) => ({ t, the, mat });
 const giua = (P, dy = 0) => [(P.tt[1][0] + P.tp[1][0]) / 2, P.tt[1][1] + dy];   // chỗ giữa hai tay đang bưng
 // nữ thần thứ hai: cùng bộ NU_THAN, khác tóc và áo để thành "các nữ thần"
-const NU_THAN_2 = { ...N.NU_THAN, toc: 'tet', ao: '#D6DDD0', aod: '#B9C3B2' };
+const NU_THAN_2 = { ...N.NU_THAN, toc: 'muot', ao: '#D6DDD0', aod: '#B9C3B2' };
 
 export function CANH({ luc, cau }) {
   // mở
@@ -38,7 +38,7 @@ export function CANH({ luc, cau }) {
         V.ghe(cx, 920, .9); bong(cx, 944, 240); bong(rx, 944, 240);
         N.dien({ kieu: N.CRONUS_VUA, x: cx, y: 944, s: 1.0, t, khoa: [k_(0, 'chong_nanh', 'thuong'), k_(sau, 'chong_nanh', 'lo_mo'), k_(kieuGi, 'chong_nanh', 'dac_y')] });
         N.dien({ kieu: N.RHEA, x: rx, y: 944, s: 1.05, t, khoa: [k_(0, 'om_bung', 'buon'), k_(sau, 'om_bung', 'so'), k_(kieuGi, 'om_mat', 'so')] });
-        for (let i = 0; i < 5; i++) { const x = o(825 + i * 68, 850 + i * 58), y = 900 + (i % 2) * 34; bat(t, nam + i * .1, x, y, () => V.ta_trong(x, y, o(.62, .52))); }
+        for (let i = 0; i < 5; i++) { const x = o(805 + i * 82, 815 + i * 78), y = 872 + (i % 2) * 62; bat(t, nam + i * .1, x, y, () => V.ta_trong(x, y, o(1.05, .95))); }
       },
       chu(t, o) {
         const [x, y, c] = o([960, 160, 92], [540, 440, 92]);

@@ -129,3 +129,10 @@
 - **Các phương án:** (a) chỗ Metis đứng bỗng trống, rồi thấy nàng ở "trong bụng"; (b) vẽ cảnh nuốt. Cho cảnh dài: (c) giữ một cảnh, làm mới bằng bong bóng, người đi vào và chữ; (d) cắt hai cảnh cùng nơi. Về ghế: (e) hai ghế (Cronus, Zeus) ở câu ý kiến và một ghế trống ở câu hỏi cuối; (f) ba ghế, có cả Trời.
 - **Đã chọn:** (a), (c) và (e). Rìu chỉ giơ về phía đầu, không vẽ chạm, không vẽ máu.
 - **Lý do:** bảng hình cấm vẽ cảnh nuốt; skill dặn hai cảnh liền cùng nơi thì gộp; câu ý kiến chỉ so Zeus với cha, thêm Trời thì người xem dễ hiểu là ông cũng làm "cùng một việc".
+
+## 30/12/2026 – Duyệt chia cảnh: vương miện ở Tartarus và bãi đất ở Crete
+
+- **Vấn đề:** Cronus bị đày vẫn đội vương miện; cảnh đảo Crete làm người đứng trên mặt nước.
+- **Các phương án:** (a) bỏ vương miện ở Tartarus; (b) giữ để dễ nhận. Về đảo: (c) thêm bãi đất trong `V.bien_cret`; (d) dời người lên chân núi trong từng `canh.js`.
+- **Đã chọn:** (a) và (c).
+- **Lý do:** truyện đổi thì dáng đổi theo (R4.1), còn bờm và râu đen vẫn đủ nhận ra; (c) sửa một chỗ cho cả phần 3 và 4.

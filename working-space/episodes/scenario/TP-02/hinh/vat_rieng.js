@@ -45,7 +45,7 @@ export function cong_dong(x, y, k = 1, s = 1) {   // cổng đồng; k = 1 là �
   pop();
 }
 export function dinh_ba(x, y, a = 0, s = 1) { push(); translate(x, y); rotate(a); scale(s); shape(rect(-7, -200, 14, 290), { fill: '#B07A45', lw: 4 }); stroke([[-48, -268], [-48, -204], [48, -204], [48, -268]], 13); stroke([[0, -204], [0, -286]], 13); pop(); }
-export function riu(x, y, a = 0, s = 1) { push(); translate(x, y); rotate(a); scale(s); shape(rr(-9, -150, 18, 190, 8), { fill: '#A9713F', lw: 5 }); shape(spline([[8, -160], [70, -190], [88, -130], [70, -76], [8, -108]]), { fill: '#A9ADB0', lw: 6 }); pop(); }
+export function riu(x, y, a = 0, s = 1) { push(); translate(x, y); rotate(a); scale(s); shape(rr(-9, -150, 18, 190, 8), { fill: '#A9713F', lw: 5 }); shape([[6, -150], [34, -156], [76, -202], [94, -168], [100, -130], [92, -92], [72, -62], [36, -108], [6, -112]], { fill: '#A9ADB0', lw: 6 }); pop(); }
 export function thanh_tham(x, y, chu_ = '?', a = 0) { push(); translate(x, y); rotate(a); shape(rect(-16, -150, 32, 160), { fill: '#D9C48E', lw: 5 }); shape(rr(-70, -250, 140, 104, 10), { fill: '#FBF7EA', lw: 6 }); text(chu_, 0, -182, { font: F(52) }); pop(); }   // thăm: TRỜI, BIỂN, ÂM PHỦ
 export function ghe(x, y, s = 1, mau = '#C9963F') {   // chiếc ghế của vua các thần; (x, y) là chân ghế, mặt ghế ở y - 200*s
   push(); translate(x, y); scale(s);
@@ -99,8 +99,9 @@ export function bien_cret(t) {   // đảo Crete: biển phía trước, núi r�
   nhat(spline([[420, 880], [800, 520], [1100, 300], [1340, 420], [1540, 340], [1800, 880]], false), '#D5D9BC');
   for (let i = 0; i < 18; i++) { const x = 720 + (i * 137 % 960), y = 560 + (i * 71 % 250); nhat([[x - 34, y + 40], [x, y - 36], [x + 34, y + 40]], '#C3CB9C', 4); }
   nhat(spline([[1240, 880], [1270, 700], [1390, 640], [1510, 700], [1540, 880]], false), '#8D8577');
-  nhat(rect(100, 882, 1720, 100), '#D3E0DE');
-  for (let i = 0; i < 12; i++) { const x = 160 + i * 140 + 10 * Math.sin(t * 2 + i), y = 912 + (i % 3) * 22; stroke([[x, y], [x + 54, y]], 4, L); }
+  dat('#E6DCC0');
+  nhat(rect(100, 988, 1720, 100), '#D3E0DE');
+  for (let i = 0; i < 12; i++) { const x = 160 + i * 140 + 10 * Math.sin(t * 2 + i), y = 1010 + (i % 3) * 22; stroke([[x, y], [x + 54, y]], 4, L); }
 }
 export function hang_sau() {   // trong hang trên núi
   nhat(spline([[140, 940], [150, 520], [380, 250], [760, 180], [1180, 190], [1560, 270], [1770, 540], [1780, 940]]), '#C9BEA8', 8);

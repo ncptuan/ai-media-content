@@ -183,9 +183,9 @@ export function CANH({ luc, cau }) {
         bong(gx, 930, 240);
         N.dien({ kieu: N.DAT, x: gx, y: 930, s: .95, t,
           khoa: [k_(0, 'buong', 'buon'), k_(liem, 'gio_mot', 'quyet'), k_(nhan, 'dua_ra', 'quyet'), k_(dut, 'dua_ra', 'thuong')],
-          cam: P => { if (t > liem && t < cam) V.liem(P.tp[1][0], P.tp[1][1], .15, 1.05); } });
+          cam: P => { if (t > liem && t < cam) V.liem(P.tp[1][0], P.tp[1][1], .9, 1.0); } });
         dan_con(t, [N.TITAN[0], N.TITAN[1], N.MOT_MAT[0], N.TITAN[2]], o(1070, 1020), o(150, 100), 905, .5, t < hoi ? 'buon' : 'so', t < so ? 'buong' : 'xiu');
-        const cx = di(t, nhan, o(1650, 1390), o(780, 820), .5);
+        const cx = di(t, nhan, o(1650, 1390), o(890, 880), .5);
         bong(cx, 944, 200);
         N.dien({ kieu: N.CRONUS, x: cx, y: 944, s: .8, t,
           khoa: [k_(0, 'xiu', 'buon'), k_(so, 'xiu', 'so'), k_(nhan, 'gio_mot', 'quyet'), k_(dut, 'chong_nanh', 'dac_y')] });

@@ -60,7 +60,7 @@ export function CANH({ luc, cau }) {
           khoa: [k_(0, 'nup', 'quyet'), k_(liem, 'gio_mot', 'quyet'), k_(chinh, 'nup', 'thuong'), k_(nhot, 'nup', 'gian'), k_(xuong + .7, 'nup', 'quyet'), k_(vung, 'gio_mot', 'gian')],
           cam: P => V.liem(P.tp[1][0] + 8, P.tp[1][1], .5, 1.05) });
         V.bui_cay(o(560, 690), 1000, 1.35);
-        if (t > ha) bat(t, ha, 960, 640, () => may_che(o(1080, 1040), 630, o(700, 540), 500));
+        if (t > ha) bat(t, ha, 960, 640, () => may_che(o(1080, 1040), 630, o(700, 540), 390));
       },
       chu(t, o) {
         if (t < chinh) {
@@ -128,7 +128,7 @@ export function CANH({ luc, cau }) {
         const [x, y, c] = o([960, 95, 76], [540, 440, 80]);
         if (t < hes) chu('theo sách đời sau', x, y, c, t, sach, { giua: true });
         else if (t < cau(13)) chu('Hesiod không kể', x, y, c, t, hes + .2, { giua: true });
-        chuDo('đổi sếp, chính sách cũ', x, y, c, t, doi + .2, { giua: true });
+        chuDo('đổi sếp, chính sách cũ', x, y, c, t, luc(13, 'giữ nguyên') + .1, { giua: true });
       } },
     // 4. Câu 14-17: lấy Rhea, rồi bố mẹ tới báo tin
     { tu: cau(14), doc: [960, 1.02],

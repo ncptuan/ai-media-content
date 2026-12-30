@@ -24,7 +24,7 @@
 | 20 | Trong bụng: năm đứa và một cục đá | Khung tròn "trong bụng" bật lên: năm anh chị và cục đá | đen: "5 đứa + 1 cục đá" | bụp |
 | 21 | Ngoài đảo có một đứa đang lớn | Bé thành Zeus nhỏ, lớn dần, chống nạnh | đen: "một đứa đang lớn" | nảy |
 
-Dùng lại nhân vật, đồ vật, nơi chốn trong `hinh/`, không đổi dáng ai. Nữ thần thứ hai là biến thể của `NU_THAN` (tóc tết, áo xanh nhạt), khai ngay trong `canh.js` của phần này.
+Dùng lại nhân vật, đồ vật, nơi chốn trong `hinh/`, không đổi dáng ai. Nữ thần thứ hai là biến thể của `NU_THAN` (tóc mượt, áo xanh nhạt), khai ngay trong `canh.js` của phần này.
 
 Chỗ còn yếu:
 

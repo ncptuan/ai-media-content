@@ -13,7 +13,7 @@ Truyện gần như không tả ngoại hình (research, mục Nhân vật), nê
 | `TROI` | Trời, ông nội | to nhất, tóc râu áo màu xanh đêm đầy sao | 1, 2, 3 (cha của Rhea), 6, 7 |
 | `DAT` | Đất, bà nội | búi tóc cài lá, áo xanh lá | 1, 2, 3, 4, 5, 6, 7 |
 | `CRONUS` | Cronus lúc là con út | bờm tóc đen, râu đen, áo mận | 1, 2 |
-| `CRONUS_VUA` | Cronus từ khi lên ghế | thêm vương miện | mở đầu, 2, 3, 4, 5, 6 |
+| `CRONUS_VUA` | Cronus từ khi lên ghế (bị đày xuống Tartarus ở phần 6 thì dùng lại `CRONUS`) | thêm vương miện | mở đầu, 2, 3, 4, 5, 6 |
 | `ZEUS_NHO` (s khoảng .65) | Zeus còn bé | chỏm tóc vàng hai ngạnh | 3 |
 | `ZEUS` | Zeus lớn | chỏm tóc vàng hai ngạnh, áo xanh dương, không râu | 4, 5, 6 |
 | `ZEUS_VUA` | Zeus lên ghế | thêm vương miện nhỏ, áo dài | cuối 6, 7 |

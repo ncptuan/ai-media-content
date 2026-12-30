@@ -1,7 +1,7 @@
 // TP-02, phần 7: Zeus nghe lời báo y như cha. Mốc giờ lấy từ chữ được đọc.
-import { back, ss, clamp } from '/core/lib.js';
+import { back, ss } from '/core/lib.js';
 import { push, pop, translate, scale, shape, fillOnly, stroke, ell, rect, spline } from '/styles/scifi-toon/demo/toon.js';
-import { chu, chuDo, bong, net } from './giay.js';
+import { chu, chuDo, bong } from './giay.js';
 import * as N from './nhan_vat.js';
 import * as V from './vat_rieng.js';
 import * as W from './do_vat.js';
@@ -87,7 +87,7 @@ export function CANH({ luc, cau }) {
           chu('Đất và Trời', a, b, d, t, dat, { giua: true });
         } else if (t < cau(9)) {
           chu(t < me ? 'từng báo cho cha' : 'từng bày kế cho mẹ', x, y, c, t, t < me ? cha : me, { giua: true });
-          chuDo('phe nào cũng tư vấn', a, b, d, t, phe + .2, { giua: true });
+          chuDo('phe nào cũng tư vấn', a, b, d, t, luc(8, 'tư vấn') + .1, { giua: true });
         } else {
           chu('không chỉ báo', x, y, c, t, cau(9), { giua: true });
           chu('khuyên: nuốt Metis', a, b, d, t, nuotm, { giua: true });
@@ -197,7 +197,6 @@ export function CANH({ luc, cau }) {
           nguoi_(t < hoi2 ? N.ZEUS : N.ZEUS_VUA, x, o(.9, .72), t,
             [k_(0, 'buong', 'thuong'), k_(ut, 'chong_nanh', 'quyet'), k_(cuu, 'vay', 'dac_y'), k_(hoi2, 'buong', 'thuong'), k_(ycha, 'buong', 'thuong'), k_(som, 'chi_tay', 'quyet'), k_(truoc, 'chong_nanh', 'thuong')]);
         }
-        if (t > som + .2) for (let i = 0; i < 2; i++) net([[o(1420 + i * 40, 1300 + i * 30), 990], [o(1180 + i * 40, 1170 + i * 30), 990]], 7, clamp((t - som - .2) / .4));
       },
       chu(t, o) {
         const [x, y, c] = o([960, 130, 84], [540, 420, 80]);

@@ -1,7 +1,7 @@
 // TP-02, phần 5: Mười năm không ai thắng. Mốc giờ lấy từ chữ được đọc.
 import { back, ss } from '/core/lib.js';
 import { push, pop, translate, scale, shape, rect, stroke, text } from '/styles/scifi-toon/demo/toon.js';
-import { chu, chuDo, bong, XAM } from './giay.js';
+import { chu, chuDo, bong, XAM, NHAT } from './giay.js';
 import * as N from './nhan_vat.js';
 import * as V from './vat_rieng.js';
 
@@ -76,7 +76,7 @@ export function CANH({ luc, cau }) {
       ve(t, o) {
         if (!o(0, 1)) V.hai_nui();
         else {
-          V.nui(660, 880, 500, 320, '#DDD3BC', 0); V.nui(1260, 880, 500, 320, '#D6DDD0'); stroke([[420, 944], [1500, 944]], 4);
+          V.nui(660, 880, 500, 320, '#DDD3BC', 0); V.nui(1260, 880, 500, 320, '#D6DDD0'); stroke([[420, 944], [1500, 944]], 4, { line: NHAT });
           text('OTHRYS', 660, 525, { font: '48px Hand', fill: XAM }); text('OLYMPUS', 1260, 525, { font: '48px Hand', fill: XAM });
         }
         [0, 1].forEach(i => { if (t > nui + i * .15) nguoi_(N.TITAN[i], o(220 + i * 230, 540 + i * 125), o(.74, .5), t,
@@ -102,7 +102,7 @@ export function CANH({ luc, cau }) {
           chu('0 : 0', a, b, o(130, 110), t, hoa, { giua: true });
         } else {
           chu(t < cap3 ? 'vào lớp 1' : 'lớp 1 → cấp 3', x, y, c, t, t < cap3 ? lop1 : cap3, { giua: true });
-          chuDo('tỉ số: vẫn hoà', a, b, d, t, tiso, { giua: true });
+          chuDo('tỉ số: vẫn hoà', a, b, d, t, luc(11, 'vẫn hoà'), { giua: true });
         }
       } },
     // 4. Câu 12-14: Đất chỉ ra người còn thiếu

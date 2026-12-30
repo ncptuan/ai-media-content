@@ -55,8 +55,8 @@ export function CANH({ luc, cau }) {
       chu(t, o) {
         const [x, y, c] = o([960, 150, 92], [540, 440, 84]);
         if (t < anh) chu(t < veo ? 'Zeus đã lớn' : 'tuổi thơ: cái vèo', x, y, c, t, t < veo ? lon : veo, { giua: true });
-        else if (t < gi) chu('anh chị còn kẹt', o(450, 540), o(220, 440), o(76, 80), t, bung, { giua: true });
-        else chu('lấy ra kiểu gì?', o(470, 540), o(220, 440), o(84, 88), t, gi, { giua: true });
+        else if (t < gi) chu('anh chị còn kẹt', o(450, 540), o(220, 405), o(76, 80), t, bung, { giua: true });
+        else chu('lấy ra kiểu gì?', o(470, 540), o(220, 405), o(84, 88), t, gi, { giua: true });
       } },
     // 2. Câu 5-13: Cronus bị lừa (hoặc bị chuốc thuốc), rồi cục đá và các con lần lượt ra
     { tu: cau(5), doc: [960, 1],

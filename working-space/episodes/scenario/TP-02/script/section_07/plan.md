@@ -19,7 +19,7 @@
 | 18 | Đi làm có sẵn đồng phục | Athena vẫy đắc ý, Zeus đơ | **ngày đầu, có đồng phục** | nảy, tắt nhạc |
 | 19 | Con trai không ra đời | **6. Điện.** Zeus bên ghế; bong bóng em bé đổi thành tã trống | con trai: không ra đời / hết ai lật Zeus | |
 | 20–21 | Vì sao phải lật? | **7. Đồi đất (lật trang).** Zeus đứng sẵn; Cronus sợ, Rhea bế con hiện lần lượt | vì sao phải lật? / sợ nên nuốt, giấu đứa út, quay về cứu | bụp |
-| 22–23 | Sao hết ai lật? | Cronus cầm tã trống; Zeus bước lên một bước, vạch hai gạch | sao hết ai lật? / cha: nuốt con / Zeus: nuốt mẹ / sớm hơn một bước | bút |
+| 22–23 | Sao hết ai lật? | Cronus cầm tã trống; Zeus bước lên một bước | sao hết ai lật? / cha: nuốt con / Zeus: nuốt mẹ / sớm hơn một bước | bút |
 | 24–25 | Theo mình, vẫn nỗi sợ của cha | **8. Điện.** Cronus và Zeus, hai ghế cạnh nhau, cùng sợ; rồi Zeus đắc ý | theo mình / vẫn nỗi sợ của cha / cùng một việc / khéo hơn, sớm hơn | |
 | 26 | Bạn làm gì? | **9. Điện.** Chiếc ghế trống; Đất và Trời tới hai bên như sắp cố vấn cho bạn | nếu bạn ngồi ghế đó / bạn làm gì? | chuông |
 
