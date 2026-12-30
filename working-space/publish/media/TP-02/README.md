@@ -1,6 +1,6 @@
 # TP-02: gói đăng
 
-Làm ngày 30/12/2026, trước khi dựng video (chạy tự động, chủ kênh chưa duyệt, chưa qua bước chấm gói đăng R13.6).
+Làm ngày 30/12/2026, trước khi dựng video (chạy tự động, chủ kênh chưa duyệt). Đã qua bước chấm gói đăng R13.6, xem `evaluation/goi-dang.md` trong thư mục tập.
 
 | File | Nội dung |
 |---|---|
@@ -15,7 +15,7 @@ Làm ngày 30/12/2026, trước khi dựng video (chạy tự động, chủ kê
 |---|---|---|
 | Dài | Vì sao Zeus phải lật ghế cha? Bắt đầu từ một ông nội | Sợ mất ghế, vua các thần vẫn bị lừa bằng một cục đá |
 | Phần 1 | Cả đàn con sợ cha, người cầm liềm lại là đứa út | Việc to nhất nhà các thần, cuối cùng giao cho đứa út |
-| Phần 2 | Ông vua này tin sái cổ lời của người mình vừa lật | Đổi sếp trên trời, chuyện trói anh em vẫn y như cũ |
+| Phần 2 | Vừa lật được cha, vua mới lại nghe chính cha báo tin xấu | Đổi sếp trên trời, chuyện trói anh em vẫn y như cũ |
 | Phần 3 | Vua các thần nhận một cục đá quấn tã, nuốt luôn | Muốn giấu em bé thì phải làm cho thật ồn |
 | Phần 4 | Nôn ra đầu tiên lại là cục đá nuốt sau cùng | Cứu các chú một lần, Zeus được tặng nguyên bộ sấm sét |
 | Phần 5 | Zeus đăng tin tuyển quân, người tới đầu được thưởng to | Hai phe mỗi bên một ngọn núi, đánh mười năm vẫn hoà |

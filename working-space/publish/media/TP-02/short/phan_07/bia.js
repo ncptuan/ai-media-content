@@ -8,9 +8,9 @@ const om = ve => P => ve((P.tt[1][0] + P.tp[1][0]) / 2, (P.tt[1][1] + P.tp[1][1]
 export const BIA = {
   ve(t) {
     nen_tia(XANH, '#3F98BD', 540, 1100);
-    dien({ kieu: ATHENA, x: 390, y: 1640, s: 1.15, t, khoa: K('gio_hai_tay', 'dac_y') });
-    dien({ kieu: ZEUS_VUA, x: 390, y: 2490, s: 1.9, t, khoa: K('buong', 'do_nguoi') });
-    dien({ kieu: NGUOI_RIU, x: 890, y: 2250, s: 1.65, quay: -1, t, khoa: K('gio_mot', 'ngac_nhien'), cam: P => V.riu(P.tp[1][0], P.tp[1][1], -.5, 1) });
+    dien({ kieu: ATHENA, x: 390, y: 1470, s: 0.9, t, khoa: K('gio_hai_tay', 'dac_y') });
+    dien({ kieu: ZEUS_VUA, x: 390, y: 2030, s: 1.45, t, khoa: K('buong', 'do_nguoi') });
+    dien({ kieu: NGUOI_RIU, x: 860, y: 2020, s: 1.45, quay: -1, t, khoa: K('gio_mot', 'ngac_nhien'), cam: P => V.riu(P.tp[1][0], P.tp[1][1], -.5, 1) });
   },
   chu(t) {
     chu_to('ĐẺ BẰNG', 540, 505, 210, { nghieng: -.03 });

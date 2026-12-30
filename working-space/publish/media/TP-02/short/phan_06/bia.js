@@ -9,7 +9,7 @@ export const BIA = {
   ve(t) {
     nen_tia(DO_TUOI, '#EA7050', 540, 1100);
     V.typhoeus(600, 1570, 0, 1.15);
-    dien({ kieu: ZEUS, x: 300, y: 2350, s: 1.9, t, khoa: K('giat_minh', 'so') });
+    dien({ kieu: ZEUS, x: 300, y: 2230, s: 1.9, t, khoa: K('giat_minh', 'so') });
   },
   chu(t) {
     chu_to('CHƯA ĐƯỢC', 540, 505, 210, { nghieng: -.03 });

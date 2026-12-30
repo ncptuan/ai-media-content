@@ -158,10 +158,13 @@
   },
   "pack": {
    "turns": 42,
-   "secs": 182
+   "secs": 182,
+   "loi": "24e8936b8b"
   }
  },
- "failed": {},
+ "failed": {
+  "pack-review": 1
+ },
  "gate": {
   "dat": true,
   "gay": 0,

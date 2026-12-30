@@ -143,3 +143,18 @@
 - **Các phương án:** cho video dài: (a) cục đá bị nuốt nhầm; (b) hỏi thẳng vì sao Zeus lật ghế cha; (c) Zeus nuốt Metis. Cho phần 7: (d) nêu cái rìu; (e) chỉ nói Athena ra từ đầu.
 - **Đã chọn:** (a) và (d).
 - **Lý do:** (a) người chưa biết truyện vẫn hiểu; (b) giữ làm câu dự phòng; (c) lộ đáp án câu hỏi lớn (R13.5). Lời kể phần 7 đã nói rõ "sách đời sau kể", và tiêu đề không gán chi tiết đó cho Hesiod.
+
+## 30/12/2026 – Chấm gói đăng: thay tiêu đề phần 2, 4, 7 và vẽ lại bìa
+
+- **Vấn đề:** ba tiêu đề khó hiểu, lộ câu đùa hoặc trùng ý với bìa; vài bìa dọc bị khung cắt 3:4 làm cụt mặt.
+- **Các phương án:** cho phần 7: (a) giữ tiêu đề cái rìu, đổi chữ bìa; (b) giữ chữ bìa "đẻ bằng đầu", đổi tiêu đề sang lời báo. Cho khung cắt: (c) thu nhỏ Zeus ở phần 7 dưới mức `s` 1,9; (d) giữ cỡ và chịu cụt mặt.
+- **Đã chọn:** (b) và (c). Quyết định này thay cho việc chọn tiêu đề "cái rìu" ở mục trước.
+- **Lý do:** tiêu đề và bìa không nên nói một ý (R13.4); mặt phải nhìn được trên lưới trang cá nhân. Các câu đã cân nhắc ở `evaluation/goi-dang.md`.
+
+## 30/12/2026 – Gói đăng: check_pack.py còn báo thư mục lạ `.claude`
+
+- **Vấn đề:** `publish/media/TP-02/` và `publish/media/TP-02/short/` có thư mục `.claude/.cc-writes`. Tên này là của công cụ chạy Claude, không thuộc gói đăng, nhưng phép kiểm tính là thư mục lạ.
+- **Phương án:** (a) xoá thư mục; (b) sửa `check_pack.py` để bỏ qua thư mục ẩn; (c) để nguyên và báo.
+- **Đã chọn:** (c).
+- **Lý do:** đây là tên được hộp cát bảo vệ, không xoá trong phiên chạy. Script nằm trong thư mục skill, không sửa khi chạy tự động.
+- **Cần làm ngoài phiên này:** xoá hai thư mục đó rồi chạy lại phép kiểm, hoặc cho dòng 88 của `check_pack.py` bỏ qua tên bắt đầu bằng dấu chấm.

@@ -8,13 +8,13 @@ const om = ve => P => ve((P.tt[1][0] + P.tp[1][0]) / 2, (P.tt[1][1] + P.tp[1][1]
 export const BIA = {
   ve(t) {
     nen_tia(TIM, '#8D70B8', 540, 1200);
-    dien({ kieu: TRAM_TAY[0], x: 700, y: 2070, s: 1.6, quay: -1, t, khoa: K('buong', 'ngac_nhien') });
-    dien({ kieu: ZEUS, x: 250, y: 2270, s: 1.9, t, khoa: K('dua_ra', 'dac_y') });
-    V.tiec(540, 1620);
+    dien({ kieu: TRAM_TAY[0], x: 700, y: 1980, s: 1.6, quay: -1, t, khoa: K('buong', 'ngac_nhien') });
+    dien({ kieu: ZEUS, x: 250, y: 2180, s: 1.9, t, khoa: K('dua_ra', 'dac_y') });
+    V.tiec(540, 1530);
   },
   chu(t) {
-    chu_to('ĂN ĐI CHÚ', 540, 505, 210, { nghieng: -.03 });
-    chu_to('RỒI NHỜ', 540, 755, 210, { mau: VANG, nghieng: -.03 });
+    chu_to('CẦN THÊM', 540, 505, 210, { nghieng: -.03 });
+    chu_to('300 TAY!', 540, 755, 210, { mau: VANG, nghieng: -.03 });
     nhan('Phần 5/7', 540, 285, 76);
   },
 };

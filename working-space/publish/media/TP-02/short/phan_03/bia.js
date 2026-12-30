@@ -9,13 +9,13 @@ export const BIA = {
   ve(t) {
     nen_tia(LA, '#5AB7A6', 540, 1200);
     dien({ kieu: LINH, x: 640, y: 2250, s: 2.1, quay: -1, t, khoa: K('gio_mot', 'quyet'), cam: P => V.giao(P.tp[1][0], P.tp[1][1], -.2) });
-    V.khien(300, 1550, 2.3);
-    V.chuong_am(300, 1550, 0, 2.3);
-    V.be_ta(830, 1720, 2.7, 1);
+    V.khien(260, 1420, 2.1);
+    V.chuong_am(260, 1420, 0, 2.1);
+    V.be_ta(890, 1500, 2.4, 1);
   },
   chu(t) {
-    chu_to('BÉ KHÓC?', 540, 505, 210, { nghieng: -.03 });
-    chu_to('GÕ TO LÊN', 540, 755, 210, { mau: VANG, nghieng: -.03 });
+    chu_to('ĐỪNG ĐỂ', 540, 505, 210, { nghieng: -.03 });
+    chu_to('BỐ NGHE!', 540, 755, 210, { mau: VANG, nghieng: -.03 });
     nhan('Phần 3/7', 540, 285, 76);
   },
 };
