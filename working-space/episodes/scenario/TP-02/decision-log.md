@@ -108,3 +108,10 @@
 - **Các phương án:** (a) một cảnh, làm mới hình bằng người đi vào, đi ra, ly thuốc, cục đá, anh chị lần lượt bật lên; (b) cắt làm hai, ba cảnh cùng nơi chốn. Về cảnh nôn: (c) vẽ đồ và người ra từ miệng; (d) cho bật ra cạnh ghế, Cronus chỉ ôm bụng, ôm mặt.
 - **Đã chọn:** (a) và (d). Chữ đỏ ở câu cười "cục đá được về trước" là "cục đá: ưu tiên".
 - **Lý do:** skill dặn hai cảnh liền cùng nơi thì gộp; luật bảo lướt chi tiết ghê (R7), còn chữ đỏ không chép lại câu đang đọc.
+
+## 30/12/2026 – Chia cảnh phần 5: hình cho mười năm chiến tranh và cảnh dài
+
+- **Vấn đề:** vẽ mười năm đánh nhau thế nào; đoạn tuyển quân (khoảng 17 giây) và đoạn đãi tiệc (khoảng 16 giây) dài hơn mức 6 đến 12 giây một cảnh.
+- **Các phương án:** (a) đá tảng bay qua lại, không trúng ai; (b) sấm và tầm sét. Cho cảnh dài: (c) giữ một cảnh, làm mới bằng người đi vào, đi ra, bảng, bàn tiệc, chữ; (d) cắt thành hai cảnh cùng nơi.
+- **Đã chọn:** (a) và (c).
+- **Lý do:** dàn ý cấm cho Zeus cầm sấm suốt mười năm và cấm đùa về thương vong; skill dặn hai cảnh liền cùng nơi thì gộp.
