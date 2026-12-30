@@ -104,3 +104,32 @@ def test_video_khong_bao_gio_vao_git():
     assert bo_qua == ds
     theo_doi = subprocess.run(["git", "ls-files", "*.mp4", "*.mp3", "*.wav"], cwd=GOC, capture_output=True, text=True).stdout
     assert theo_doi == ""
+
+
+def test_doi_bang_phien_am_cua_tap_thi_chi_thu_lai_phan_co_ten_do(tmp_path):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "working-space/tools/auto"))
+    import stage2
+    for n, loi, doc in (("01", "Narrator: [clear] Zeus cười. [beat]\nNarrator: Hết.\n", "Dớt cười.\nHết."), ("02", "Narrator: Đất im.\n", "Đất im.")):
+        s = tmp_path / f"script/section_{n}"; (s / "voice-parts").mkdir(parents=True)
+        (s / "script.vi.txt").write_text(loi); (s / "voice-parts/part_01.txt").write_text(f"vieneu|x|0.9|[0]\n{doc}")
+    bang = tmp_path / "pronounce.json"; con = lambda: [stage2.read_as_now(tmp_path / f"script/section_{n}") for n in ("01", "02")]
+    bang.write_text('{"Zeus": "Dớt"}'); assert con() == [True, True]
+    bang.write_text('{"Zeus": "Giớt"}'); assert con() == [False, True]
+
+
+def test_them_ten_vao_bang_chung_khong_lam_thu_lai_phan_khac(tap, monkeypatch, tmp_path):
+    s = tap[0] / "script/section_01"; (s / "voice-parts").mkdir()
+    (s / "script.vi.txt").write_text("Narrator: Zeus cười.\n"); goi = []
+    bang = tmp_path / "giong/pronounce.json"; bang.parent.mkdir(); bang.write_text('{"Zeus": "Dớt"}')
+    (bang.parent / "vieneu_tts.py").write_text("")
+    monkeypatch.setattr(stage2, "VOICE", bang.parent / "render_voice.py")
+    def thu(*a):
+        goi.append(a); doc = json.loads(bang.read_text())["Zeus"]
+        (s / "voice-parts/part_01.txt").write_text(f"vieneu\n{doc} cười.")
+        for f in ("voice.mp3", "words.json", "voice-parts/timing.json"): (s / f).write_text("x")
+        return ""
+    monkeypatch.setattr(stage2, "run", thu)
+    note = {"voice": {}}; lan = lambda: (stage2.voice("TP-01", note, {}), len(goi))[1]
+    assert lan() == 1 and lan() == 1
+    bang.write_text('{"Zeus": "Dớt", "Loki": "Lô-ki"}'); assert lan() == 1
+    bang.write_text('{"Zeus": "Giớt"}'); assert lan() == 2

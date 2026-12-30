@@ -50,3 +50,27 @@ def test_giong_va_hinh_cung_cham_nhu_nhau():
     giong = float(re.search(r"^VIENEU_TEMPO = ([\d.]+)", (goc / "voice/render_voice.py").read_text(), re.M)[1])
     hinh = float(re.search(r"const NHIP = ([\d.]+)", (goc / "render/toon/trang.js").read_text())[1])
     assert giong == hinh == dung.CHAM
+
+
+def doan_co_giong(tap, kich_ban, doc, bang):
+    """Một phần đã thu giọng, mỗi tiếng dài 0,1 giây. `doc` là các câu như máy đọc."""
+    s = tap / "script/section_01"; (s / "voice-parts").mkdir(parents=True)
+    (tap / "pronounce.json").write_text(json.dumps(bang)); (s / "script.vi.txt").write_text(kich_ban)
+    (s / "voice-parts/timing.json").write_text(json.dumps({"total": 9.0, "sentences": [{"file": f"voice-parts/s_{i:03d}.mp3", "start": float(i), "text": c} for i, c in enumerate(doc)]}))
+    (s / "words.json").write_text(json.dumps({f"s_{i:03d}.mp3": {"words": [{"w": w, "start": k / 10, "end": (k + 1) / 10} for k, w in enumerate(c.split())]} for i, c in enumerate(doc)}))
+    return s
+
+
+def test_ten_doi_cach_doc_van_tim_duoc_bang_chu_trong_kich_ban(tmp_path):
+    """TP-02 hỏng ngày 30/12/2026: canh.js ghi 'Cronus', mốc giờ ghi 'Cờ-rô-nớt'."""
+    s = doan_co_giong(tmp_path, "Narrator: [clear] Đó là Cronus, cha Zeus. Rồi Mary Ann về. [beat]\nNarrator: [sad] Hết.\n",
+                      ["Đó là Cờ-rô-nớt, cha Dớt.", "Rồi Me ri En về.", "Hết."], {"Cronus": "Cờ-rô-nớt", "Zeus": "Dớt", "Mary Ann": "Me ri En"})
+    cau = du_lieu(s)["cau"]
+    assert [[w["w"] for w in c["tu"]] for c in cau] == [["Đó", "là", "Cronus,", "cha", "Zeus."], ["Rồi", "Mary", "Ann", "về."], ["Hết."]]
+    assert cau[0]["loi"] == "Đó là Cronus, cha Zeus." and cau[0]["tu"][2]["t"] == .2
+    assert [w["t"] for w in cau[1]["tu"]] == [1.0, 1.1, 1.25, 1.4]   # tên hai chữ đọc ba tiếng: chia đều, chữ sau không lệch
+
+
+def test_loi_doi_sau_khi_thu_thi_giu_chu_da_doc(tmp_path):
+    s = doan_co_giong(tmp_path, "Narrator: Cronus chạy.\n", ["Cờ-rô-nớt ngủ."], {"Cronus": "Cờ-rô-nớt"})
+    assert [w["w"] for w in du_lieu(s)["cau"][0]["tu"]] == ["Cờ-rô-nớt", "ngủ."]

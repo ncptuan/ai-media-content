@@ -27,7 +27,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path[:0] = [str(HERE), str(HERE.parent / "voice")]
 import checks  # noqa: E402
-from render_voice import VIENEU_TEMPO  # noqa: E402
+from render_voice import VIENEU_TEMPO, episode_pronounce_path, load_pronounce, parse_takes  # noqa: E402
 from repo import Repo, mark, row, say  # noqa: E402
 
 WS = ROOT / "working-space"
@@ -135,16 +135,23 @@ def rereads(text: str) -> dict[str, list[str]]:
     return found
 
 
+def read_as_now(s: Path) -> bool:
+    """Giọng đã thu có đúng cách đọc bây giờ không. Bảng phiên âm đổi thì chỉ phần có tên đó phải thu lại."""
+    script, was = s / "script.vi.txt", s / "voice-parts/part_01.txt"
+    rows = parse_takes(script.read_text(encoding="utf-8"), load_pronounce(VOICE.with_name("pronounce.json"), episode_pronounce_path(script)))
+    return was.is_file() and was.read_text(encoding="utf-8").splitlines()[1:] == [text for text, _ in rows]
+
+
 def voice(ident: str, note: dict, again: dict[str, list[str]]) -> None:
     secs = checks.sections(ROOT, ident)
     if lost := set(again) - {s.name[-2:] for s in secs}:
         raise SystemExit(f"đọc lại: không có phần {', '.join(sorted(lost))}")
     for s in secs:
         n = s.name[-2:]
-        # đổi lời, cách đọc tên, tốc độ hoặc công cụ giọng thì thu lại; còn lại giữ
-        mark_ = hashlib.sha1(b"".join(f.read_bytes() for f in (s / "script.vi.txt", VOICE.with_name("pronounce.json"), VOICE.with_name("vieneu_tts.py"))) + str(VIENEU_TEMPO).encode()).hexdigest()[:12]
+        # đổi lời, tốc độ hoặc công cụ giọng thì thu lại; cách đọc tên thì read_as_now so từng phần; còn lại giữ
+        mark_ = hashlib.sha1(b"".join(f.read_bytes() for f in (s / "script.vi.txt", VOICE.with_name("vieneu_tts.py"))) + str(VIENEU_TEMPO).encode()).hexdigest()[:12]
         have = all((s / f).is_file() for f in ("voice.mp3", "words.json", "voice-parts/timing.json"))
-        if have and note["voice"].get(n, {}).get("mark") == mark_ and n not in again:
+        if have and note["voice"].get(n, {}).get("mark") == mark_ and n not in again and read_as_now(s):
             print(f"phần {n}: giữ giọng cũ")
             continue
         out = run(sys.executable, VOICE, s / "script.vi.txt", "--engine", "vieneu", "--out", s / "voice.mp3", *(["--reroll", *again[n]] if n in again else []))

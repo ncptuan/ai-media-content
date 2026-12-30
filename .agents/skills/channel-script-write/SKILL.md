@@ -45,7 +45,7 @@ Narrator: [wry] Đồn phạt Xuân một đồng tám. Trong túi có chín xu.
 - `[beat]` ở cuối dòng: nghỉ thêm 0,3 giây. Dùng sau câu cười và sau đoạn khổ.
 - Câu dẫn và câu cười của nó nằm chung một dòng, vì mỗi dòng được đọc liền một hơi.
 - Số viết bằng chữ. Không dấu ngoặc kép. Lời nhân vật viết sau dấu hai chấm.
-- Tên nước ngoài: viết theo cách đọc được, hoặc giữ tên gốc và thêm vào `working-space/tools/voice/pronounce.json`. Không sửa mục đã có.
+- Tên nước ngoài: viết theo cách đọc được, hoặc giữ tên gốc và thêm cách đọc vào bảng chung `working-space/tools/voice/pronounce.json`, để tập sau đọc giống. Không tạo `pronounce.json` riêng trong thư mục tập, không sửa mục đã có.
 - Phần 1: chi tiết vô lý trước, câu hỏi lớn trong 30 giây đầu, nêu tên truyện và tác giả ngay sau đó.
 - Từ phần 2: câu đầu gắn nửa câu nhắc ai, ở bước nào vào việc mới ("Xuân, thằng nhặt banh vừa được giải cứu khỏi bóp, ..."), theo `Mở lại` trong dàn ý. Đừng tóm tắt phần trước thành một đoạn.
 - Trừ phần cuối: câu cuối để một việc chưa xong, theo `Treo` trong dàn ý. Không nói "theo dõi phần sau".

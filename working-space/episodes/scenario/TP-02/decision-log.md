@@ -158,3 +158,8 @@
 - **Đã chọn:** (c).
 - **Lý do:** đây là tên được hộp cát bảo vệ, không xoá trong phiên chạy. Script nằm trong thư mục skill, không sửa khi chạy tự động.
 - **Cần làm ngoài phiên này:** xoá hai thư mục đó rồi chạy lại phép kiểm, hoặc cho dòng 88 của `check_pack.py` bỏ qua tên bắt đầu bằng dấu chấm.
+
+## 30/12/2026 – Phiên âm chuyển sang bảng chung (chủ kênh quyết)
+
+- **Vấn đề:** bước viết lời đã tạo `pronounce.json` riêng cho tập, nên tập sau không dùng lại được cách đọc.
+- **Đã chọn:** chuyển cả 16 tên sang `working-space/tools/voice/pronounce.json`, xoá bảng riêng. Chủ kênh đổi hai tên: Zeus đọc "Giớt" (trước là "Dớt"), Hermes đọc "Ơ-mét" (trước là "Héc-mét"); còn lại giữ nguyên.

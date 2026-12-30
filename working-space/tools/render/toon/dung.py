@@ -17,6 +17,8 @@ import argparse, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 
 DAY = Path(__file__).resolve().parent
+sys.path.insert(0, str(DAY.parents[1] / "voice"))
+from render_voice import HERE as GIONG, episode_pronounce_path, load_pronounce  # noqa: E402
 LEMO = Path(os.environ.get("LEMO_DIR", Path.home() / "lemo-opuscar"))
 PIN = DAY.parents[1] / "ci" / "lemo.pin"
 CUOI = 0.6            # giây giữ hình sau chữ cuối, để không cắt cụt
@@ -48,6 +50,36 @@ def uoc_luong(kich_ban: str) -> dict:
     return {"dai": round(t + CUOI, 3), "cau": cau, "uoc_luong": True}
 
 
+def ve_chu_goc(loi: str, doc: list[dict], bang: list) -> list[dict] | None:
+    """Mốc giờ của chữ như máy đọc ("Cờ-rô-nớt") -> mốc giờ của chữ trong kịch bản ("Cronus"), vì canh.js và am.json viết theo kịch bản.
+    Không khớp thì trả None."""
+    khop = []   # chỗ có tên phải đổi cách đọc; bảng xếp khoá dài trước nên khoá ngắn không cắt ngang khoá dài
+    for mau, cach_doc in bang:
+        khop += [(m.start(), m.end(), cach_doc) for m in mau.finditer(loi) if all(m.end() <= a or m.start() >= b for a, b, _ in khop)]
+    nhom, goc, noi, i = [], "", "", 0   # nhom: (chữ gốc, chữ đọc) của từng cụm, cắt ở dấu cách nằm ngoài tên
+    for a, b, cach_doc in [*sorted(khop), (len(loi), len(loi), "")]:
+        for x in re.split(r"(\s+)", loi[i:a]):
+            if x.isspace():
+                nhom.append((goc, noi)); goc = noi = ""
+            else:
+                goc += x; noi += x
+        goc += loi[a:b]; noi += cach_doc; i = b
+    nhom.append((goc, noi))
+    if " ".join(n for _, n in nhom).split() != [x["w"] for x in doc]:
+        return None
+    ra, i = [], 0
+    for goc, noi in nhom:
+        g, d = goc.split(), doc[i:i + len(noi.split())]; i += len(d)
+        if not g or not d:
+            continue
+        if len(g) == len(d):
+            ra += [{**y, "w": x} for x, y in zip(g, d)]
+        else:   # tên nhiều chữ đọc thành số tiếng khác: chia đều quãng đọc của tên
+            t, dai = d[0]["t"], (d[-1]["het"] - d[0]["t"]) / len(g)
+            ra += [{"w": x, "t": round(t + k * dai, 3), "het": round(t + (k + 1) * dai, 3)} for k, x in enumerate(g)]
+    return ra
+
+
 def du_lieu(doan: Path) -> dict:
     f = doan / "voice-parts/timing.json"
     if not f.exists():
@@ -56,6 +88,13 @@ def du_lieu(doan: Path) -> dict:
     for s in moc["sentences"]:
         w = tu[Path(s["file"]).name]["words"]
         cau.append({"t": s["start"], "loi": s["text"], "tu": [{"w": x["w"], "t": round(s["start"] + x["start"], 3), "het": round(s["start"] + x["end"], 3)} for x in w]})
+    kich_ban = doan / "script.vi.txt"
+    bang = load_pronounce(GIONG / "pronounce.json", episode_pronounce_path(kich_ban))
+    goc = [c for c, _ in cac_cau(kich_ban.read_text())] if kich_ban.exists() else []
+    if bang and len(goc) == len(cau):   # số câu khác nhau là lời đã đổi sau khi thu: giữ chữ như đã đọc, chỗ lệch sẽ tự báo
+        for c, loi in zip(cau, goc):
+            if (tu_goc := ve_chu_goc(loi, c["tu"], bang)) is not None:
+                c["loi"], c["tu"] = loi, tu_goc
     return {"dai": round(moc["total"] + CUOI, 3), "cau": cau}
 
 
