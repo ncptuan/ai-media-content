@@ -1,0 +1,300 @@
+{
+ "f87809bcc7fc": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông vua của các thần được đưa cho một bọc tã, tưởng là con trai mới sinh, liền nuốt vào bụng. Trong tã là một cục đá.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "tã→tả",
+     "tã→tả"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "9e3adfff050a": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông vua đó là Cờ-rô-nớt, còn đứa bé ông tưởng mình vừa nuốt là Giớt, người về sau lật ghế ông.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "293f780db832": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy vì sao Giớt phải lật ghế cha mình? Và sao tới lượt Giớt ngồi thì không ai lật được nữa?",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "sao→sau"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "dd57d6d39b02": {
+  "voice": "Phạm Tuyên",
+  "text": "Đây là thần thoại Hy Lạp, mình kể theo tập thơ Thần phả của Hê-si-ốt, một nhà thơ Hy Lạp cổ. Muốn hiểu chuyện cha con này thì phải lùi về đời ông nội.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "5": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "6": {
+    "wrong": 4,
+    "miss": [
+     "phả→phà",
+     "hê si ốt→hesiod"
+    ]
+   }
+  }
+ },
+ "579b327d8e02": {
+  "voice": "Phạm Tuyên",
+  "text": "Thuở đầu có Hỗn Mang, rồi tới Đất. Đất là bà nội của Giớt.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "thuở→thổ"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "thuở→thổ"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "thuở→thùa"
+    ]
+   }
+  }
+ },
+ "d027f3867873": {
+  "voice": "Phạm Tuyên",
+  "text": "Đất tự sinh ra Trời, to ngang mình, đầy sao, để phủ kín lên mình. Nghĩa là ông chồng đầu tiên trong chuyện này được đẻ ra để làm cái chăn.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "b84aeb67563c": {
+  "voice": "Phạm Tuyên",
+  "text": "Hai người có mười hai đứa con, sau này bị gọi là Ti-tan. Út trong mười hai đứa là Cờ-rô-nớt, ranh ma, đáng gờm nhất, và ghét cha.",
+  "takes": {
+   "1": {
+    "wrong": 5,
+    "miss": [
+     "ti tan→titan",
+     "cờ rô nớt→cronus"
+    ]
+   },
+   "2": {
+    "wrong": 6,
+    "miss": [
+     "ti tan→titan",
+     "cờ rô nớt→cronert",
+     "gờm→gồm"
+    ]
+   },
+   "3": {
+    "wrong": 5,
+    "miss": [
+     "ti tan→titan",
+     "cờ rô nớt→cửa ronert"
+    ]
+   },
+   "4": {
+    "wrong": 6,
+    "miss": [
+     "ti tan→titan",
+     "cờ rô nớt→cửa ronert",
+     "ma→mà"
+    ]
+   },
+   "5": {
+    "wrong": 6,
+    "miss": [
+     "ti tan→titan",
+     "cờ rô nớt→cronus",
+     "gờm→hờm"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "ti tan→titan",
+     "gờm→gồm"
+    ]
+   }
+  }
+ },
+ "90992228b518": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi thêm ba ông một mắt, và ba ông mỗi người trăm tay, năm mươi đầu. Nhớ giúp mình ba ông trăm tay.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "91ccca00dba2": {
+  "voice": "Phạm Tuyên",
+  "text": "Đoạn này mình không đùa. Trời ghét con, đứa nào sinh ra cũng bị ông giấu vào chỗ kín trong lòng Đất, không cho thấy ánh sáng.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "98e8cdc28926": {
+  "voice": "Phạm Tuyên",
+  "text": "Và ông lấy việc đó làm vui. Còn người mẹ, mang cả đàn con bị nhốt trong lòng, đau đến rên lên.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "còn→con"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "e0baf01ebd2a": {
+  "voice": "Phạm Tuyên",
+  "text": "Đất lấy đá lửa xám làm một lưỡi liềm lớn có răng cưa, rồi hỏi các con: ai dám trị cha?",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "lấy→lây",
+     "làm→là"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "làm→là"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "làm→là"
+    ]
+   }
+  }
+ },
+ "d5dc745f58d5": {
+  "voice": "Phạm Tuyên",
+  "text": "Cả đàn sợ, không ai nói được một lời.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "ad6d734e170f": {
+  "voice": "Phạm Tuyên",
+  "text": "Người nhận việc là Cờ-rô-nớt. Việc to nhất nhà, cuối cùng giao cho đứa út.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "cờ rô nớt→cronert"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "1d231bfb7117": {
+  "voice": "Phạm Tuyên",
+  "text": "Cờ-rô-nớt cầm lấy lưỡi liềm. Còn ông Trời thì chưa biết gì.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "rô nớt→ronald"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "rô nớt→ronald"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "cờ rô nớt→kronos"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "cờ rô nớt→ronald"
+    ]
+   },
+   "5": {
+    "wrong": 2,
+    "miss": [
+     "rô nớt→jonas"
+    ]
+   },
+   "6": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

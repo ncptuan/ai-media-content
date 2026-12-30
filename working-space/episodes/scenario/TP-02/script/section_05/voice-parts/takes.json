@@ -1,0 +1,339 @@
+{
+ "cd9f5a22efde": {
+  "voice": "Phạm Tuyên",
+  "text": "Giớt, người vừa cứu anh chị khỏi bụng cha, giờ phải đánh với cả phe của cha, là các Ti-tan.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "cả phe→cà phê",
+     "tan→tàn"
+    ]
+   },
+   "2": {
+    "wrong": 4,
+    "miss": [
+     "giớt→giật",
+     "cả phe→cà phê",
+     "tan→tàng"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "cả phe→cà phê",
+     "tan→tàn"
+    ]
+   },
+   "4": {
+    "wrong": 4,
+    "miss": [
+     "cả phe→cà phê",
+     "ti tan→titan"
+    ]
+   },
+   "5": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "5204b97cbdc0": {
+  "voice": "Phạm Tuyên",
+  "text": "Giớt gọi các thần tới và hứa: ai theo ông đánh Ti-tan thì giữ nguyên chức cũ. Ai dưới thời Cờ-rô-nớt chưa có chức có quyền thì được phong.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "giớt→rất"
+    ]
+   },
+   "2": {
+    "wrong": 4,
+    "miss": [
+     "giớt→rất",
+     "tan→tàn",
+     "rô nớt→ronald"
+    ]
+   },
+   "3": {
+    "wrong": 4,
+    "miss": [
+     "giớt→rất",
+     "hứa→hừa",
+     "rô nớt→ronald"
+    ]
+   }
+  }
+ },
+ "050b617c83e4": {
+  "voice": "Phạm Tuyên",
+  "text": "Nghe như tin tuyển dụng có cam kết thăng chức.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "bd1177e3e4b5": {
+  "voice": "Phạm Tuyên",
+  "text": "Người đến đầu tiên là Xtích, một nữ thần sông, nghe lời cha mà dắt theo cả các con.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "xtích→ích tích"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "xtích→ích tích"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "xtích→ích tích"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "xtích→ích tích"
+    ]
+   },
+   "5": {
+    "wrong": 2,
+    "miss": [
+     "xtích→ích tích"
+    ]
+   },
+   "6": {
+    "wrong": 2,
+    "miss": [
+     "xtích→ích tích"
+    ]
+   }
+  }
+ },
+ "0cb6c0107682": {
+  "voice": "Phạm Tuyên",
+  "text": "Phần thưởng: từ đó các thần muốn thề thì phải thề bằng nước sông của cô. Đi sớm đúng là có lợi.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "7e06e27bb93c": {
+  "voice": "Phạm Tuyên",
+  "text": "Phe Ti-tan đóng trên một ngọn núi cao, phe Giớt đóng trên núi Ô-lim-pớt.",
+  "takes": {
+   "1": {
+    "wrong": 5,
+    "miss": [
+     "ti tan→titan",
+     "ô lim pớt→olympus"
+    ]
+   },
+   "2": {
+    "wrong": 5,
+    "miss": [
+     "ti tan→titan",
+     "ô lim pớt→olympus"
+    ]
+   },
+   "3": {
+    "wrong": 5,
+    "miss": [
+     "ti tan→titan",
+     "ô lim pớt→olympus"
+    ]
+   },
+   "4": {
+    "wrong": 5,
+    "miss": [
+     "ti tan→titan",
+     "ô lim pớt→olympus"
+    ]
+   },
+   "5": {
+    "wrong": 7,
+    "miss": [
+     "phe ti tan→phé titan",
+     "phe→phé",
+     "ô lim pớt→olympus"
+    ]
+   },
+   "6": {
+    "wrong": 7,
+    "miss": [
+     "phe ti tan→phé tỷ tản",
+     "phe→phé",
+     "ô lim pớt→olympus"
+    ]
+   }
+  }
+ },
+ "80e6ed2a373a": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi đánh. Mười năm tròn, không bên nào thắng.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "mười năm→10 nam",
+     "bên→biết"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "b1040e56a250": {
+  "voice": "Phạm Tuyên",
+  "text": "Ai vào lớp một hôm khai chiến thì giờ đã học cấp ba, mà tỉ số vẫn hoà.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "tỉ→tỷ",
+     "hoà→hỏa"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "tỉ→tỷ"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "tỉ→tỷ"
+    ]
+   }
+  }
+ },
+ "e0a03fd49fd3": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy phe Giớt còn thiếu gì?",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "81c21326b91a": {
+  "voice": "Phạm Tuyên",
+  "text": "Bà nội Đất chỉ ra: ba ông trăm tay, cũng là chú của Giớt, đang bị giam dưới đất. Có họ thì mới thắng.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "52812f2a23ec": {
+  "voice": "Phạm Tuyên",
+  "text": "Đoạn này mình không đùa. Người giam họ là ông Trời, cha ruột của họ, vì ghen với sức vóc, vẻ đẹp và thân hình to lớn của con.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "530c921d347d": {
+  "voice": "Phạm Tuyên",
+  "text": "Họ ở dưới đó đã rất lâu, lòng nặng trĩu.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "trĩu→chịu"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "trĩu→chịu"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "trĩu→chịu"
+    ]
+   }
+  }
+ },
+ "9d24e6456d60": {
+  "voice": "Phạm Tuyên",
+  "text": "Giớt cùng anh chị đưa cả ba lên.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "ca7b35a822f1": {
+  "voice": "Phạm Tuyên",
+  "text": "Giờ tới đoạn nhờ vả. Giớt đãi các chú rượu tiên với đồ ăn của thần, rồi mới nhắc: nhớ ơn tụi này thả ra nha.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "vả giớt→và rất"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "giớt→rất"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "c4777a3e0343": {
+  "voice": "Phạm Tuyên",
+  "text": "Mời ăn trước, nhờ sau. Công thức này xài tới giờ.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "c67bfe368f63": {
+  "voice": "Phạm Tuyên",
+  "text": "Một trong ba ông đứng ra nhận lời. Ba ông trăm tay ra trận.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "37a41213ff71": {
+  "voice": "Phạm Tuyên",
+  "text": "Hoà mãi, giờ phe Giớt có thêm ba trăm cánh tay.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

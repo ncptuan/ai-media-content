@@ -1,0 +1,54 @@
+{
+ "id": "TP-02",
+ "voice": {
+  "01": {
+   "mark": "217b68518796",
+   "doubt": "4 (hê si ốt→hesiod); 5 (thuở→thổ); 7 (ti tan→titan, gờm→gồm); 11 (làm→là)"
+  },
+  "02": {
+   "mark": "878783bc16f1",
+   "doubt": "1 (nhốt→nốt); 3 (cờ→cửa); 4 (thù→thủ); 6 (hê si ốt→hesiod); 8 (rê→dây); 9 (rô nớt→ronald); 10 (rê a→rea); 11 (ha→hà, cả→cà, xây→xê); 12 (rê→dây); 14 (rê a→ria)"
+  },
+  "03": {
+   "mark": "404333358950",
+   "doubt": "3 (rê→về); 5 (rét→z); 7 (ầm ầm→ấm ấm); 8 (đứa→đửa); 9 (tã→tả, rê a→ga)"
+  },
+  "04": {
+   "mark": "daa653c41e51",
+   "doubt": "1 (nay→này); 3 (hê si ốt→hesiod); 5 (hê si ốt→hesiod); 6 (ha đét→hades, pô→vũ); 7 (pác na xớt→pagnasod); 10 (giớt→rất)"
+  },
+  "05": {
+   "mark": "186744b879e4",
+   "doubt": "2 (giớt→rất); 4 (xtích→ích tích); 6 (ti tan→titan, ô lim pớt→olympus); 8 (tỉ→tỷ); 12 (trĩu→chịu)"
+  },
+  "06": {
+   "mark": "53f615c6b269",
+   "doubt": "3 (ba→bà); 4 (tác→tắc, thù→thủ); 5 (chín→chím, chín→chìm); 6 (pô→cô, cổng→cộng, cai→cay); 7 (pô→cô, rể→rẻ); 8 (ti phô→tì phổ); 12 (ti phô→tì phộ, tác→tắc); 14 (pô xây đông→poseidon, ha đét→hades)"
+  },
+  "07": {
+   "mark": "887416291ce5",
+   "doubt": "8 (a tê na→athena); 11 (giớt→rất); 13 (giớt→rất)"
+  }
+ },
+ "times": {
+  "giọng": 1384,
+  "kiểm hình": 74,
+  "dựng": 1561,
+  "video dài": 357,
+  "TikTok": 1457,
+  "kiểm gói đăng": 56
+ },
+ "long": "10.7 phút, -14.0 LUFS, đỉnh -2.3 dB",
+ "short": [
+  "phan_01: Phần 1/7, 95.2 giây",
+  "phan_02: Phần 2/7, 87.1 giây",
+  "phan_03: Phần 3/7, 83.8 giây",
+  "phan_04: Phần 4/7, 82.9 giây",
+  "phan_05: Phần 5/7, 88.6 giây",
+  "phan_06: Phần 6/7, 109.1 giây",
+  "phan_07: Phần 7/7, 97.0 giây"
+ ],
+ "wait": [
+  "[BẠN ĐIỀN LINK]"
+ ]
+}

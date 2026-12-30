@@ -1,0 +1,430 @@
+{
+ "06c627d7cf74": {
+  "voice": "Phạm Tuyên",
+  "text": "Cờ-rô-nớt, cha của Giớt sau này, đang nấp sẵn, tay cầm lưỡi liềm mẹ đưa. Người ông chờ là chính cha mình, Trời, ông bố đang nhốt cả đàn con.",
+  "takes": {
+   "1": {
+    "wrong": 4,
+    "miss": [
+     "cờ rô nớt→colonel",
+     "liềm→điểm"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "nhốt→nốt"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "chờ→trời"
+    ]
+   }
+  }
+ },
+ "dfacef5eeec6": {
+  "voice": "Phạm Tuyên",
+  "text": "Trời xuống tới nơi, Cờ-rô-nớt vung lưỡi liềm hạ cha. Chi tiết thì mình xin lướt.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "nớt→nứt",
+     "chi→trị"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "d9b39dcc9f8b": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông bố ác không chết, nhưng hết thời. Ghế giờ là của Cờ-rô-nớt.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "rô nớt→ronert"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "cờ rô nớt→cửa ronert"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "bố→bù",
+     "rô nớt→ronald"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "rô nớt→ronert"
+    ]
+   },
+   "5": {
+    "wrong": 3,
+    "miss": [
+     "bố→bộ",
+     "rô nớt→ronald"
+    ]
+   },
+   "6": {
+    "wrong": 1,
+    "miss": [
+     "cờ→cửa"
+    ]
+   }
+  }
+ },
+ "acabdb5382c3": {
+  "voice": "Phạm Tuyên",
+  "text": "Thua rồi, ông Trời vẫn kịp đặt tên mười hai đứa con đầu để mắng: bọn Ti-tan. Ông còn dọa: chuyện hôm nay rồi sẽ có ngày bị báo thù. Nhớ giúp mình câu đó.",
+  "takes": {
+   "1": {
+    "wrong": 4,
+    "miss": [
+     "ti tan→titan",
+     "báo thù→bảo thủ"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "thù→thủ"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "thù→thủ"
+    ]
+   }
+  }
+ },
+ "625b1d185ed1": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy hạ được ông bố ác rồi thì nhà này yên chưa?",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "1e2befd9f817": {
+  "voice": "Phạm Tuyên",
+  "text": "Một cuốn sách đời sau kể, mấy người anh em của Cờ-rô-nớt đang bị cha giam thì được thả ra, rồi chính Cờ-rô-nớt lại trói họ, nhốt xuống đáy âm phủ. Hê-si-ốt không kể đoạn này.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "2": {
+    "wrong": 5,
+    "miss": [
+     "sau→sâu",
+     "nhốt→nhút",
+     "hê si ốt→hesiod"
+    ]
+   },
+   "3": {
+    "wrong": 7,
+    "miss": [
+     "rô nớt→ronert",
+     "rô nớt→ronert",
+     "hê si ốt→hesiod"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "5": {
+    "wrong": 7,
+    "miss": [
+     "rô nớt→ronald",
+     "rô nớt→ronald",
+     "hê si ốt→hesiod"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   }
+  }
+ },
+ "24e92d4a9cca": {
+  "voice": "Phạm Tuyên",
+  "text": "Theo bản đó thì đổi sếp mà chính sách giữ nguyên.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "e9f3bc50bebf": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi Cờ-rô-nớt lấy Rê-a. Và Đất với Trời báo cho ông một tin: số ông là sẽ bị chính con trai mình đánh bại.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "rê→dây"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "rê→z"
+    ]
+   },
+   "3": {
+    "wrong": 5,
+    "miss": [
+     "rô nớt→jonas",
+     "rê a→ga",
+     "bại→bạn"
+    ]
+   }
+  }
+ },
+ "0cd73ef6679c": {
+  "voice": "Phạm Tuyên",
+  "text": "Người báo là bố mẹ Cờ-rô-nớt, có cả ông bố vừa bị con hạ. Vậy mà con vẫn tin sái cổ.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "rô nớt→ronald"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "rô nớt→ronald",
+     "tin→tim"
+    ]
+   },
+   "3": {
+    "wrong": 4,
+    "miss": [
+     "rô nớt→ronald",
+     "hạ→hạn",
+     "sái→sai"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "cờ rô nớt→cơ ronald"
+    ]
+   },
+   "5": {
+    "wrong": 4,
+    "miss": [
+     "cờ rô nớt→của ronald",
+     "sái→sai"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "rô nớt→ronert",
+     "hạ→hạng"
+    ]
+   }
+  }
+ },
+ "c09ecdbaa862": {
+  "voice": "Phạm Tuyên",
+  "text": "Đoạn này mình không đùa. Rê-a sinh con, đứa nào vừa ra đời là Cờ-rô-nớt nuốt, để không ai giành được ngôi.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "rê a→ria",
+     "nuốt→mút"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "rê a→rea"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "rê a→rea"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "rê a→rea",
+     "nớt→nứt"
+    ]
+   },
+   "5": {
+    "wrong": 4,
+    "miss": [
+     "a sinh con→asincon",
+     "cờ→cửa"
+    ]
+   },
+   "6": {
+    "wrong": 5,
+    "miss": [
+     "rê a sinh con→ray asinkon",
+     "rô→rôn"
+    ]
+   }
+  }
+ },
+ "cddaeeb0b74b": {
+  "voice": "Phạm Tuyên",
+  "text": "Năm đứa như vậy. Trong đó có Ha-đét. Có cả Pô-xây-đông.",
+  "takes": {
+   "1": {
+    "wrong": 6,
+    "miss": [
+     "năm→nằm",
+     "ha đét→hades",
+     "pô xây đông→poseidon"
+    ]
+   },
+   "2": {
+    "wrong": 6,
+    "miss": [
+     "năm→nằm",
+     "ha đét→hades",
+     "pô xây đông→poseidon"
+    ]
+   },
+   "3": {
+    "wrong": 5,
+    "miss": [
+     "ha đét→hades",
+     "pô xây đông→poseidon"
+    ]
+   },
+   "4": {
+    "wrong": 5,
+    "miss": [
+     "ha đét→hades",
+     "pô xây đông→poseidon"
+    ]
+   },
+   "5": {
+    "wrong": 4,
+    "miss": [
+     "ha đét→hades",
+     "cả→cà",
+     "xây→sì"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "ha→hà",
+     "cả→cà",
+     "xây→xê"
+    ]
+   }
+  }
+ },
+ "f76d5f66dea9": {
+  "voice": "Phạm Tuyên",
+  "text": "Rê-a đau buồn không dứt.",
+  "takes": {
+   "1": {
+    "wrong": 4,
+    "miss": [
+     "rê a đau buồn→và áo hồn"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "rê a→vea"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "rê→dây"
+    ]
+   }
+  }
+ },
+ "3bd90c3dc94c": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy là chưa yên. Đời ông nội thì giấu con, đời cha thì nuốt con.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "ff092380e20e": {
+  "voice": "Phạm Tuyên",
+  "text": "Và bây giờ, Rê-a sắp sinh đứa thứ sáu.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "rê a→ria"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "rê a→rhea"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "rê a→rhea"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "rê a→ria",
+     "đứa→được"
+    ]
+   },
+   "5": {
+    "wrong": 2,
+    "miss": [
+     "rê a→rhea"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "rê a→rea",
+     "đứa→được"
+    ]
+   }
+  }
+ }
+}

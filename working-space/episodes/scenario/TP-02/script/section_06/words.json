@@ -1,0 +1,1832 @@
+{
+ "s_001.mp3": {
+  "text": "Phe Giớt, đánh cha mười năm chưa xong, vừa có thêm ba người chú trăm tay.",
+  "words": [
+   {
+    "w": "Phe",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "Giớt,",
+    "start": 0.24,
+    "end": 0.58
+   },
+   {
+    "w": "đánh",
+    "start": 0.78,
+    "end": 0.94
+   },
+   {
+    "w": "cha",
+    "start": 0.94,
+    "end": 1.14
+   },
+   {
+    "w": "mười",
+    "start": 1.14,
+    "end": 1.42
+   },
+   {
+    "w": "năm",
+    "start": 1.42,
+    "end": 1.62
+   },
+   {
+    "w": "chưa",
+    "start": 1.62,
+    "end": 1.8
+   },
+   {
+    "w": "xong,",
+    "start": 1.8,
+    "end": 2.08
+   },
+   {
+    "w": "vừa",
+    "start": 2.38,
+    "end": 2.72
+   },
+   {
+    "w": "có",
+    "start": 2.72,
+    "end": 2.88
+   },
+   {
+    "w": "thêm",
+    "start": 2.88,
+    "end": 3.1
+   },
+   {
+    "w": "ba",
+    "start": 3.1,
+    "end": 3.34
+   },
+   {
+    "w": "người",
+    "start": 3.34,
+    "end": 3.58
+   },
+   {
+    "w": "chú",
+    "start": 3.58,
+    "end": 3.8
+   },
+   {
+    "w": "trăm",
+    "start": 3.8,
+    "end": 4.0
+   },
+   {
+    "w": "tay.",
+    "start": 4.0,
+    "end": 4.2
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Lần này Giớt không nương tay nữa.",
+  "words": [
+   {
+    "w": "Lần",
+    "start": 0.15,
+    "end": 0.47
+   },
+   {
+    "w": "này",
+    "start": 0.47,
+    "end": 0.63
+   },
+   {
+    "w": "Giớt",
+    "start": 0.63,
+    "end": 0.91
+   },
+   {
+    "w": "không",
+    "start": 0.91,
+    "end": 1.09
+   },
+   {
+    "w": "nương",
+    "start": 1.09,
+    "end": 1.29
+   },
+   {
+    "w": "tay",
+    "start": 1.29,
+    "end": 1.49
+   },
+   {
+    "w": "nữa.",
+    "start": 1.49,
+    "end": 1.73
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Ông ném sét liên tiếp, đất cháy, biển sôi, mắt các Ti-tan bị chói loà.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "ném",
+    "start": 0.59,
+    "end": 0.85
+   },
+   {
+    "w": "sét",
+    "start": 0.85,
+    "end": 1.09
+   },
+   {
+    "w": "liên",
+    "start": 1.09,
+    "end": 1.31
+   },
+   {
+    "w": "tiếp,",
+    "start": 1.31,
+    "end": 1.57
+   },
+   {
+    "w": "đất",
+    "start": 1.75,
+    "end": 1.91
+   },
+   {
+    "w": "cháy,",
+    "start": 1.91,
+    "end": 2.27
+   },
+   {
+    "w": "biển",
+    "start": 2.43,
+    "end": 2.57
+   },
+   {
+    "w": "sôi,",
+    "start": 2.57,
+    "end": 2.89
+   },
+   {
+    "w": "mắt",
+    "start": 3.21,
+    "end": 3.35
+   },
+   {
+    "w": "các",
+    "start": 3.35,
+    "end": 3.57
+   },
+   {
+    "w": "Ti-tan",
+    "start": 3.57,
+    "end": 3.69
+   },
+   {
+    "w": "bị",
+    "start": 3.93,
+    "end": 4.09
+   },
+   {
+    "w": "chói",
+    "start": 4.09,
+    "end": 4.35
+   },
+   {
+    "w": "loà.",
+    "start": 4.35,
+    "end": 4.63
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Ba ông trăm tay thì ném đá, ba trăm tảng, tảng này nối tảng kia, chôn phe Ti-tan xuống rồi xiềng lại.",
+  "words": [
+   {
+    "w": "Ba",
+    "start": 0.15,
+    "end": 0.47
+   },
+   {
+    "w": "ông",
+    "start": 0.47,
+    "end": 0.69
+   },
+   {
+    "w": "trăm",
+    "start": 0.69,
+    "end": 0.93
+   },
+   {
+    "w": "tay",
+    "start": 0.93,
+    "end": 1.17
+   },
+   {
+    "w": "thì",
+    "start": 1.17,
+    "end": 1.37
+   },
+   {
+    "w": "ném",
+    "start": 1.37,
+    "end": 1.63
+   },
+   {
+    "w": "đá,",
+    "start": 1.63,
+    "end": 1.93
+   },
+   {
+    "w": "ba",
+    "start": 1.93,
+    "end": 2.23
+   },
+   {
+    "w": "trăm",
+    "start": 2.23,
+    "end": 2.43
+   },
+   {
+    "w": "tảng,",
+    "start": 2.43,
+    "end": 2.71
+   },
+   {
+    "w": "tảng",
+    "start": 2.89,
+    "end": 3.05
+   },
+   {
+    "w": "này",
+    "start": 3.05,
+    "end": 3.23
+   },
+   {
+    "w": "nối",
+    "start": 3.23,
+    "end": 3.39
+   },
+   {
+    "w": "tảng",
+    "start": 3.39,
+    "end": 3.63
+   },
+   {
+    "w": "kia,",
+    "start": 3.63,
+    "end": 3.97
+   },
+   {
+    "w": "chôn",
+    "start": 4.53,
+    "end": 4.75
+   },
+   {
+    "w": "phe",
+    "start": 4.75,
+    "end": 4.99
+   },
+   {
+    "w": "Ti-tan",
+    "start": 4.99,
+    "end": 5.13
+   },
+   {
+    "w": "xuống",
+    "start": 5.39,
+    "end": 5.77
+   },
+   {
+    "w": "rồi",
+    "start": 5.77,
+    "end": 5.95
+   },
+   {
+    "w": "xiềng",
+    "start": 5.95,
+    "end": 6.17
+   },
+   {
+    "w": "lại.",
+    "start": 6.17,
+    "end": 6.35
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Cả bọn bị nhốt xuống Tác-ta-rớt, đáy sâu dưới âm phủ, trong đó có Cờ-rô-nớt.",
+  "words": [
+   {
+    "w": "Cả",
+    "start": 0.15,
+    "end": 0.37
+   },
+   {
+    "w": "bọn",
+    "start": 0.37,
+    "end": 0.53
+   },
+   {
+    "w": "bị",
+    "start": 0.53,
+    "end": 0.71
+   },
+   {
+    "w": "nhốt",
+    "start": 0.71,
+    "end": 0.97
+   },
+   {
+    "w": "xuống",
+    "start": 0.97,
+    "end": 1.23
+   },
+   {
+    "w": "Tác-ta-rớt,",
+    "start": 1.23,
+    "end": 1.43
+   },
+   {
+    "w": "đáy",
+    "start": 2.03,
+    "end": 2.21
+   },
+   {
+    "w": "sâu",
+    "start": 2.21,
+    "end": 2.45
+   },
+   {
+    "w": "dưới",
+    "start": 2.45,
+    "end": 2.65
+   },
+   {
+    "w": "âm",
+    "start": 2.65,
+    "end": 2.83
+   },
+   {
+    "w": "phủ,",
+    "start": 2.83,
+    "end": 3.09
+   },
+   {
+    "w": "trong",
+    "start": 3.47,
+    "end": 3.61
+   },
+   {
+    "w": "đó",
+    "start": 3.61,
+    "end": 3.81
+   },
+   {
+    "w": "có",
+    "start": 3.81,
+    "end": 4.07
+   },
+   {
+    "w": "Cờ-rô-nớt.",
+    "start": 4.07,
+    "end": 4.31
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Câu báo thù của ông Trời, mình nghĩ tới đây là trả xong.",
+  "words": [
+   {
+    "w": "Câu",
+    "start": 0.15,
+    "end": 0.33
+   },
+   {
+    "w": "báo",
+    "start": 0.33,
+    "end": 0.49
+   },
+   {
+    "w": "thù",
+    "start": 0.49,
+    "end": 0.69
+   },
+   {
+    "w": "của",
+    "start": 0.69,
+    "end": 0.87
+   },
+   {
+    "w": "ông",
+    "start": 0.87,
+    "end": 1.03
+   },
+   {
+    "w": "Trời,",
+    "start": 1.03,
+    "end": 1.37
+   },
+   {
+    "w": "mình",
+    "start": 1.57,
+    "end": 1.67
+   },
+   {
+    "w": "nghĩ",
+    "start": 1.67,
+    "end": 1.87
+   },
+   {
+    "w": "tới",
+    "start": 1.87,
+    "end": 2.03
+   },
+   {
+    "w": "đây",
+    "start": 2.03,
+    "end": 2.21
+   },
+   {
+    "w": "là",
+    "start": 2.21,
+    "end": 2.39
+   },
+   {
+    "w": "trả",
+    "start": 2.39,
+    "end": 2.63
+   },
+   {
+    "w": "xong.",
+    "start": 2.63,
+    "end": 2.89
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Tác-ta-rớt sâu cỡ nào?",
+  "words": [
+   {
+    "w": "Tác-ta-rớt",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "sâu",
+    "start": 1.07,
+    "end": 1.25
+   },
+   {
+    "w": "cỡ",
+    "start": 1.25,
+    "end": 1.43
+   },
+   {
+    "w": "nào?",
+    "start": 1.43,
+    "end": 1.73
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Thả một cái đe đồng từ mặt đất xuống, rơi chín ngày chín đêm, ngày thứ mười mới tới.",
+  "words": [
+   {
+    "w": "Thả",
+    "start": 0.15,
+    "end": 0.39
+   },
+   {
+    "w": "một",
+    "start": 0.39,
+    "end": 0.53
+   },
+   {
+    "w": "cái",
+    "start": 0.53,
+    "end": 0.69
+   },
+   {
+    "w": "đe",
+    "start": 0.69,
+    "end": 0.85
+   },
+   {
+    "w": "đồng",
+    "start": 0.85,
+    "end": 1.09
+   },
+   {
+    "w": "từ",
+    "start": 1.09,
+    "end": 1.29
+   },
+   {
+    "w": "mặt",
+    "start": 1.29,
+    "end": 1.47
+   },
+   {
+    "w": "đất",
+    "start": 1.47,
+    "end": 1.65
+   },
+   {
+    "w": "xuống,",
+    "start": 1.65,
+    "end": 2.01
+   },
+   {
+    "w": "rơi",
+    "start": 2.29,
+    "end": 2.49
+   },
+   {
+    "w": "chín",
+    "start": 2.49,
+    "end": 2.79
+   },
+   {
+    "w": "ngày",
+    "start": 2.79,
+    "end": 2.97
+   },
+   {
+    "w": "chín",
+    "start": 2.97,
+    "end": 3.19
+   },
+   {
+    "w": "đêm,",
+    "start": 3.19,
+    "end": 3.43
+   },
+   {
+    "w": "ngày",
+    "start": 3.61,
+    "end": 3.83
+   },
+   {
+    "w": "thứ",
+    "start": 3.83,
+    "end": 3.99
+   },
+   {
+    "w": "mười",
+    "start": 3.99,
+    "end": 4.21
+   },
+   {
+    "w": "mới",
+    "start": 4.21,
+    "end": 4.41
+   },
+   {
+    "w": "tới.",
+    "start": 4.41,
+    "end": 4.71
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Gửi đồ xuống đó còn lâu hơn gửi liên tỉnh.",
+  "words": [
+   {
+    "w": "Gửi",
+    "start": 0.15,
+    "end": 0.43
+   },
+   {
+    "w": "đồ",
+    "start": 0.43,
+    "end": 0.57
+   },
+   {
+    "w": "xuống",
+    "start": 0.57,
+    "end": 0.83
+   },
+   {
+    "w": "đó",
+    "start": 0.83,
+    "end": 1.01
+   },
+   {
+    "w": "còn",
+    "start": 1.01,
+    "end": 1.23
+   },
+   {
+    "w": "lâu",
+    "start": 1.23,
+    "end": 1.43
+   },
+   {
+    "w": "hơn",
+    "start": 1.43,
+    "end": 1.63
+   },
+   {
+    "w": "gửi",
+    "start": 1.63,
+    "end": 1.89
+   },
+   {
+    "w": "liên",
+    "start": 1.89,
+    "end": 2.07
+   },
+   {
+    "w": "tỉnh.",
+    "start": 2.07,
+    "end": 2.33
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Pô-xây-đông lắp cổng đồng, ba ông trăm tay làm cai ngục.",
+  "words": [
+   {
+    "w": "Pô-xây-đông",
+    "start": 0.15,
+    "end": 0.39
+   },
+   {
+    "w": "lắp",
+    "start": 0.79,
+    "end": 1.01
+   },
+   {
+    "w": "cổng",
+    "start": 1.01,
+    "end": 1.21
+   },
+   {
+    "w": "đồng,",
+    "start": 1.21,
+    "end": 1.45
+   },
+   {
+    "w": "ba",
+    "start": 1.83,
+    "end": 1.97
+   },
+   {
+    "w": "ông",
+    "start": 1.97,
+    "end": 2.11
+   },
+   {
+    "w": "trăm",
+    "start": 2.11,
+    "end": 2.35
+   },
+   {
+    "w": "tay",
+    "start": 2.35,
+    "end": 2.53
+   },
+   {
+    "w": "làm",
+    "start": 2.53,
+    "end": 2.81
+   },
+   {
+    "w": "cai",
+    "start": 2.81,
+    "end": 3.01
+   },
+   {
+    "w": "ngục.",
+    "start": 3.01,
+    "end": 3.25
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Người từng bị giam, nay đứng gác.",
+  "words": [
+   {
+    "w": "Người",
+    "start": 0.15,
+    "end": 0.53
+   },
+   {
+    "w": "từng",
+    "start": 0.53,
+    "end": 0.81
+   },
+   {
+    "w": "bị",
+    "start": 0.81,
+    "end": 0.99
+   },
+   {
+    "w": "giam,",
+    "start": 0.99,
+    "end": 1.33
+   },
+   {
+    "w": "nay",
+    "start": 1.55,
+    "end": 1.73
+   },
+   {
+    "w": "đứng",
+    "start": 1.73,
+    "end": 1.93
+   },
+   {
+    "w": "gác.",
+    "start": 1.93,
+    "end": 2.17
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Một trong ba ông còn được Pô-xây-đông gả con gái cho.",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.15,
+    "end": 0.45
+   },
+   {
+    "w": "trong",
+    "start": 0.45,
+    "end": 0.63
+   },
+   {
+    "w": "ba",
+    "start": 0.63,
+    "end": 0.87
+   },
+   {
+    "w": "ông",
+    "start": 0.87,
+    "end": 1.09
+   },
+   {
+    "w": "còn",
+    "start": 1.09,
+    "end": 1.29
+   },
+   {
+    "w": "được",
+    "start": 1.29,
+    "end": 1.45
+   },
+   {
+    "w": "Pô-xây-đông",
+    "start": 1.45,
+    "end": 1.73
+   },
+   {
+    "w": "gả",
+    "start": 2.21,
+    "end": 2.45
+   },
+   {
+    "w": "con",
+    "start": 2.45,
+    "end": 2.67
+   },
+   {
+    "w": "gái",
+    "start": 2.67,
+    "end": 2.89
+   },
+   {
+    "w": "cho.",
+    "start": 2.89,
+    "end": 3.15
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Từ tù nhân thành con rể.",
+  "words": [
+   {
+    "w": "Từ",
+    "start": 0.15,
+    "end": 0.33
+   },
+   {
+    "w": "tù",
+    "start": 0.33,
+    "end": 0.59
+   },
+   {
+    "w": "nhân",
+    "start": 0.59,
+    "end": 0.79
+   },
+   {
+    "w": "thành",
+    "start": 0.79,
+    "end": 0.97
+   },
+   {
+    "w": "con",
+    "start": 0.97,
+    "end": 1.21
+   },
+   {
+    "w": "rể.",
+    "start": 1.21,
+    "end": 1.49
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Vậy ghế đã là của Giớt chưa?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "ghế",
+    "start": 0.59,
+    "end": 0.85
+   },
+   {
+    "w": "đã",
+    "start": 0.85,
+    "end": 1.01
+   },
+   {
+    "w": "là",
+    "start": 1.01,
+    "end": 1.17
+   },
+   {
+    "w": "của",
+    "start": 1.17,
+    "end": 1.35
+   },
+   {
+    "w": "Giớt",
+    "start": 1.35,
+    "end": 1.61
+   },
+   {
+    "w": "chưa?",
+    "start": 1.61,
+    "end": 1.83
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Chưa.",
+  "words": [
+   {
+    "w": "Chưa.",
+    "start": 0.15,
+    "end": 0.53
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Bà nội Đất, người từng chỉ cách cho Giớt thắng, giờ lại sinh thêm một đứa con, tên là Ti-phô-ớt.",
+  "words": [
+   {
+    "w": "Bà",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "nội",
+    "start": 0.55,
+    "end": 0.73
+   },
+   {
+    "w": "Đất,",
+    "start": 0.73,
+    "end": 0.93
+   },
+   {
+    "w": "người",
+    "start": 1.09,
+    "end": 1.19
+   },
+   {
+    "w": "từng",
+    "start": 1.19,
+    "end": 1.47
+   },
+   {
+    "w": "chỉ",
+    "start": 1.47,
+    "end": 1.61
+   },
+   {
+    "w": "cách",
+    "start": 1.61,
+    "end": 1.81
+   },
+   {
+    "w": "cho",
+    "start": 1.81,
+    "end": 2.03
+   },
+   {
+    "w": "Giớt",
+    "start": 2.03,
+    "end": 2.25
+   },
+   {
+    "w": "thắng,",
+    "start": 2.25,
+    "end": 2.53
+   },
+   {
+    "w": "giờ",
+    "start": 2.79,
+    "end": 2.91
+   },
+   {
+    "w": "lại",
+    "start": 2.91,
+    "end": 3.09
+   },
+   {
+    "w": "sinh",
+    "start": 3.09,
+    "end": 3.39
+   },
+   {
+    "w": "thêm",
+    "start": 3.39,
+    "end": 3.55
+   },
+   {
+    "w": "một",
+    "start": 3.55,
+    "end": 3.69
+   },
+   {
+    "w": "đứa",
+    "start": 3.69,
+    "end": 3.87
+   },
+   {
+    "w": "con,",
+    "start": 3.87,
+    "end": 4.17
+   },
+   {
+    "w": "tên",
+    "start": 4.43,
+    "end": 4.79
+   },
+   {
+    "w": "là",
+    "start": 4.79,
+    "end": 4.95
+   },
+   {
+    "w": "Ti-phô-ớt.",
+    "start": 4.95,
+    "end": 5.21
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Nó có trăm đầu rắn mọc từ vai, mắt phun lửa, kêu đủ thứ tiếng: tiếng bò, tiếng sư tử, tiếng rít.",
+  "words": [
+   {
+    "w": "Nó",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "có",
+    "start": 0.55,
+    "end": 0.71
+   },
+   {
+    "w": "trăm",
+    "start": 0.71,
+    "end": 0.93
+   },
+   {
+    "w": "đầu",
+    "start": 0.93,
+    "end": 1.17
+   },
+   {
+    "w": "rắn",
+    "start": 1.17,
+    "end": 1.43
+   },
+   {
+    "w": "mọc",
+    "start": 1.43,
+    "end": 1.67
+   },
+   {
+    "w": "từ",
+    "start": 1.67,
+    "end": 1.83
+   },
+   {
+    "w": "vai,",
+    "start": 1.83,
+    "end": 2.15
+   },
+   {
+    "w": "mắt",
+    "start": 2.47,
+    "end": 2.73
+   },
+   {
+    "w": "phun",
+    "start": 2.73,
+    "end": 2.95
+   },
+   {
+    "w": "lửa,",
+    "start": 2.95,
+    "end": 3.31
+   },
+   {
+    "w": "kêu",
+    "start": 3.57,
+    "end": 3.77
+   },
+   {
+    "w": "đủ",
+    "start": 3.77,
+    "end": 3.99
+   },
+   {
+    "w": "thứ",
+    "start": 3.99,
+    "end": 4.15
+   },
+   {
+    "w": "tiếng:",
+    "start": 4.15,
+    "end": 4.49
+   },
+   {
+    "w": "tiếng",
+    "start": 4.61,
+    "end": 4.79
+   },
+   {
+    "w": "bò,",
+    "start": 4.79,
+    "end": 5.11
+   },
+   {
+    "w": "tiếng",
+    "start": 5.27,
+    "end": 5.45
+   },
+   {
+    "w": "sư",
+    "start": 5.45,
+    "end": 5.65
+   },
+   {
+    "w": "tử,",
+    "start": 5.65,
+    "end": 5.91
+   },
+   {
+    "w": "tiếng",
+    "start": 6.05,
+    "end": 6.21
+   },
+   {
+    "w": "rít.",
+    "start": 6.21,
+    "end": 6.47
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Có cả tiếng chó con.",
+  "words": [
+   {
+    "w": "Có",
+    "start": 0.13,
+    "end": 0.49
+   },
+   {
+    "w": "cả",
+    "start": 0.49,
+    "end": 0.67
+   },
+   {
+    "w": "tiếng",
+    "start": 0.67,
+    "end": 0.89
+   },
+   {
+    "w": "chó",
+    "start": 0.89,
+    "end": 1.09
+   },
+   {
+    "w": "con.",
+    "start": 1.09,
+    "end": 1.37
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Giớt mà không phát hiện ra nó kịp thì nó đã làm vua cả người lẫn thần.",
+  "words": [
+   {
+    "w": "Giớt",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "mà",
+    "start": 0.63,
+    "end": 0.85
+   },
+   {
+    "w": "không",
+    "start": 0.85,
+    "end": 1.15
+   },
+   {
+    "w": "phát",
+    "start": 1.15,
+    "end": 1.37
+   },
+   {
+    "w": "hiện",
+    "start": 1.37,
+    "end": 1.55
+   },
+   {
+    "w": "ra",
+    "start": 1.55,
+    "end": 1.75
+   },
+   {
+    "w": "nó",
+    "start": 1.75,
+    "end": 1.91
+   },
+   {
+    "w": "kịp",
+    "start": 1.91,
+    "end": 2.25
+   },
+   {
+    "w": "thì",
+    "start": 2.25,
+    "end": 2.45
+   },
+   {
+    "w": "nó",
+    "start": 2.45,
+    "end": 2.65
+   },
+   {
+    "w": "đã",
+    "start": 2.65,
+    "end": 2.79
+   },
+   {
+    "w": "làm",
+    "start": 2.79,
+    "end": 3.01
+   },
+   {
+    "w": "vua",
+    "start": 3.01,
+    "end": 3.25
+   },
+   {
+    "w": "cả",
+    "start": 3.25,
+    "end": 3.45
+   },
+   {
+    "w": "người",
+    "start": 3.45,
+    "end": 3.69
+   },
+   {
+    "w": "lẫn",
+    "start": 3.69,
+    "end": 3.91
+   },
+   {
+    "w": "thần.",
+    "start": 3.91,
+    "end": 4.17
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Cuốn sách đời sau còn kể Giớt bị nó cắt mất gân tay chân, phải có Ơ-mét phụ một tay, lấy trộm gân về lắp lại.",
+  "words": [
+   {
+    "w": "Cuốn",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "sách",
+    "start": 0.63,
+    "end": 0.89
+   },
+   {
+    "w": "đời",
+    "start": 0.89,
+    "end": 1.13
+   },
+   {
+    "w": "sau",
+    "start": 1.13,
+    "end": 1.45
+   },
+   {
+    "w": "còn",
+    "start": 1.45,
+    "end": 1.71
+   },
+   {
+    "w": "kể",
+    "start": 1.71,
+    "end": 1.95
+   },
+   {
+    "w": "Giớt",
+    "start": 1.95,
+    "end": 2.21
+   },
+   {
+    "w": "bị",
+    "start": 2.21,
+    "end": 2.37
+   },
+   {
+    "w": "nó",
+    "start": 2.37,
+    "end": 2.61
+   },
+   {
+    "w": "cắt",
+    "start": 2.61,
+    "end": 2.87
+   },
+   {
+    "w": "mất",
+    "start": 2.87,
+    "end": 3.07
+   },
+   {
+    "w": "gân",
+    "start": 3.07,
+    "end": 3.27
+   },
+   {
+    "w": "tay",
+    "start": 3.27,
+    "end": 3.49
+   },
+   {
+    "w": "chân,",
+    "start": 3.49,
+    "end": 3.77
+   },
+   {
+    "w": "phải",
+    "start": 3.97,
+    "end": 4.27
+   },
+   {
+    "w": "có",
+    "start": 4.27,
+    "end": 4.47
+   },
+   {
+    "w": "Ơ-mét",
+    "start": 4.47,
+    "end": 4.63
+   },
+   {
+    "w": "phụ",
+    "start": 4.83,
+    "end": 5.03
+   },
+   {
+    "w": "một",
+    "start": 5.03,
+    "end": 5.21
+   },
+   {
+    "w": "tay,",
+    "start": 5.21,
+    "end": 5.45
+   },
+   {
+    "w": "lấy",
+    "start": 5.87,
+    "end": 6.09
+   },
+   {
+    "w": "trộm",
+    "start": 6.09,
+    "end": 6.37
+   },
+   {
+    "w": "gân",
+    "start": 6.37,
+    "end": 6.63
+   },
+   {
+    "w": "về",
+    "start": 6.63,
+    "end": 6.83
+   },
+   {
+    "w": "lắp",
+    "start": 6.83,
+    "end": 7.09
+   },
+   {
+    "w": "lại.",
+    "start": 7.09,
+    "end": 7.31
+   }
+  ]
+ },
+ "s_021.mp3": {
+  "text": "Thần sấm mà cũng có ngày đi bảo hành.",
+  "words": [
+   {
+    "w": "Thần",
+    "start": 0.15,
+    "end": 0.41
+   },
+   {
+    "w": "sấm",
+    "start": 0.41,
+    "end": 0.73
+   },
+   {
+    "w": "mà",
+    "start": 0.73,
+    "end": 0.87
+   },
+   {
+    "w": "cũng",
+    "start": 0.87,
+    "end": 1.01
+   },
+   {
+    "w": "có",
+    "start": 1.01,
+    "end": 1.21
+   },
+   {
+    "w": "ngày",
+    "start": 1.21,
+    "end": 1.39
+   },
+   {
+    "w": "đi",
+    "start": 1.39,
+    "end": 1.57
+   },
+   {
+    "w": "bảo",
+    "start": 1.57,
+    "end": 1.75
+   },
+   {
+    "w": "hành.",
+    "start": 1.75,
+    "end": 1.97
+   }
+  ]
+ },
+ "s_022.mp3": {
+  "text": "Còn theo Hê-si-ốt, Giớt đánh bại Ti-phô-ớt rồi quẳng nó xuống Tác-ta-rớt.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "theo",
+    "start": 0.63,
+    "end": 0.87
+   },
+   {
+    "w": "Hê-si-ốt,",
+    "start": 0.87,
+    "end": 1.39
+   },
+   {
+    "w": "Giớt",
+    "start": 1.89,
+    "end": 2.15
+   },
+   {
+    "w": "đánh",
+    "start": 2.15,
+    "end": 2.33
+   },
+   {
+    "w": "bại",
+    "start": 2.33,
+    "end": 2.53
+   },
+   {
+    "w": "Ti-phô-ớt",
+    "start": 2.53,
+    "end": 2.75
+   },
+   {
+    "w": "rồi",
+    "start": 3.27,
+    "end": 3.55
+   },
+   {
+    "w": "quẳng",
+    "start": 3.55,
+    "end": 3.93
+   },
+   {
+    "w": "nó",
+    "start": 3.93,
+    "end": 4.15
+   },
+   {
+    "w": "xuống",
+    "start": 4.15,
+    "end": 4.41
+   },
+   {
+    "w": "Tác-ta-rớt.",
+    "start": 4.41,
+    "end": 4.61
+   }
+  ]
+ },
+ "s_023.mp3": {
+  "text": "Xong xuôi, theo lời Đất, các thần giục Giớt làm vua, và ông chia chức tước cho họ.",
+  "words": [
+   {
+    "w": "Xong",
+    "start": 0.09,
+    "end": 0.43
+   },
+   {
+    "w": "xuôi,",
+    "start": 1.43,
+    "end": 1.79
+   },
+   {
+    "w": "theo",
+    "start": 1.79,
+    "end": 2.11
+   },
+   {
+    "w": "lời",
+    "start": 2.11,
+    "end": 2.31
+   },
+   {
+    "w": "Đất,",
+    "start": 2.31,
+    "end": 2.57
+   },
+   {
+    "w": "các",
+    "start": 2.99,
+    "end": 3.11
+   },
+   {
+    "w": "thần",
+    "start": 3.11,
+    "end": 3.33
+   },
+   {
+    "w": "giục",
+    "start": 3.33,
+    "end": 3.57
+   },
+   {
+    "w": "Giớt",
+    "start": 3.57,
+    "end": 3.87
+   },
+   {
+    "w": "làm",
+    "start": 3.87,
+    "end": 4.05
+   },
+   {
+    "w": "vua,",
+    "start": 4.05,
+    "end": 4.43
+   },
+   {
+    "w": "và",
+    "start": 4.43,
+    "end": 4.95
+   },
+   {
+    "w": "ông",
+    "start": 4.95,
+    "end": 5.19
+   },
+   {
+    "w": "chia",
+    "start": 5.19,
+    "end": 5.43
+   },
+   {
+    "w": "chức",
+    "start": 5.43,
+    "end": 5.63
+   },
+   {
+    "w": "tước",
+    "start": 5.63,
+    "end": 5.83
+   },
+   {
+    "w": "cho",
+    "start": 5.83,
+    "end": 5.97
+   },
+   {
+    "w": "họ.",
+    "start": 5.97,
+    "end": 6.17
+   }
+  ]
+ },
+ "s_024.mp3": {
+  "text": "Sách đời sau thì kể ba anh em bốc thăm: Giớt được trời, Pô-xây-đông được biển, Ha-đét được âm phủ.",
+  "words": [
+   {
+    "w": "Sách",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "đời",
+    "start": 0.59,
+    "end": 0.87
+   },
+   {
+    "w": "sau",
+    "start": 0.87,
+    "end": 1.11
+   },
+   {
+    "w": "thì",
+    "start": 1.11,
+    "end": 1.29
+   },
+   {
+    "w": "kể",
+    "start": 1.29,
+    "end": 1.51
+   },
+   {
+    "w": "ba",
+    "start": 1.51,
+    "end": 1.73
+   },
+   {
+    "w": "anh",
+    "start": 1.73,
+    "end": 1.91
+   },
+   {
+    "w": "em",
+    "start": 1.91,
+    "end": 2.07
+   },
+   {
+    "w": "bốc",
+    "start": 2.07,
+    "end": 2.25
+   },
+   {
+    "w": "thăm:",
+    "start": 2.25,
+    "end": 2.55
+   },
+   {
+    "w": "Giớt",
+    "start": 2.55,
+    "end": 2.87
+   },
+   {
+    "w": "được",
+    "start": 2.87,
+    "end": 2.97
+   },
+   {
+    "w": "trời,",
+    "start": 2.97,
+    "end": 3.35
+   },
+   {
+    "w": "Pô-xây-đông",
+    "start": 3.35,
+    "end": 4.09
+   },
+   {
+    "w": "được",
+    "start": 4.09,
+    "end": 4.21
+   },
+   {
+    "w": "biển,",
+    "start": 4.21,
+    "end": 4.51
+   },
+   {
+    "w": "Ha-đét",
+    "start": 4.51,
+    "end": 4.95
+   },
+   {
+    "w": "được",
+    "start": 4.95,
+    "end": 5.21
+   },
+   {
+    "w": "âm",
+    "start": 5.21,
+    "end": 5.39
+   },
+   {
+    "w": "phủ.",
+    "start": 5.39,
+    "end": 5.65
+   }
+  ]
+ },
+ "s_025.mp3": {
+  "text": "Chia ghế bằng bốc thăm, công bằng bất ngờ.",
+  "words": [
+   {
+    "w": "Chia",
+    "start": 0.0,
+    "end": 0.8
+   },
+   {
+    "w": "ghế",
+    "start": 0.8,
+    "end": 1.02
+   },
+   {
+    "w": "bằng",
+    "start": 1.02,
+    "end": 1.2
+   },
+   {
+    "w": "bốc",
+    "start": 1.2,
+    "end": 1.38
+   },
+   {
+    "w": "thăm,",
+    "start": 1.38,
+    "end": 1.64
+   },
+   {
+    "w": "công",
+    "start": 1.64,
+    "end": 1.98
+   },
+   {
+    "w": "bằng",
+    "start": 1.98,
+    "end": 2.16
+   },
+   {
+    "w": "bất",
+    "start": 2.16,
+    "end": 2.36
+   },
+   {
+    "w": "ngờ.",
+    "start": 2.36,
+    "end": 2.66
+   }
+  ]
+ },
+ "s_026.mp3": {
+  "text": "Giớt ngồi lên ghế.",
+  "words": [
+   {
+    "w": "Giớt",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "ngồi",
+    "start": 0.59,
+    "end": 0.81
+   },
+   {
+    "w": "lên",
+    "start": 0.81,
+    "end": 0.97
+   },
+   {
+    "w": "ghế.",
+    "start": 0.97,
+    "end": 1.31
+   }
+  ]
+ },
+ "s_027.mp3": {
+  "text": "Rồi ông lại nghe một lời báo y kiểu cha mình từng nghe.",
+  "words": [
+   {
+    "w": "Rồi",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "ông",
+    "start": 0.59,
+    "end": 0.85
+   },
+   {
+    "w": "lại",
+    "start": 0.85,
+    "end": 1.03
+   },
+   {
+    "w": "nghe",
+    "start": 1.03,
+    "end": 1.23
+   },
+   {
+    "w": "một",
+    "start": 1.23,
+    "end": 1.37
+   },
+   {
+    "w": "lời",
+    "start": 1.37,
+    "end": 1.53
+   },
+   {
+    "w": "báo",
+    "start": 1.53,
+    "end": 1.73
+   },
+   {
+    "w": "y",
+    "start": 1.73,
+    "end": 1.91
+   },
+   {
+    "w": "kiểu",
+    "start": 1.91,
+    "end": 2.15
+   },
+   {
+    "w": "cha",
+    "start": 2.15,
+    "end": 2.33
+   },
+   {
+    "w": "mình",
+    "start": 2.33,
+    "end": 2.53
+   },
+   {
+    "w": "từng",
+    "start": 2.53,
+    "end": 2.77
+   },
+   {
+    "w": "nghe.",
+    "start": 2.77,
+    "end": 3.03
+   }
+  ]
+ }
+}
