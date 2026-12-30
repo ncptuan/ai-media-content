@@ -137,3 +137,85 @@ def test_thu_muc_ban_thi_khong_chay(repo):
 def test_redo_buoc_chua_co_ket_qua_van_chay_ten_sai_thi_bao(repo):
     ma, ra = chay(repo, "--tap", "TP-01", "--redo", "scenes-08,pack", "--stop-after", "research"); assert ma == 0, ra
     ma, ra = chay(repo, "--tap", "TP-01", "--redo", "scene-08"); assert ma != 0 and "không có bước scene-08" in ra
+
+
+def test_thu_muc_an_cua_claude_code_khong_lam_rot_goi_dang(repo):
+    """Claude Code để lại .claude/.cc-writes rỗng cạnh file nó ghi. Thư mục thường mà lạ thì vẫn phải báo."""
+    goi = repo / "working-space/publish/media/TP-01"
+    assert chay(repo, "--tap", "TP-01")[0] == 0
+    kiem = lambda: subprocess.run([sys.executable, "-B", ".agents/skills/channel-publish-pack/scripts/check_pack.py", "TP-01", "--truoc-dung"], cwd=repo, capture_output=True, text=True)
+    for d in (goi, goi / "short"): (d / ".claude/.cc-writes").mkdir(parents=True)
+    r = kiem(); assert r.returncode == 0, r.stdout + r.stderr
+    (goi / "tiktok").mkdir()
+    r = kiem(); assert r.returncode == 1 and "thư mục lạ ['tiktok']" in r.stdout
+
+
+# --- chờ hạn mức 5 giờ
+GIO = 1_798_572_000
+
+
+def su_kien(loai="five_hour", tuan="allowed"):
+    return "\n".join(json.dumps(x) for x in (
+        {"type": "rate_limit_event", "rate_limit_info": {"status": "rejected", "resetsAt": GIO, "rateLimitType": loai,
+                                                         "unifiedWindows": {"five_hour": {"status": "rejected"}, "seven_day": {"status": tuan}}}},
+        {"type": "result", "is_error": True, "result": "You've hit your 5-hour limit · resets 7:20pm (UTC)"}))
+
+
+@pytest.mark.parametrize("ra, gio", [(su_kien(), GIO), (su_kien("seven_day", "rejected"), 0), (su_kien(tuan="rejected"), 0)])
+def test_doc_gio_mo_lai(ra, gio):
+    sys.path.insert(0, str(GOC / AUTO))
+    import run_step
+    with pytest.raises(run_step.StepFailed) as loi: run_step.outcome(ra, "", 1)
+    assert loi.value.kind == "quota" and loi.value.resets_at == gio
+
+
+@pytest.fixture
+def may(monkeypatch, tmp_path):
+    """Runner với đồng hồ giả: ngủ là đồng hồ nhảy tới. `ket` là kết quả lần lượt của từng phiên."""
+    sys.path.insert(0, str(GOC / AUTO))
+    import stage1
+    from types import SimpleNamespace as NS
+    t = NS(gio=1000.0, ngu=[], goi=[], stage1=stage1)
+    def ngu(giay): t.ngu.append(giay); t.gio += giay
+    monkeypatch.setattr(stage1, "time", NS(time=lambda: t.gio, sleep=ngu))
+    monkeypatch.setattr(stage1, "START", 1000.0)
+    monkeypatch.setenv("AUTO_MINUTES", "320")
+    monkeypatch.setenv("RUNNER_TEMP", str(tmp_path))
+    monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
+    monkeypatch.setitem(stage1.checks.CHECKS, "scenes", lambda *a: {})
+    def lam(*ket):
+        ket = list(ket)
+        def goi(root, step, ident, claude, nhat_ky, part, note):
+            t.goi.append((nhat_ky.name, note)); k = ket.pop(0)
+            if isinstance(k, Exception): raise k
+            return {"turns": 1, "secs": 1, "denied": []}
+        r = stage1.Runner(GOC, NS(save=lambda *a: []), goi, "auto/x", "TP-01", None, [], False)
+        return r
+    t.lam = lam
+    return t
+
+
+def test_het_han_muc_5_gio_thi_cho_roi_lam_tiep(may):
+    het = lambda gio: may.stage1.StepFailed("quota", "hết", gio)
+    r = may.lam(het(6000), may.stage1.StepFailed("transient", "mạng"), het(9000), None)
+    r.do("scenes-02", "scenes", "02", "ghi chú")
+    assert len(may.ngu) == 2 and may.ngu[0] == 6000 + 120 - 1000 and "scenes-02" in r.state["done"]   # chờ không tính là lần lỗi
+    assert [n for n, _ in may.goi] == [f"scenes-02-{i}.jsonl" for i in (1, 2, 3, 4)]                  # nhật ký không đè nhau
+    assert may.goi[0][1] == "ghi chú" and may.goi[3][1].startswith("ghi chú") and may.goi[3][1].count("bị ngắt giữa chừng") == 1
+
+
+@pytest.mark.parametrize("gio, phut", [(0, "320"), (500, "320"), (1000 + 310 * 60, "320"), (6000, "")])
+def test_khong_cho_duoc_thi_dung_nhu_cu(may, monkeypatch, gio, phut):
+    """Không biết giờ, giờ đã qua, không kịp giờ của job, chạy trên máy."""
+    monkeypatch.setenv("AUTO_MINUTES", phut)
+    r = may.lam(may.stage1.StepFailed("quota", "hết", gio))
+    with pytest.raises(may.stage1.Stop, match=r"dừng \(quota\)"): r.do("scenes-02", "scenes", "02")
+    assert not may.ngu and r.state["failed"] == {}
+
+
+def test_so_phut_khop_voi_workflow():
+    import re
+    for ten in ("1-noi-dung.yml", "tim-tap.yml"):
+        chu = (GOC / ".github/workflows" / ten).read_text()
+        phut = re.search(r'AUTO_MINUTES: "(\d+)"', chu)[1]
+        assert re.search(rf"^        timeout-minutes: {phut}\b", chu, re.M), ten

@@ -19,6 +19,8 @@ import re
 import shutil
 import sys
 import tempfile
+import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -35,11 +37,34 @@ OWNER = ("loi", "hinh", "goi-dang")
 FIND_BRANCH = "auto/tim-tap"
 PLANNING = "working-space/channel_planning"
 SHARED = ["working-space/tools/voice/pronounce.json", "working-space/tools/voice/tu_tranh.json"]
+START = time.time()
+AFTER_RESET = 120        # chờ thêm sau giờ mở lại, phòng đồng hồ lệch (giây)
+ROOM = 20 * 60           # mở lại rồi mà còn ít hơn chừng này thì không đáng chờ: chưa xong nổi một bước
+CUT_OFF = "Phiên trước của đúng bước này bị ngắt giữa chừng vì hết hạn mức. File của bước này có thể đang dở: đọc lại, làm nốt cho đủ, đừng coi là đã xong."
 FRESH = "Bạn là NGƯỜI NGHE MỚI: chưa ai chấm kịch bản này trước bạn. Chấm từ đầu cả tập."
 
 
 class Stop(Exception):
     """Việc đã lưu, lần chạy dừng ở đây."""
+
+
+def clock(at: float) -> str:
+    return datetime.fromtimestamp(at, timezone(timedelta(hours=7))).strftime("%H:%M %d/%m")
+
+
+def wait_for_quota(key: str, resets_at: float) -> str:
+    """Ngủ tới khi hạn mức 5 giờ mở lại. Trả chuỗi rỗng khi đã chờ xong, hoặc lý do không chờ.
+
+    AUTO_MINUTES là số phút workflow cho lần chạy này. Không có biến đó (chạy trên máy) thì không chờ."""
+    now, minutes = time.time(), float(os.environ.get("AUTO_MINUTES") or 0)
+    if resets_at <= now:
+        return "không có giờ mở lại của hạn mức 5 giờ"
+    wake = resets_at + AFTER_RESET
+    if wake + ROOM > START + minutes * 60:
+        return f"hạn mức 5 giờ mở lại lúc {clock(resets_at)} giờ Việt Nam, không đủ giờ để chờ trong lần chạy này. Chạy lại sau giờ đó"
+    say(f"- {key}: hết hạn mức 5 giờ, chờ tới {clock(wake)} giờ Việt Nam rồi làm tiếp ({round((wake - now) / 60)} phút)")
+    time.sleep(wake - now)
+    return ""
 
 
 def owner_sections(text: str) -> dict[str, str]:
@@ -82,10 +107,11 @@ class Runner:
             return done[key]
         if failed.get(key, 0) >= 2:
             raise Stop(f"bước {key} đã lỗi 2 lần chạy. Xem lý do rồi chạy lại với redo={key}")
-        extra = note
-        for attempt in (1, 2):
+        extra, attempt, session = note, 1, 0
+        while True:
+            session += 1   # chờ hạn mức xong là một phiên mới nhưng không tính là một lần lỗi
             try:
-                ran = self.call(self.root, step, self.id, self.claude, self.private / f"{key}-{attempt}.jsonl", part, extra)
+                ran = self.call(self.root, step, self.id, self.claude, self.private / f"{key}-{session}.jsonl", part, extra)
                 found = checks.CHECKS[step](self.root, self.id, part, self.dry) or {}
                 break
             except checks.NotMet as exc:
@@ -93,12 +119,18 @@ class Runner:
                 extra = f"{note}\n\nBước này vừa chạy xong nhưng chưa qua phép kiểm dưới đây. Đọc những gì đã có và chỉ sửa đúng chỗ đó:\n{why}"
             except StepFailed as exc:
                 kind, why = exc.kind, str(exc)
+                if kind == "quota":
+                    if not (no_wait := wait_for_quota(key, exc.resets_at)):
+                        extra = extra if CUT_OFF in extra else f"{extra}\n\n{CUT_OFF}".strip()
+                        continue
+                    why = f"{why}; {no_wait}"
             if attempt == 2 or kind in ("quota", "auth", "other"):
                 if kind not in ("quota", "auth"):   # hết hạn mức hay hết đăng nhập không phải lỗi của bước
                     failed[key] = failed.get(key, 0) + 1
                 self.save(f"dừng ở {key}")
                 raise Stop(f"bước {key} dừng ({kind}): {why}")
             say(f"  - {key}: chưa đạt ({kind}), làm lại một lần. Lý do: {' '.join(why.split())[:300]}")
+            attempt = 2
         failed.pop(key, None)
         done[key] = found | {k: ran[k] for k in ("turns", "secs") if k in ran}
         shown = f" · {found['gay']} gãy, {found['cung']} cứng" if "gay" in found else ""

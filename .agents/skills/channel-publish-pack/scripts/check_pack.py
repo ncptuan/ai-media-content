@@ -85,7 +85,8 @@ def main() -> int:
     ke_xau = bool(khung and "kẻ xấu" in khung.group(1).lower())
     if d and m: loi += kiem_mo_ta(d, json.loads(m), ke_xau)
     loi += kiem_bia(out / "long/bia.jpg", "1280,720", "long/bia.jpg")
-    if la := sorted(x.name for x in out.glob("*/") if x.name not in ("long", "short", "hinh")): loi.append(f"thư mục lạ {la}: chỉ dùng long/ (video ngang) và short/phan_NN/ (từng phần)")
+    # thư mục ẩn không phải của gói: Claude Code tự để lại .claude/.cc-writes rỗng khi ghi file
+    if la := sorted(x.name for x in out.glob("*/") if x.name not in ("long", "short", "hinh") and not x.name.startswith(".")): loi.append(f"thư mục lạ {la}: chỉ dùng long/ (video ngang) và short/phan_NN/ (từng phần)")
     phan = sorted((tap / "script").glob("section_[0-9][0-9]"))
     for i, s in enumerate(phan, 1):
         d_phan = f"short/phan_{s.name[-2:]}"; c = doc(out / d_phan / "caption.txt"); t = doc(out / d_phan / "title.txt"); tieu_de.append((f"{d_phan}/title.txt", t))

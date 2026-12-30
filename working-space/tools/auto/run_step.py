@@ -39,9 +39,10 @@ Làm đúng một bước này bằng skill `{skill}` rồi dừng. Không làm 
 
 
 class StepFailed(Exception):
-    def __init__(self, kind: str, message: str):
+    def __init__(self, kind: str, message: str, resets_at: float = 0):
         super().__init__(message)
         self.kind = kind
+        self.resets_at = resets_at   # giờ hạn mức 5 giờ mở lại (epoch); 0 = không biết, hoặc hết loại khác
 
 
 def prompt(step: str, ident: str, part: str = "", note: str = "") -> str:
@@ -74,8 +75,16 @@ def refused(denials: list[dict]) -> list[str]:
     return sorted(names)
 
 
+def five_hour_reset(limit: dict) -> float:
+    """Giờ mở lại nếu bị chặn vì hạn mức 5 giờ. Hết hạn mức tuần thì trả 0: chờ vài giờ cũng không có."""
+    week = (limit.get("unifiedWindows") or {}).get("seven_day") or {}
+    if limit.get("status") != "rejected" or limit.get("rateLimitType") != "five_hour" or week.get("status") == "rejected":
+        return 0
+    return float(limit.get("resetsAt") or 0)
+
+
 def outcome(stdout: str, stderr: str, code: int) -> dict:
-    result = {}
+    result, limit = {}, {}
     for line in stdout.splitlines():
         try:
             event = json.loads(line)
@@ -83,11 +92,13 @@ def outcome(stdout: str, stderr: str, code: int) -> dict:
             continue
         if isinstance(event, dict) and event.get("type") == "result":
             result = event
+        if isinstance(event, dict) and event.get("type") == "rate_limit_event":
+            limit = event.get("rate_limit_info") or {}
     if result.get("subtype") == "error_max_turns":
         raise StepFailed("other", f"hết {result.get('num_turns')} lượt trước khi xong")
     if code or not result or result.get("is_error"):
         kind = classify(f"{result.get('result') or ''}\n{stderr}"[-3000:])
-        raise StepFailed(kind, f"Claude dừng với mã {code}, loại lỗi {kind}")
+        raise StepFailed(kind, f"Claude dừng với mã {code}, loại lỗi {kind}", five_hour_reset(limit) if kind == "quota" else 0)
     return {"turns": result.get("num_turns", 0), "denied": refused(result.get("permission_denials") or [])}
 
 
