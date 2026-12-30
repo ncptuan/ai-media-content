@@ -1,0 +1,1652 @@
+{
+ "s_001.mp3": {
+  "text": "Ông vua của các thần được đưa cho một bọc tã, tưởng là con trai mới sinh, liền nuốt vào bụng.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "vua",
+    "start": 0.22,
+    "end": 0.5
+   },
+   {
+    "w": "của",
+    "start": 0.5,
+    "end": 0.68
+   },
+   {
+    "w": "các",
+    "start": 0.68,
+    "end": 0.88
+   },
+   {
+    "w": "thần",
+    "start": 0.88,
+    "end": 1.12
+   },
+   {
+    "w": "được",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "w": "đưa",
+    "start": 1.32,
+    "end": 1.56
+   },
+   {
+    "w": "cho",
+    "start": 1.56,
+    "end": 1.7
+   },
+   {
+    "w": "một",
+    "start": 1.7,
+    "end": 1.88
+   },
+   {
+    "w": "bọc",
+    "start": 1.88,
+    "end": 2.12
+   },
+   {
+    "w": "tã,",
+    "start": 2.12,
+    "end": 2.38
+   },
+   {
+    "w": "tưởng",
+    "start": 2.88,
+    "end": 3.04
+   },
+   {
+    "w": "là",
+    "start": 3.04,
+    "end": 3.24
+   },
+   {
+    "w": "con",
+    "start": 3.24,
+    "end": 3.46
+   },
+   {
+    "w": "trai",
+    "start": 3.46,
+    "end": 3.68
+   },
+   {
+    "w": "mới",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "w": "sinh,",
+    "start": 3.88,
+    "end": 4.22
+   },
+   {
+    "w": "liền",
+    "start": 4.52,
+    "end": 4.82
+   },
+   {
+    "w": "nuốt",
+    "start": 4.82,
+    "end": 5.06
+   },
+   {
+    "w": "vào",
+    "start": 5.06,
+    "end": 5.2
+   },
+   {
+    "w": "bụng.",
+    "start": 5.2,
+    "end": 5.5
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Trong tã là một cục đá.",
+  "words": [
+   {
+    "w": "Trong",
+    "start": 0.15,
+    "end": 0.33
+   },
+   {
+    "w": "tã",
+    "start": 0.33,
+    "end": 0.55
+   },
+   {
+    "w": "là",
+    "start": 0.55,
+    "end": 0.71
+   },
+   {
+    "w": "một",
+    "start": 0.71,
+    "end": 0.87
+   },
+   {
+    "w": "cục",
+    "start": 0.87,
+    "end": 1.07
+   },
+   {
+    "w": "đá.",
+    "start": 1.07,
+    "end": 1.31
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Ông vua đó là Cờ-rô-nớt, còn đứa bé ông tưởng mình vừa nuốt là Dớt, người về sau lật ghế ông.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.15,
+    "end": 0.61
+   },
+   {
+    "w": "vua",
+    "start": 0.61,
+    "end": 0.81
+   },
+   {
+    "w": "đó",
+    "start": 0.81,
+    "end": 0.97
+   },
+   {
+    "w": "là",
+    "start": 0.97,
+    "end": 1.19
+   },
+   {
+    "w": "Cờ-rô-nớt,",
+    "start": 1.19,
+    "end": 1.47
+   },
+   {
+    "w": "còn",
+    "start": 2.21,
+    "end": 2.37
+   },
+   {
+    "w": "đứa",
+    "start": 2.37,
+    "end": 2.53
+   },
+   {
+    "w": "bé",
+    "start": 2.53,
+    "end": 2.69
+   },
+   {
+    "w": "ông",
+    "start": 2.69,
+    "end": 2.87
+   },
+   {
+    "w": "tưởng",
+    "start": 2.87,
+    "end": 3.13
+   },
+   {
+    "w": "mình",
+    "start": 3.13,
+    "end": 3.35
+   },
+   {
+    "w": "vừa",
+    "start": 3.35,
+    "end": 3.61
+   },
+   {
+    "w": "nuốt",
+    "start": 3.61,
+    "end": 3.87
+   },
+   {
+    "w": "là",
+    "start": 3.87,
+    "end": 4.03
+   },
+   {
+    "w": "Dớt,",
+    "start": 4.03,
+    "end": 4.37
+   },
+   {
+    "w": "người",
+    "start": 4.69,
+    "end": 4.87
+   },
+   {
+    "w": "về",
+    "start": 4.87,
+    "end": 5.03
+   },
+   {
+    "w": "sau",
+    "start": 5.03,
+    "end": 5.29
+   },
+   {
+    "w": "lật",
+    "start": 5.29,
+    "end": 5.49
+   },
+   {
+    "w": "ghế",
+    "start": 5.49,
+    "end": 5.69
+   },
+   {
+    "w": "ông.",
+    "start": 5.69,
+    "end": 5.87
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Vậy vì sao Dớt phải lật ghế cha mình?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.15,
+    "end": 0.57
+   },
+   {
+    "w": "vì",
+    "start": 0.57,
+    "end": 0.75
+   },
+   {
+    "w": "sao",
+    "start": 0.75,
+    "end": 1.07
+   },
+   {
+    "w": "Dớt",
+    "start": 1.07,
+    "end": 1.31
+   },
+   {
+    "w": "phải",
+    "start": 1.31,
+    "end": 1.43
+   },
+   {
+    "w": "lật",
+    "start": 1.43,
+    "end": 1.63
+   },
+   {
+    "w": "ghế",
+    "start": 1.63,
+    "end": 1.87
+   },
+   {
+    "w": "cha",
+    "start": 1.87,
+    "end": 2.07
+   },
+   {
+    "w": "mình?",
+    "start": 2.07,
+    "end": 2.31
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Và sao tới lượt Dớt ngồi thì không ai lật được nữa?",
+  "words": [
+   {
+    "w": "Và",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "sao",
+    "start": 0.59,
+    "end": 0.87
+   },
+   {
+    "w": "tới",
+    "start": 0.87,
+    "end": 1.07
+   },
+   {
+    "w": "lượt",
+    "start": 1.07,
+    "end": 1.37
+   },
+   {
+    "w": "Dớt",
+    "start": 1.37,
+    "end": 1.61
+   },
+   {
+    "w": "ngồi",
+    "start": 1.61,
+    "end": 1.87
+   },
+   {
+    "w": "thì",
+    "start": 1.87,
+    "end": 2.05
+   },
+   {
+    "w": "không",
+    "start": 2.05,
+    "end": 2.35
+   },
+   {
+    "w": "ai",
+    "start": 2.35,
+    "end": 2.55
+   },
+   {
+    "w": "lật",
+    "start": 2.55,
+    "end": 2.73
+   },
+   {
+    "w": "được",
+    "start": 2.73,
+    "end": 2.91
+   },
+   {
+    "w": "nữa?",
+    "start": 2.91,
+    "end": 3.13
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Đây là thần thoại Hy Lạp, mình kể theo tập thơ Thần phả của Hê-si-ốt, một nhà thơ Hy Lạp cổ.",
+  "words": [
+   {
+    "w": "Đây",
+    "start": 0.15,
+    "end": 0.61
+   },
+   {
+    "w": "là",
+    "start": 0.61,
+    "end": 0.83
+   },
+   {
+    "w": "thần",
+    "start": 0.83,
+    "end": 1.03
+   },
+   {
+    "w": "thoại",
+    "start": 1.03,
+    "end": 1.29
+   },
+   {
+    "w": "Hy",
+    "start": 1.29,
+    "end": 1.45
+   },
+   {
+    "w": "Lạp,",
+    "start": 1.45,
+    "end": 1.79
+   },
+   {
+    "w": "mình",
+    "start": 2.07,
+    "end": 2.35
+   },
+   {
+    "w": "kể",
+    "start": 2.35,
+    "end": 2.57
+   },
+   {
+    "w": "theo",
+    "start": 2.57,
+    "end": 2.79
+   },
+   {
+    "w": "tập",
+    "start": 2.79,
+    "end": 2.97
+   },
+   {
+    "w": "thơ",
+    "start": 2.97,
+    "end": 3.27
+   },
+   {
+    "w": "Thần",
+    "start": 3.27,
+    "end": 3.51
+   },
+   {
+    "w": "phả",
+    "start": 3.51,
+    "end": 3.81
+   },
+   {
+    "w": "của",
+    "start": 3.81,
+    "end": 4.01
+   },
+   {
+    "w": "Hê-si-ốt,",
+    "start": 4.01,
+    "end": 4.41
+   },
+   {
+    "w": "một",
+    "start": 4.89,
+    "end": 5.11
+   },
+   {
+    "w": "nhà",
+    "start": 5.11,
+    "end": 5.35
+   },
+   {
+    "w": "thơ",
+    "start": 5.35,
+    "end": 5.67
+   },
+   {
+    "w": "Hy",
+    "start": 5.67,
+    "end": 5.85
+   },
+   {
+    "w": "Lạp",
+    "start": 5.85,
+    "end": 6.07
+   },
+   {
+    "w": "cổ.",
+    "start": 6.07,
+    "end": 6.33
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Muốn hiểu chuyện cha con này thì phải lùi về đời ông nội.",
+  "words": [
+   {
+    "w": "Muốn",
+    "start": 0.15,
+    "end": 0.39
+   },
+   {
+    "w": "hiểu",
+    "start": 0.39,
+    "end": 0.59
+   },
+   {
+    "w": "chuyện",
+    "start": 0.59,
+    "end": 0.85
+   },
+   {
+    "w": "cha",
+    "start": 0.85,
+    "end": 1.03
+   },
+   {
+    "w": "con",
+    "start": 1.03,
+    "end": 1.25
+   },
+   {
+    "w": "này",
+    "start": 1.25,
+    "end": 1.45
+   },
+   {
+    "w": "thì",
+    "start": 1.45,
+    "end": 1.63
+   },
+   {
+    "w": "phải",
+    "start": 1.63,
+    "end": 1.81
+   },
+   {
+    "w": "lùi",
+    "start": 1.81,
+    "end": 2.11
+   },
+   {
+    "w": "về",
+    "start": 2.11,
+    "end": 2.23
+   },
+   {
+    "w": "đời",
+    "start": 2.23,
+    "end": 2.43
+   },
+   {
+    "w": "ông",
+    "start": 2.43,
+    "end": 2.59
+   },
+   {
+    "w": "nội.",
+    "start": 2.59,
+    "end": 2.85
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Thuở đầu có Hỗn Mang, rồi tới Đất.",
+  "words": [
+   {
+    "w": "Thuở",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "đầu",
+    "start": 0.55,
+    "end": 0.79
+   },
+   {
+    "w": "có",
+    "start": 0.79,
+    "end": 0.97
+   },
+   {
+    "w": "Hỗn",
+    "start": 0.97,
+    "end": 1.23
+   },
+   {
+    "w": "Mang,",
+    "start": 1.23,
+    "end": 1.47
+   },
+   {
+    "w": "rồi",
+    "start": 1.83,
+    "end": 2.11
+   },
+   {
+    "w": "tới",
+    "start": 2.11,
+    "end": 2.33
+   },
+   {
+    "w": "Đất.",
+    "start": 2.33,
+    "end": 2.55
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Đất là bà nội của Dớt.",
+  "words": [
+   {
+    "w": "Đất",
+    "start": 0.11,
+    "end": 0.59
+   },
+   {
+    "w": "là",
+    "start": 0.59,
+    "end": 0.71
+   },
+   {
+    "w": "bà",
+    "start": 0.71,
+    "end": 0.89
+   },
+   {
+    "w": "nội",
+    "start": 0.89,
+    "end": 1.13
+   },
+   {
+    "w": "của",
+    "start": 1.13,
+    "end": 1.33
+   },
+   {
+    "w": "Dớt.",
+    "start": 1.33,
+    "end": 1.59
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Đất tự sinh ra Trời, to ngang mình, đầy sao, để phủ kín lên mình.",
+  "words": [
+   {
+    "w": "Đất",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "tự",
+    "start": 0.63,
+    "end": 0.85
+   },
+   {
+    "w": "sinh",
+    "start": 0.85,
+    "end": 1.13
+   },
+   {
+    "w": "ra",
+    "start": 1.13,
+    "end": 1.33
+   },
+   {
+    "w": "Trời,",
+    "start": 1.33,
+    "end": 1.69
+   },
+   {
+    "w": "to",
+    "start": 2.01,
+    "end": 2.15
+   },
+   {
+    "w": "ngang",
+    "start": 2.15,
+    "end": 2.45
+   },
+   {
+    "w": "mình,",
+    "start": 2.45,
+    "end": 2.71
+   },
+   {
+    "w": "đầy",
+    "start": 3.15,
+    "end": 3.37
+   },
+   {
+    "w": "sao,",
+    "start": 3.37,
+    "end": 3.65
+   },
+   {
+    "w": "để",
+    "start": 3.65,
+    "end": 3.87
+   },
+   {
+    "w": "phủ",
+    "start": 3.87,
+    "end": 4.15
+   },
+   {
+    "w": "kín",
+    "start": 4.15,
+    "end": 4.41
+   },
+   {
+    "w": "lên",
+    "start": 4.41,
+    "end": 4.59
+   },
+   {
+    "w": "mình.",
+    "start": 4.59,
+    "end": 4.87
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Nghĩa là ông chồng đầu tiên trong chuyện này được đẻ ra để làm cái chăn.",
+  "words": [
+   {
+    "w": "Nghĩa",
+    "start": 0.15,
+    "end": 0.49
+   },
+   {
+    "w": "là",
+    "start": 0.49,
+    "end": 0.61
+   },
+   {
+    "w": "ông",
+    "start": 0.61,
+    "end": 0.75
+   },
+   {
+    "w": "chồng",
+    "start": 0.75,
+    "end": 0.99
+   },
+   {
+    "w": "đầu",
+    "start": 0.99,
+    "end": 1.17
+   },
+   {
+    "w": "tiên",
+    "start": 1.17,
+    "end": 1.49
+   },
+   {
+    "w": "trong",
+    "start": 1.49,
+    "end": 1.71
+   },
+   {
+    "w": "chuyện",
+    "start": 1.71,
+    "end": 1.93
+   },
+   {
+    "w": "này",
+    "start": 1.93,
+    "end": 2.09
+   },
+   {
+    "w": "được",
+    "start": 2.09,
+    "end": 2.29
+   },
+   {
+    "w": "đẻ",
+    "start": 2.29,
+    "end": 2.51
+   },
+   {
+    "w": "ra",
+    "start": 2.51,
+    "end": 2.75
+   },
+   {
+    "w": "để",
+    "start": 2.75,
+    "end": 2.91
+   },
+   {
+    "w": "làm",
+    "start": 2.91,
+    "end": 3.13
+   },
+   {
+    "w": "cái",
+    "start": 3.13,
+    "end": 3.31
+   },
+   {
+    "w": "chăn.",
+    "start": 3.31,
+    "end": 3.57
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Hai người có mười hai đứa con, sau này bị gọi là Ti-tan.",
+  "words": [
+   {
+    "w": "Hai",
+    "start": 0.15,
+    "end": 0.53
+   },
+   {
+    "w": "người",
+    "start": 0.53,
+    "end": 0.77
+   },
+   {
+    "w": "có",
+    "start": 0.77,
+    "end": 0.99
+   },
+   {
+    "w": "mười",
+    "start": 0.99,
+    "end": 1.33
+   },
+   {
+    "w": "hai",
+    "start": 0.99,
+    "end": 1.33
+   },
+   {
+    "w": "đứa",
+    "start": 1.33,
+    "end": 1.59
+   },
+   {
+    "w": "con,",
+    "start": 1.59,
+    "end": 1.83
+   },
+   {
+    "w": "sau",
+    "start": 2.07,
+    "end": 2.19
+   },
+   {
+    "w": "này",
+    "start": 2.19,
+    "end": 2.35
+   },
+   {
+    "w": "bị",
+    "start": 2.35,
+    "end": 2.51
+   },
+   {
+    "w": "gọi",
+    "start": 2.51,
+    "end": 2.73
+   },
+   {
+    "w": "là",
+    "start": 2.73,
+    "end": 2.87
+   },
+   {
+    "w": "Ti-tan.",
+    "start": 2.87,
+    "end": 3.17
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Út trong mười hai đứa là Cờ-rô-nớt, ranh ma, đáng gờm nhất, và ghét cha.",
+  "words": [
+   {
+    "w": "Út",
+    "start": 0.15,
+    "end": 0.43
+   },
+   {
+    "w": "trong",
+    "start": 0.43,
+    "end": 0.65
+   },
+   {
+    "w": "mười",
+    "start": 0.65,
+    "end": 1.05
+   },
+   {
+    "w": "hai",
+    "start": 0.65,
+    "end": 1.05
+   },
+   {
+    "w": "đứa",
+    "start": 1.05,
+    "end": 1.37
+   },
+   {
+    "w": "là",
+    "start": 1.37,
+    "end": 1.53
+   },
+   {
+    "w": "Cờ-rô-nớt,",
+    "start": 1.53,
+    "end": 1.77
+   },
+   {
+    "w": "ranh",
+    "start": 2.01,
+    "end": 2.25
+   },
+   {
+    "w": "ma,",
+    "start": 2.63,
+    "end": 2.81
+   },
+   {
+    "w": "đáng",
+    "start": 2.81,
+    "end": 3.13
+   },
+   {
+    "w": "gờm",
+    "start": 3.13,
+    "end": 3.37
+   },
+   {
+    "w": "nhất,",
+    "start": 3.37,
+    "end": 3.55
+   },
+   {
+    "w": "và",
+    "start": 3.83,
+    "end": 4.39
+   },
+   {
+    "w": "ghét",
+    "start": 4.39,
+    "end": 4.69
+   },
+   {
+    "w": "cha.",
+    "start": 4.69,
+    "end": 4.89
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Rồi thêm ba ông một mắt, và ba ông mỗi người trăm tay, năm mươi đầu.",
+  "words": [
+   {
+    "w": "Rồi",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "thêm",
+    "start": 0.59,
+    "end": 0.89
+   },
+   {
+    "w": "ba",
+    "start": 0.89,
+    "end": 1.11
+   },
+   {
+    "w": "ông",
+    "start": 1.11,
+    "end": 1.27
+   },
+   {
+    "w": "một",
+    "start": 1.27,
+    "end": 1.43
+   },
+   {
+    "w": "mắt,",
+    "start": 1.43,
+    "end": 1.67
+   },
+   {
+    "w": "và",
+    "start": 1.91,
+    "end": 2.31
+   },
+   {
+    "w": "ba",
+    "start": 2.31,
+    "end": 2.51
+   },
+   {
+    "w": "ông",
+    "start": 2.51,
+    "end": 2.71
+   },
+   {
+    "w": "mỗi",
+    "start": 2.71,
+    "end": 2.93
+   },
+   {
+    "w": "người",
+    "start": 2.93,
+    "end": 3.11
+   },
+   {
+    "w": "trăm",
+    "start": 3.11,
+    "end": 3.31
+   },
+   {
+    "w": "tay,",
+    "start": 3.31,
+    "end": 3.55
+   },
+   {
+    "w": "năm",
+    "start": 3.79,
+    "end": 3.95
+   },
+   {
+    "w": "mươi",
+    "start": 3.95,
+    "end": 4.09
+   },
+   {
+    "w": "đầu.",
+    "start": 4.09,
+    "end": 4.29
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Nhớ giúp mình ba ông trăm tay.",
+  "words": [
+   {
+    "w": "Nhớ",
+    "start": 0.15,
+    "end": 0.57
+   },
+   {
+    "w": "giúp",
+    "start": 0.57,
+    "end": 0.77
+   },
+   {
+    "w": "mình",
+    "start": 0.77,
+    "end": 0.95
+   },
+   {
+    "w": "ba",
+    "start": 0.95,
+    "end": 1.17
+   },
+   {
+    "w": "ông",
+    "start": 1.17,
+    "end": 1.31
+   },
+   {
+    "w": "trăm",
+    "start": 1.31,
+    "end": 1.49
+   },
+   {
+    "w": "tay.",
+    "start": 1.49,
+    "end": 1.69
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Đoạn này mình không đùa.",
+  "words": [
+   {
+    "w": "Đoạn",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "này",
+    "start": 0.55,
+    "end": 0.75
+   },
+   {
+    "w": "mình",
+    "start": 0.75,
+    "end": 0.93
+   },
+   {
+    "w": "không",
+    "start": 0.93,
+    "end": 1.21
+   },
+   {
+    "w": "đùa.",
+    "start": 1.21,
+    "end": 1.63
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Trời ghét con, đứa nào sinh ra cũng bị ông giấu vào chỗ kín trong lòng Đất, không cho thấy ánh sáng.",
+  "words": [
+   {
+    "w": "Trời",
+    "start": 0.15,
+    "end": 0.47
+   },
+   {
+    "w": "ghét",
+    "start": 0.47,
+    "end": 0.73
+   },
+   {
+    "w": "con,",
+    "start": 0.73,
+    "end": 1.05
+   },
+   {
+    "w": "đứa",
+    "start": 1.23,
+    "end": 1.37
+   },
+   {
+    "w": "nào",
+    "start": 1.37,
+    "end": 1.53
+   },
+   {
+    "w": "sinh",
+    "start": 1.53,
+    "end": 1.85
+   },
+   {
+    "w": "ra",
+    "start": 1.85,
+    "end": 1.99
+   },
+   {
+    "w": "cũng",
+    "start": 1.99,
+    "end": 2.17
+   },
+   {
+    "w": "bị",
+    "start": 2.17,
+    "end": 2.35
+   },
+   {
+    "w": "ông",
+    "start": 2.35,
+    "end": 2.53
+   },
+   {
+    "w": "giấu",
+    "start": 2.53,
+    "end": 2.85
+   },
+   {
+    "w": "vào",
+    "start": 2.85,
+    "end": 3.03
+   },
+   {
+    "w": "chỗ",
+    "start": 3.03,
+    "end": 3.25
+   },
+   {
+    "w": "kín",
+    "start": 3.25,
+    "end": 3.55
+   },
+   {
+    "w": "trong",
+    "start": 3.55,
+    "end": 3.75
+   },
+   {
+    "w": "lòng",
+    "start": 3.75,
+    "end": 3.95
+   },
+   {
+    "w": "Đất,",
+    "start": 3.95,
+    "end": 4.19
+   },
+   {
+    "w": "không",
+    "start": 4.43,
+    "end": 4.57
+   },
+   {
+    "w": "cho",
+    "start": 4.57,
+    "end": 4.73
+   },
+   {
+    "w": "thấy",
+    "start": 4.73,
+    "end": 4.91
+   },
+   {
+    "w": "ánh",
+    "start": 4.91,
+    "end": 5.09
+   },
+   {
+    "w": "sáng.",
+    "start": 5.09,
+    "end": 5.41
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Và ông lấy việc đó làm vui.",
+  "words": [
+   {
+    "w": "Và",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "ông",
+    "start": 0.59,
+    "end": 0.79
+   },
+   {
+    "w": "lấy",
+    "start": 0.79,
+    "end": 1.01
+   },
+   {
+    "w": "việc",
+    "start": 1.01,
+    "end": 1.23
+   },
+   {
+    "w": "đó",
+    "start": 1.23,
+    "end": 1.39
+   },
+   {
+    "w": "làm",
+    "start": 1.39,
+    "end": 1.57
+   },
+   {
+    "w": "vui.",
+    "start": 1.57,
+    "end": 1.91
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Còn người mẹ, mang cả đàn con bị nhốt trong lòng, đau đến rên lên.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.15,
+    "end": 0.35
+   },
+   {
+    "w": "người",
+    "start": 0.35,
+    "end": 0.53
+   },
+   {
+    "w": "mẹ,",
+    "start": 0.53,
+    "end": 0.81
+   },
+   {
+    "w": "mang",
+    "start": 1.07,
+    "end": 1.39
+   },
+   {
+    "w": "cả",
+    "start": 1.39,
+    "end": 1.57
+   },
+   {
+    "w": "đàn",
+    "start": 1.57,
+    "end": 1.77
+   },
+   {
+    "w": "con",
+    "start": 1.77,
+    "end": 1.97
+   },
+   {
+    "w": "bị",
+    "start": 1.97,
+    "end": 2.15
+   },
+   {
+    "w": "nhốt",
+    "start": 2.15,
+    "end": 2.39
+   },
+   {
+    "w": "trong",
+    "start": 2.39,
+    "end": 2.57
+   },
+   {
+    "w": "lòng,",
+    "start": 2.57,
+    "end": 2.87
+   },
+   {
+    "w": "đau",
+    "start": 3.23,
+    "end": 3.39
+   },
+   {
+    "w": "đến",
+    "start": 3.39,
+    "end": 3.55
+   },
+   {
+    "w": "rên",
+    "start": 3.55,
+    "end": 3.79
+   },
+   {
+    "w": "lên.",
+    "start": 3.79,
+    "end": 3.97
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Đất lấy đá lửa xám làm một lưỡi liềm lớn có răng cưa, rồi hỏi các con: ai dám trị cha?",
+  "words": [
+   {
+    "w": "Đất",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "lấy",
+    "start": 0.59,
+    "end": 0.83
+   },
+   {
+    "w": "đá",
+    "start": 0.83,
+    "end": 1.03
+   },
+   {
+    "w": "lửa",
+    "start": 1.03,
+    "end": 1.29
+   },
+   {
+    "w": "xám",
+    "start": 1.29,
+    "end": 1.59
+   },
+   {
+    "w": "làm",
+    "start": 1.59,
+    "end": 1.75
+   },
+   {
+    "w": "một",
+    "start": 1.75,
+    "end": 1.93
+   },
+   {
+    "w": "lưỡi",
+    "start": 1.93,
+    "end": 2.13
+   },
+   {
+    "w": "liềm",
+    "start": 2.13,
+    "end": 2.37
+   },
+   {
+    "w": "lớn",
+    "start": 2.37,
+    "end": 2.65
+   },
+   {
+    "w": "có",
+    "start": 2.65,
+    "end": 2.85
+   },
+   {
+    "w": "răng",
+    "start": 2.85,
+    "end": 3.05
+   },
+   {
+    "w": "cưa,",
+    "start": 3.05,
+    "end": 3.31
+   },
+   {
+    "w": "rồi",
+    "start": 3.77,
+    "end": 4.03
+   },
+   {
+    "w": "hỏi",
+    "start": 4.03,
+    "end": 4.35
+   },
+   {
+    "w": "các",
+    "start": 4.35,
+    "end": 4.53
+   },
+   {
+    "w": "con:",
+    "start": 4.53,
+    "end": 4.83
+   },
+   {
+    "w": "ai",
+    "start": 5.05,
+    "end": 5.35
+   },
+   {
+    "w": "dám",
+    "start": 5.35,
+    "end": 5.63
+   },
+   {
+    "w": "trị",
+    "start": 5.63,
+    "end": 5.79
+   },
+   {
+    "w": "cha?",
+    "start": 5.79,
+    "end": 5.97
+   }
+  ]
+ },
+ "s_021.mp3": {
+  "text": "Cả đàn sợ, không ai nói được một lời.",
+  "words": [
+   {
+    "w": "Cả",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "đàn",
+    "start": 0.59,
+    "end": 0.85
+   },
+   {
+    "w": "sợ,",
+    "start": 0.85,
+    "end": 1.11
+   },
+   {
+    "w": "không",
+    "start": 1.33,
+    "end": 1.45
+   },
+   {
+    "w": "ai",
+    "start": 1.45,
+    "end": 1.65
+   },
+   {
+    "w": "nói",
+    "start": 1.65,
+    "end": 1.83
+   },
+   {
+    "w": "được",
+    "start": 1.83,
+    "end": 1.99
+   },
+   {
+    "w": "một",
+    "start": 1.99,
+    "end": 2.15
+   },
+   {
+    "w": "lời.",
+    "start": 2.15,
+    "end": 2.43
+   }
+  ]
+ },
+ "s_022.mp3": {
+  "text": "Người nhận việc là Cờ-rô-nớt.",
+  "words": [
+   {
+    "w": "Người",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "nhận",
+    "start": 0.59,
+    "end": 0.81
+   },
+   {
+    "w": "việc",
+    "start": 0.81,
+    "end": 1.01
+   },
+   {
+    "w": "là",
+    "start": 1.01,
+    "end": 1.21
+   },
+   {
+    "w": "Cờ-rô-nớt.",
+    "start": 1.21,
+    "end": 1.49
+   }
+  ]
+ },
+ "s_023.mp3": {
+  "text": "Việc to nhất nhà, cuối cùng giao cho đứa út.",
+  "words": [
+   {
+    "w": "Việc",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "to",
+    "start": 0.55,
+    "end": 0.81
+   },
+   {
+    "w": "nhất",
+    "start": 0.81,
+    "end": 1.03
+   },
+   {
+    "w": "nhà,",
+    "start": 1.03,
+    "end": 1.31
+   },
+   {
+    "w": "cuối",
+    "start": 1.63,
+    "end": 1.91
+   },
+   {
+    "w": "cùng",
+    "start": 1.91,
+    "end": 2.13
+   },
+   {
+    "w": "giao",
+    "start": 2.13,
+    "end": 2.43
+   },
+   {
+    "w": "cho",
+    "start": 2.43,
+    "end": 2.59
+   },
+   {
+    "w": "đứa",
+    "start": 2.59,
+    "end": 2.79
+   },
+   {
+    "w": "út.",
+    "start": 2.79,
+    "end": 3.01
+   }
+  ]
+ },
+ "s_024.mp3": {
+  "text": "Cờ-rô-nớt cầm lấy lưỡi liềm.",
+  "words": [
+   {
+    "w": "Cờ-rô-nớt",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "cầm",
+    "start": 0.99,
+    "end": 1.27
+   },
+   {
+    "w": "lấy",
+    "start": 1.27,
+    "end": 1.47
+   },
+   {
+    "w": "lưỡi",
+    "start": 1.47,
+    "end": 1.71
+   },
+   {
+    "w": "liềm.",
+    "start": 1.71,
+    "end": 1.97
+   }
+  ]
+ },
+ "s_025.mp3": {
+  "text": "Còn ông Trời thì chưa biết gì.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.13,
+    "end": 0.33
+   },
+   {
+    "w": "ông",
+    "start": 0.33,
+    "end": 0.55
+   },
+   {
+    "w": "Trời",
+    "start": 0.55,
+    "end": 0.83
+   },
+   {
+    "w": "thì",
+    "start": 0.83,
+    "end": 0.99
+   },
+   {
+    "w": "chưa",
+    "start": 0.99,
+    "end": 1.21
+   },
+   {
+    "w": "biết",
+    "start": 1.21,
+    "end": 1.41
+   },
+   {
+    "w": "gì.",
+    "start": 1.41,
+    "end": 1.59
+   }
+  ]
+ }
+}

@@ -1,0 +1,491 @@
+{
+ "c622fe67d207": {
+  "voice": "Phạm Tuyên",
+  "text": "Phe Dớt, đánh cha mười năm chưa xong, vừa có thêm ba người chú trăm tay. Lần này Dớt không nương tay nữa.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "chú→chủ"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "nương→lương"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "0fd999428427": {
+  "voice": "Phạm Tuyên",
+  "text": "Ông ném sét liên tiếp, đất cháy, biển sôi, mắt các Ti-tan bị chói loà.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "ti tan→titan",
+     "loà→loả"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "fc509fd2f4d3": {
+  "voice": "Phạm Tuyên",
+  "text": "Ba ông trăm tay thì ném đá, ba trăm tảng, tảng này nối tảng kia, chôn phe Ti-tan xuống rồi xiềng lại.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "ba→bà"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "ti tan→titan"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "chôn→chuôn",
+     "ti tan→titan"
+    ]
+   }
+  }
+ },
+ "1f487c0841df": {
+  "voice": "Phạm Tuyên",
+  "text": "Cả bọn bị nhốt xuống Tác-ta-rớt, đáy sâu dưới âm phủ, trong đó có Cờ-rô-nớt. Câu báo thù của ông Trời, mình nghĩ tới đây là trả xong.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "tác→tắc",
+     "thù→thủ"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "tác→tắc",
+     "thù→thủ"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "tác→tắc",
+     "rô→rôn",
+     "thù→thủ"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "tác→tắc",
+     "thù→thủ"
+    ]
+   },
+   "5": {
+    "wrong": 4,
+    "miss": [
+     "tác→tắc",
+     "câu báo thù→cầu bảo thủ"
+    ]
+   },
+   "6": {
+    "wrong": 5,
+    "miss": [
+     "tác→tắc",
+     "cờ→cơ",
+     "câu báo thù→cầu bảo thủ"
+    ]
+   }
+  }
+ },
+ "806d7dc339de": {
+  "voice": "Phạm Tuyên",
+  "text": "Tác-ta-rớt sâu cỡ nào? Thả một cái đe đồng từ mặt đất xuống, rơi chín ngày chín đêm, ngày thứ mười mới tới. Gửi đồ xuống đó còn lâu hơn gửi liên tỉnh.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "tác→tạc",
+     "đồ→đổ",
+     "liên→lên"
+    ]
+   },
+   "2": {
+    "wrong": 4,
+    "miss": [
+     "tác ta rớt→tata rất",
+     "tỉnh→tình"
+    ]
+   },
+   "3": {
+    "wrong": 5,
+    "miss": [
+     "tác ta rớt→tát ra rất",
+     "rơi→rời",
+     "tỉnh→tình"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "chín→chím",
+     "chín→chìm"
+    ]
+   },
+   "5": {
+    "wrong": 3,
+    "miss": [
+     "tác ta→tata",
+     "tỉnh→tình"
+    ]
+   },
+   "6": {
+    "wrong": 2,
+    "miss": [
+     "tác→tạp",
+     "tỉnh→tình"
+    ]
+   }
+  }
+ },
+ "b21f66bab4a1": {
+  "voice": "Phạm Tuyên",
+  "text": "Pô-xây-đông lắp cổng đồng, ba ông trăm tay làm cai ngục. Người từng bị giam, nay đứng gác.",
+  "takes": {
+   "1": {
+    "wrong": 7,
+    "miss": [
+     "pô xây đông→poseidon",
+     "cổng→cộng",
+     "cai→cay",
+     "nay→này",
+     "gác→khác"
+    ]
+   },
+   "2": {
+    "wrong": 6,
+    "miss": [
+     "pô xây đông lắp cổng→poseidon lấp cộng",
+     "cai→canh"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "pô→cô",
+     "cổng→cộng",
+     "cai→cay"
+    ]
+   },
+   "4": {
+    "wrong": 4,
+    "miss": [
+     "pô xây đông→poseidon",
+     "cổng→cộng"
+    ]
+   },
+   "5": {
+    "wrong": 4,
+    "miss": [
+     "pô→cô",
+     "lắp cổng→lóc cộng",
+     "cai→cay"
+    ]
+   },
+   "6": {
+    "wrong": 4,
+    "miss": [
+     "pô xây→phô xê",
+     "cổng→cộng",
+     "nay→này"
+    ]
+   }
+  }
+ },
+ "19631d919971": {
+  "voice": "Phạm Tuyên",
+  "text": "Một trong ba ông còn được Pô-xây-đông gả con gái cho. Từ tù nhân thành con rể.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "pô xây đông→poseidon"
+    ]
+   },
+   "2": {
+    "wrong": 5,
+    "miss": [
+     "pô xây đông gả→poseidon gạ",
+     "rể→rẻ"
+    ]
+   },
+   "3": {
+    "wrong": 5,
+    "miss": [
+     "pô xây đông gả→poseidon gà",
+     "tù→tu"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "pô→cô",
+     "rể→rẻ"
+    ]
+   },
+   "5": {
+    "wrong": 3,
+    "miss": [
+     "pô xây đông→poseidon"
+    ]
+   },
+   "6": {
+    "wrong": 5,
+    "miss": [
+     "pô xây đông gả→poseidon gà",
+     "tù→tụ"
+    ]
+   }
+  }
+ },
+ "26c5f08598af": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy ghế đã là của Dớt chưa? Chưa. Bà nội Đất, người từng chỉ cách cho Dớt thắng, giờ lại sinh thêm một đứa con, tên là Ti-phô-ớt.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "ti phô ớt→tì phổ ướt"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "ti phô→tì phổ"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "ti phô→tifo"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "ti phô→tì phụ"
+    ]
+   },
+   "5": {
+    "wrong": 2,
+    "miss": [
+     "ti phô→tí phố"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "ti phô ớt→tifo ơt"
+    ]
+   }
+  }
+ },
+ "3eca6de510a0": {
+  "voice": "Phạm Tuyên",
+  "text": "Nó có trăm đầu rắn mọc từ vai, mắt phun lửa, kêu đủ thứ tiếng: tiếng bò, tiếng sư tử, tiếng rít. Có cả tiếng chó con.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "thứ→thư"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "thứ→thư"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "7ba06b51dcae": {
+  "voice": "Phạm Tuyên",
+  "text": "Dớt mà không phát hiện ra nó kịp thì nó đã làm vua cả người lẫn thần.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "3609ba284f02": {
+  "voice": "Phạm Tuyên",
+  "text": "Cuốn sách đời sau còn kể Dớt bị nó cắt mất gân tay chân, phải có Héc-mét phụ một tay, lấy trộm gân về lắp lại. Thần sấm mà cũng có ngày đi bảo hành.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "kể→kề",
+     "héc→hét"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "héc mét→helmet"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "héc→hét"
+    ]
+   }
+  }
+ },
+ "7dc244deaa36": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn theo Hê-si-ốt, Dớt đánh bại Ti-phô-ớt rồi quẳng nó xuống Tác-ta-rớt.",
+  "takes": {
+   "1": {
+    "wrong": 5,
+    "miss": [
+     "hê si ốt→hesiod",
+     "phô→phu",
+     "tác→tắc"
+    ]
+   },
+   "2": {
+    "wrong": 6,
+    "miss": [
+     "hê si ốt dớt→hesiod rất",
+     "ti phô→tỷ phụ"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "ti phô→tì phộ",
+     "tác→tắc"
+    ]
+   },
+   "4": {
+    "wrong": 6,
+    "miss": [
+     "hê si ốt→hesiod",
+     "ti phô→tí phố",
+     "tác→các"
+    ]
+   },
+   "5": {
+    "wrong": 5,
+    "miss": [
+     "hê si ốt→hesiod",
+     "phô→phu",
+     "tác→tắc"
+    ]
+   },
+   "6": {
+    "wrong": 5,
+    "miss": [
+     "hê si ốt→hesiod",
+     "ti→tì",
+     "tác→tắc"
+    ]
+   }
+  }
+ },
+ "1cb6f2eb37ea": {
+  "voice": "Phạm Tuyên",
+  "text": "Xong xuôi, theo lời Đất, các thần giục Dớt làm vua, và ông chia chức tước cho họ.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "xong→sông"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "c76655187a8e": {
+  "voice": "Phạm Tuyên",
+  "text": "Sách đời sau thì kể ba anh em bốc thăm: Dớt được trời, Pô-xây-đông được biển, Ha-đét được âm phủ. Chia ghế bằng bốc thăm, công bằng bất ngờ.",
+  "takes": {
+   "1": {
+    "wrong": 5,
+    "miss": [
+     "pô xây đông→poseidon",
+     "ha đét→hades"
+    ]
+   },
+   "2": {
+    "wrong": 5,
+    "miss": [
+     "pô xây đông→poseidon",
+     "ha đét→hades"
+    ]
+   },
+   "3": {
+    "wrong": 5,
+    "miss": [
+     "pô xây đông→poseidon",
+     "ha đét→hades"
+    ]
+   },
+   "4": {
+    "wrong": 5,
+    "miss": [
+     "pô xây đông→poseidon",
+     "ha đét→hades"
+    ]
+   },
+   "5": {
+    "wrong": 5,
+    "miss": [
+     "pô xây đông→poseidon",
+     "ha đét→hades"
+    ]
+   },
+   "6": {
+    "wrong": 5,
+    "miss": [
+     "pô xây đông→poseidon",
+     "ha đét→hades"
+    ]
+   }
+  }
+ },
+ "cf7a68986b06": {
+  "voice": "Phạm Tuyên",
+  "text": "Dớt ngồi lên ghế. Rồi ông lại nghe một lời báo y kiểu cha mình từng nghe.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

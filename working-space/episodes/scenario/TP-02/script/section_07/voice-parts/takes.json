@@ -1,0 +1,241 @@
+{
+ "d622979c579d": {
+  "voice": "Phạm Tuyên",
+  "text": "Dớt, người đã lật ghế một ông bố sợ con, giờ là vua các thần. Cái tên Mê-tít mình dặn nhớ là đây: Dớt lấy nàng làm vợ đầu. Nàng khôn nhất trong cả thần lẫn người.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "498a631c633f": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi có lời báo: Mê-tít sẽ sinh con gái tài ngang cha, sau đó sinh con trai, làm vua cả thần lẫn người.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "857ba7412072": {
+  "voice": "Phạm Tuyên",
+  "text": "Ai báo? Đất và Trời. Đôi ông bà này từng báo tin cho cha Dớt, từng bày kế cho mẹ Dớt. Phe nào cũng tư vấn.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "phe→phè",
+     "tư→cư"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "phe→phen"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "60cd66862ef8": {
+  "voice": "Phạm Tuyên",
+  "text": "Và họ không chỉ báo. Họ khuyên Dớt nuốt Mê-tít.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "c627acf89866": {
+  "voice": "Phạm Tuyên",
+  "text": "Dớt nói lời ngọt, lừa nàng, rồi nuốt vào bụng, khi nàng đang mang thai.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "65e20dc2e57f": {
+  "voice": "Phạm Tuyên",
+  "text": "Đoạn này mình không đùa. Ông vừa làm cái việc cha mình từng làm.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "d37d0562db03": {
+  "voice": "Phạm Tuyên",
+  "text": "Theo truyện, Dớt giữ Mê-tít trong bụng, để nàng còn bày cho ông điều hay dở.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "hay dở→hai giờ"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "dớt→rất"
+    ]
+   },
+   "3": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "607a952dba1f": {
+  "voice": "Phạm Tuyên",
+  "text": "Đứa con gái thì vẫn ra đời, từ đầu của Dớt. Tên cô là A-tê-na.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "a tê na→athena"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "a tê na→athena"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "a tê na→athena"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "a tê na→athena"
+    ]
+   },
+   "5": {
+    "wrong": 3,
+    "miss": [
+     "a tê na→athena"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "a tê na→athena"
+    ]
+   }
+  }
+ },
+ "543d352212ea": {
+  "voice": "Phạm Tuyên",
+  "text": "Sách đời sau kể có người lấy rìu bổ đầu vua các thần, và cô nhảy ra, giáp đã mặc đủ. Ngày đầu đi làm mà đồng phục có sẵn.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "kể→kẻ"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "eb9132f1e373": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn theo những đoạn mình đọc, đứa con trai được báo sẽ làm vua không hề ra đời, và không ai lật được Dớt nữa.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "8a956c01f3e3": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy vì sao Dớt phải lật ghế cha? Vì Cờ-rô-nớt sợ nên nuốt con, Rê-a giấu được đứa út, và đứa út quay về cứu anh chị.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "dớt→rất",
+     "rê a→gia"
+    ]
+   },
+   "2": {
+    "wrong": 5,
+    "miss": [
+     "cờ rô nớt→cơ ru nất",
+     "rê a→rea"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "rê a→rea"
+    ]
+   },
+   "4": {
+    "wrong": 1,
+    "miss": [
+     "dớt→rất"
+    ]
+   }
+  }
+ },
+ "d4d3366395a6": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn sao không ai lật được Dớt? Ông nghe lời báo y như cha, nhưng ra tay sớm hơn một bước: nuốt người mẹ trước khi đứa con trai được sinh ra.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "65d38fea0389": {
+  "voice": "Phạm Tuyên",
+  "text": "Theo mình, Dớt không thắng được nỗi sợ của cha. Ông chỉ làm cùng một việc, khéo hơn và sớm hơn.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "dớt→rất"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "dớt→rất"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "dớt→rất"
+    ]
+   }
+  }
+ },
+ "b10a3ebc3d0a": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn bạn, nếu ngồi ghế đó và nghe lời báo đó, bạn làm gì để khỏi thành bản sao của cha mình?",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

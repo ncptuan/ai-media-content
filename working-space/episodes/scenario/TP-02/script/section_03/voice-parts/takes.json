@@ -1,0 +1,286 @@
+{
+ "1c32c2d8096f": {
+  "voice": "Phạm Tuyên",
+  "text": "Rê-a, vợ của vị vua đã nuốt năm đứa con vì sợ bị lật, sắp sinh đứa thứ sáu, là Dớt.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "49a3e3491a3f": {
+  "voice": "Phạm Tuyên",
+  "text": "Giấu một đứa bé khỏi vua của các thần thì giấu kiểu gì?",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "b792eac986cd": {
+  "voice": "Phạm Tuyên",
+  "text": "Rê-a đi cầu cha mẹ mình, cũng chính là Đất và Trời. Bà xin cách giấu con, và xin cho chồng phải trả giá vì những gì đã làm với ông Trời và với mấy đứa con.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "rê a→rea"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "rê→về"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "rê a→ria"
+    ]
+   }
+  }
+ },
+ "8ae277c184ed": {
+  "voice": "Phạm Tuyên",
+  "text": "Hồi bị lật, ông Trời từng dọa sẽ có báo thù. Mình nghĩ lời đó bắt đầu tới hạn.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "ông→công"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "d0797b8e1adb": {
+  "voice": "Phạm Tuyên",
+  "text": "Rê-a được đưa sang đảo Cờ-rét. Đứa bé ra đời, Đất đón lấy, giấu vào một hang sâu trên núi rậm rừng.",
+  "takes": {
+   "1": {
+    "wrong": 4,
+    "miss": [
+     "rê a→rhea",
+     "rét→z",
+     "đón→đóng"
+    ]
+   },
+   "2": {
+    "wrong": 4,
+    "miss": [
+     "rê a→rea",
+     "rét đứa→z đưa"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "cờ→cửa",
+     "đứa→đưa"
+    ]
+   },
+   "4": {
+    "wrong": 1,
+    "miss": [
+     "rét→z"
+    ]
+   }
+  }
+ },
+ "f1c14c3c822d": {
+  "voice": "Phạm Tuyên",
+  "text": "Theo một cuốn sách đời sau, cậu bé được các nữ thần nuôi bằng sữa.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "1f57d663ef7e": {
+  "voice": "Phạm Tuyên",
+  "text": "Cũng sách đó kể có lính canh, cứ gõ giáo vào khiên ầm ầm để ông bố khỏi nghe tiếng trẻ con. Giữ bí mật bằng cách làm ồn hết cỡ.",
+  "takes": {
+   "1": {
+    "wrong": 4,
+    "miss": [
+     "có→của",
+     "ầm ầm→ẩm ẩm",
+     "ồn→ổn"
+    ]
+   },
+   "2": {
+    "wrong": 4,
+    "miss": [
+     "cũng→hũng",
+     "ầm ầm→âm âm",
+     "ồn→ổn"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "ầm ầm→ấm ấm"
+    ]
+   },
+   "4": {
+    "wrong": 2,
+    "miss": [
+     "ầm ầm→ẩm ẩm"
+    ]
+   },
+   "5": {
+    "wrong": 4,
+    "miss": [
+     "cũng→khủng",
+     "ầm ầm→ẩm ẩm",
+     "ồn→ổn"
+    ]
+   },
+   "6": {
+    "wrong": 4,
+    "miss": [
+     "cũng→cụm",
+     "ầm ầm→ẩm ẩm",
+     "ồn→ổn"
+    ]
+   }
+  }
+ },
+ "366240937c5d": {
+  "voice": "Phạm Tuyên",
+  "text": "Nhưng giấu con mới xong một nửa. Cờ-rô-nớt, ông chồng, đang chờ đứa thứ sáu, nên phải đưa cho ông ta một cái gì đó.",
+  "takes": {
+   "1": {
+    "wrong": 4,
+    "miss": [
+     "nửa cờ rô nớt→ngựa cronus"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "đứa→đửa"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "cờ rô nớt→cronut"
+    ]
+   }
+  }
+ },
+ "ed77c25aad49": {
+  "voice": "Phạm Tuyên",
+  "text": "Thứ được chọn là một hòn đá lớn, quấn tã đàng hoàng. Theo sách đời sau thì chính Rê-a đưa.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "tã→tả",
+     "rê a→ga"
+    ]
+   },
+   "2": {
+    "wrong": 4,
+    "miss": [
+     "quấn tã đàng→cuốn tả đẳng",
+     "rê→dây"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "quấn tã→quân tả",
+     "rê→d"
+    ]
+   },
+   "4": {
+    "wrong": 4,
+    "miss": [
+     "quấn tã→cuốn tả",
+     "rê a→za"
+    ]
+   },
+   "5": {
+    "wrong": 3,
+    "miss": [
+     "tã→tả",
+     "rê a→ga"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "tã→tả",
+     "rê a→ga"
+    ]
+   }
+  }
+ },
+ "e6b7c1aa6553": {
+  "voice": "Phạm Tuyên",
+  "text": "Vua của các thần cầm lấy, nhét luôn vào bụng, không hay biết con mình vẫn còn. Cái này mình không bịa.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "05eb78434a02": {
+  "voice": "Phạm Tuyên",
+  "text": "Sợ mất ghế tới vậy, mà khâu kiểm hàng thì bỏ qua.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "f221c5e8e082": {
+  "voice": "Phạm Tuyên",
+  "text": "Còn đứa bé thật thì nằm yên trong hang.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "82c44b7a2958": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy là trong bụng Cờ-rô-nớt có năm đứa con và một cục đá. Còn ngoài đảo, có một đứa đang lớn.",
+  "takes": {
+   "1": {
+    "wrong": 2,
+    "miss": [
+     "rô nớt→ronald"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "rô nớt→ronald"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "rô nớt→ronald"
+    ]
+   },
+   "4": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

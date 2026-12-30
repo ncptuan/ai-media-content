@@ -1,0 +1,256 @@
+{
+ "source": "part_01.mp3",
+ "total": 88.029,
+ "sentences": [
+  {
+   "file": "voice-parts/s_001.mp3",
+   "start": 0.0,
+   "dur": 5.36,
+   "speech": [
+    0.0,
+    5.36
+   ],
+   "text": "Dớt, người vừa cứu anh chị khỏi bụng cha, giờ phải đánh với cả phe của cha, là các Ti-tan."
+  },
+  {
+   "file": "voice-parts/s_002.mp3",
+   "start": 5.36,
+   "dur": 5.63,
+   "speech": [
+    5.36,
+    10.7
+   ],
+   "text": "Dớt gọi các thần tới và hứa: ai theo ông đánh Ti-tan thì giữ nguyên chức cũ."
+  },
+  {
+   "file": "voice-parts/s_003.mp3",
+   "start": 10.99,
+   "dur": 3.84,
+   "speech": [
+    11.14,
+    14.24
+   ],
+   "text": "Ai dưới thời Cờ-rô-nớt chưa có chức có quyền thì được phong."
+  },
+  {
+   "file": "voice-parts/s_004.mp3",
+   "start": 14.83,
+   "dur": 3.4,
+   "speech": [
+    14.98,
+    17.46
+   ],
+   "text": "Nghe như tin tuyển dụng có cam kết thăng chức."
+  },
+  {
+   "file": "voice-parts/s_005.mp3",
+   "start": 18.23,
+   "dur": 5.8,
+   "speech": [
+    18.38,
+    23.4
+   ],
+   "text": "Người đến đầu tiên là Xtích, một nữ thần sông, nghe lời cha mà dắt theo cả các con."
+  },
+  {
+   "file": "voice-parts/s_006.mp3",
+   "start": 24.03,
+   "dur": 4.32,
+   "speech": [
+    24.18,
+    27.96
+   ],
+   "text": "Phần thưởng: từ đó các thần muốn thề thì phải thề bằng nước sông của cô."
+  },
+  {
+   "file": "voice-parts/s_007.mp3",
+   "start": 28.35,
+   "dur": 2.64,
+   "speech": [
+    28.5,
+    30.06
+   ],
+   "text": "Đi sớm đúng là có lợi."
+  },
+  {
+   "file": "voice-parts/s_008.mp3",
+   "start": 30.99,
+   "dur": 4.56,
+   "speech": [
+    31.14,
+    35.08
+   ],
+   "text": "Phe Ti-tan đóng trên một ngọn núi cao, phe Dớt đóng trên núi Ô-lim-pớt."
+  },
+  {
+   "file": "voice-parts/s_009.mp3",
+   "start": 35.55,
+   "dur": 0.93,
+   "speech": [
+    35.7,
+    36.48
+   ],
+   "text": "Rồi đánh."
+  },
+  {
+   "file": "voice-parts/s_010.mp3",
+   "start": 36.48,
+   "dur": 2.31,
+   "speech": [
+    36.48,
+    38.32
+   ],
+   "text": "Mười năm tròn, không bên nào thắng."
+  },
+  {
+   "file": "voice-parts/s_011.mp3",
+   "start": 38.79,
+   "dur": 5.76,
+   "speech": [
+    38.94,
+    43.76
+   ],
+   "text": "Ai vào lớp một hôm khai chiến thì giờ đã học cấp ba, mà tỉ số vẫn hoà."
+  },
+  {
+   "file": "voice-parts/s_012.mp3",
+   "start": 44.55,
+   "dur": 2.4,
+   "speech": [
+    44.7,
+    46.38
+   ],
+   "text": "Vậy phe Dớt còn thiếu gì?"
+  },
+  {
+   "file": "voice-parts/s_013.mp3",
+   "start": 46.95,
+   "dur": 5.0,
+   "speech": [
+    47.1,
+    51.68
+   ],
+   "text": "Bà nội Đất chỉ ra: ba ông trăm tay, cũng là chú của Dớt, đang bị giam dưới đất."
+  },
+  {
+   "file": "voice-parts/s_014.mp3",
+   "start": 51.95,
+   "dur": 1.86,
+   "speech": [
+    52.1,
+    53.12
+   ],
+   "text": "Có họ thì mới thắng."
+  },
+  {
+   "file": "voice-parts/s_015.mp3",
+   "start": 53.81,
+   "dur": 1.52,
+   "speech": [
+    53.96,
+    55.18
+   ],
+   "text": "Đoạn này mình không đùa."
+  },
+  {
+   "file": "voice-parts/s_016.mp3",
+   "start": 55.33,
+   "dur": 6.56,
+   "speech": [
+    55.48,
+    61.48
+   ],
+   "text": "Người giam họ là ông Trời, cha ruột của họ, vì ghen với sức vóc, vẻ đẹp và thân hình to lớn của con."
+  },
+  {
+   "file": "voice-parts/s_017.mp3",
+   "start": 61.89,
+   "dur": 3.88,
+   "speech": [
+    62.04,
+    64.76
+   ],
+   "text": "Họ ở dưới đó đã rất lâu, lòng nặng trĩu."
+  },
+  {
+   "file": "voice-parts/s_018.mp3",
+   "start": 65.77,
+   "dur": 2.7,
+   "speech": [
+    65.92,
+    67.98
+   ],
+   "text": "Dớt cùng anh chị đưa cả ba lên."
+  },
+  {
+   "file": "voice-parts/s_019.mp3",
+   "start": 68.47,
+   "dur": 1.94,
+   "speech": [
+    68.62,
+    70.0
+   ],
+   "text": "Giờ tới đoạn nhờ vả."
+  },
+  {
+   "file": "voice-parts/s_020.mp3",
+   "start": 70.41,
+   "dur": 5.7,
+   "speech": [
+    70.56,
+    75.64
+   ],
+   "text": "Dớt đãi các chú rượu tiên với đồ ăn của thần, rồi mới nhắc: nhớ ơn tụi này thả ra nha."
+  },
+  {
+   "file": "voice-parts/s_021.mp3",
+   "start": 76.11,
+   "dur": 2.32,
+   "speech": [
+    76.26,
+    78.14
+   ],
+   "text": "Mời ăn trước, nhờ sau."
+  },
+  {
+   "file": "voice-parts/s_022.mp3",
+   "start": 78.43,
+   "dur": 2.2,
+   "speech": [
+    78.58,
+    79.78
+   ],
+   "text": "Công thức này xài tới giờ."
+  },
+  {
+   "file": "voice-parts/s_023.mp3",
+   "start": 80.63,
+   "dur": 2.32,
+   "speech": [
+    80.78,
+    82.7
+   ],
+   "text": "Một trong ba ông đứng ra nhận lời."
+  },
+  {
+   "file": "voice-parts/s_024.mp3",
+   "start": 82.95,
+   "dur": 1.84,
+   "speech": [
+    83.1,
+    84.34
+   ],
+   "text": "Ba ông trăm tay ra trận."
+  },
+  {
+   "file": "voice-parts/s_025.mp3",
+   "start": 84.79,
+   "dur": 3.239,
+   "speech": [
+    84.94,
+    87.88
+   ],
+   "text": "Hoà mãi, giờ phe Dớt có thêm ba trăm cánh tay."
+  }
+ ]
+}

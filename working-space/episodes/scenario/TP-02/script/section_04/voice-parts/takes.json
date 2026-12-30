@@ -1,0 +1,317 @@
+{
+ "74bdb005d2b7": {
+  "voice": "Phạm Tuyên",
+  "text": "Dớt, đứa con út được giấu khỏi ông bố chuyên nuốt con, nay đã lớn. Lớn nhanh lắm, tuổi thơ trôi cái vèo.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "nay→này"
+    ]
+   },
+   "2": {
+    "wrong": 2,
+    "miss": [
+     "dớt→giật",
+     "nay→này"
+    ]
+   },
+   "3": {
+    "wrong": 2,
+    "miss": [
+     "dớt→giờ",
+     "vèo→vẻo"
+    ]
+   }
+  }
+ },
+ "f09e2b8a757e": {
+  "voice": "Phạm Tuyên",
+  "text": "Anh chị của cậu thì vẫn ở trong bụng cha. Người đã nằm trong đó thì lấy ra kiểu gì?",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "d9362ddc007d": {
+  "voice": "Phạm Tuyên",
+  "text": "Nhà thơ Hê-si-ốt kể ông bố Cờ-rô-nớt bị Đất gài bẫy bằng lời. Thế là ông thua cậu út, cả mưu lẫn sức, phải nôn lũ con ra.",
+  "takes": {
+   "1": {
+    "wrong": 4,
+    "miss": [
+     "hê si ốt→hesiod",
+     "cả→cảm"
+    ]
+   },
+   "2": {
+    "wrong": 5,
+    "miss": [
+     "hê si ốt→hesiod",
+     "bố cờ→bổ cử"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "4": {
+    "wrong": 5,
+    "miss": [
+     "hê si ốt→hesiod",
+     "rô nớt→ronald"
+    ]
+   },
+   "5": {
+    "wrong": 6,
+    "miss": [
+     "hê si ốt→hesiod",
+     "rô nớt→ronert",
+     "cả→cảm"
+    ]
+   },
+   "6": {
+    "wrong": 6,
+    "miss": [
+     "hê si ốt→hesiod",
+     "rô nớt→ronald",
+     "gài→gải"
+    ]
+   }
+  }
+ },
+ "1580d90577b3": {
+  "voice": "Phạm Tuyên",
+  "text": "Cuốn sách đời sau thì kể Dớt nhờ một người tên Mê-tít cho ông bố uống một thứ thuốc. Nhớ tên Mê-tít giúp mình, cuối chuyện sẽ cần.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "8e485098a98e": {
+  "voice": "Phạm Tuyên",
+  "text": "Theo Hê-si-ốt, thứ nuốt sau cùng thì ra đầu tiên. Tức là cục đá được về trước.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "3": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "4": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   },
+   "5": {
+    "wrong": 4,
+    "miss": [
+     "hê si ốt thứ→hesiod thử"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "hê si ốt→hesiod"
+    ]
+   }
+  }
+ },
+ "41a2b5381ddf": {
+  "voice": "Phạm Tuyên",
+  "text": "Rồi tới các anh chị. Ha-đét được ra. Pô-xây-đông cũng được ra.",
+  "takes": {
+   "1": {
+    "wrong": 5,
+    "miss": [
+     "ha đét→hades",
+     "pô xây đông→poseidon"
+    ]
+   },
+   "2": {
+    "wrong": 5,
+    "miss": [
+     "ha đét→hades",
+     "pô xây đông→poseidon"
+    ]
+   },
+   "3": {
+    "wrong": 4,
+    "miss": [
+     "ha đét→hà nét",
+     "pô xây→tô xê"
+    ]
+   },
+   "4": {
+    "wrong": 5,
+    "miss": [
+     "ha đét→haned",
+     "pô xây đông→poseidon"
+    ]
+   },
+   "5": {
+    "wrong": 3,
+    "miss": [
+     "ha đét→hades",
+     "pô→vũ"
+    ]
+   },
+   "6": {
+    "wrong": 5,
+    "miss": [
+     "ha đét→hades",
+     "pô xây đông→poseidon"
+    ]
+   }
+  }
+ },
+ "ea449f6313b6": {
+  "voice": "Phạm Tuyên",
+  "text": "Cục đá cũng không bị vứt đi. Dớt đem nó dựng dưới chân núi Pác-na-xớt, làm vật lạ cho người đời xem. Cái này mình không bịa.",
+  "takes": {
+   "1": {
+    "wrong": 5,
+    "miss": [
+     "pác na xớt→pagnasut",
+     "bịa→bị ạ"
+    ]
+   },
+   "2": {
+    "wrong": 3,
+    "miss": [
+     "pác na xớt→pagnasod"
+    ]
+   },
+   "3": {
+    "wrong": 6,
+    "miss": [
+     "pác na xớt→pagnasut",
+     "cái→thế",
+     "bịa→bị ạ"
+    ]
+   },
+   "4": {
+    "wrong": 7,
+    "miss": [
+     "cục→hộp",
+     "pác na xớt→pagnasut",
+     "lạ→lại",
+     "bịa→bị ạ"
+    ]
+   },
+   "5": {
+    "wrong": 4,
+    "miss": [
+     "dớt→rất",
+     "pác na xớt→pagnasus"
+    ]
+   },
+   "6": {
+    "wrong": 3,
+    "miss": [
+     "pác na xớt→pagnaset"
+    ]
+   }
+  }
+ },
+ "89a8ac21c361": {
+  "voice": "Phạm Tuyên",
+  "text": "Từ một bữa ăn nhầm thành điểm tham quan.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "517d8866af82": {
+  "voice": "Phạm Tuyên",
+  "text": "Vậy cứu anh chị ra là xong chưa? Chưa, vì Cờ-rô-nớt vẫn còn ghế.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "e0b0d758d006": {
+  "voice": "Phạm Tuyên",
+  "text": "Dớt thả tiếp mấy người chú đang bị giam. Mình hiểu đó là ba ông một mắt, bị ông Trời nhốt từ đời trước.",
+  "takes": {
+   "1": {
+    "wrong": 1,
+    "miss": [
+     "dớt→rất"
+    ]
+   },
+   "2": {
+    "wrong": 1,
+    "miss": [
+     "dớt→rất"
+    ]
+   },
+   "3": {
+    "wrong": 1,
+    "miss": [
+     "dớt→rất"
+    ]
+   }
+  }
+ },
+ "a4db30c0bfd7": {
+  "voice": "Phạm Tuyên",
+  "text": "Các chú trả ơn bằng tiếng sấm, lưỡi tầm sét và tia chớp, đồ trước giờ Đất cất giấu. Cứu người một lần, được tặng nguyên bộ.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "29a3681a24d8": {
+  "voice": "Phạm Tuyên",
+  "text": "Đây là thứ về sau Dớt dựa vào để cai trị cả người lẫn thần.",
+  "takes": {
+   "1": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ },
+ "a39cade3007d": {
+  "voice": "Phạm Tuyên",
+  "text": "Anh chị đã ra, sấm đã có. Nhưng Cờ-rô-nớt và các Ti-tan chưa chịu rời ghế.",
+  "takes": {
+   "1": {
+    "wrong": 3,
+    "miss": [
+     "rô→sô",
+     "ti tan→titan"
+    ]
+   },
+   "2": {
+    "wrong": 0,
+    "miss": []
+   }
+  }
+ }
+}

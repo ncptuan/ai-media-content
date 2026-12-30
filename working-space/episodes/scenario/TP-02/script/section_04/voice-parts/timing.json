@@ -1,0 +1,266 @@
+{
+ "source": "part_01.mp3",
+ "total": 82.282,
+ "sentences": [
+  {
+   "file": "voice-parts/s_001.mp3",
+   "start": 0.0,
+   "dur": 3.8,
+   "speech": [
+    0.0,
+    3.68
+   ],
+   "text": "Dớt, đứa con út được giấu khỏi ông bố chuyên nuốt con, nay đã lớn."
+  },
+  {
+   "file": "voice-parts/s_002.mp3",
+   "start": 3.8,
+   "dur": 2.47,
+   "speech": [
+    3.92,
+    5.92
+   ],
+   "text": "Lớn nhanh lắm, tuổi thơ trôi cái vèo."
+  },
+  {
+   "file": "voice-parts/s_003.mp3",
+   "start": 6.27,
+   "dur": 2.92,
+   "speech": [
+    6.42,
+    8.86
+   ],
+   "text": "Anh chị của cậu thì vẫn ở trong bụng cha."
+  },
+  {
+   "file": "voice-parts/s_004.mp3",
+   "start": 9.19,
+   "dur": 2.94,
+   "speech": [
+    9.34,
+    11.48
+   ],
+   "text": "Người đã nằm trong đó thì lấy ra kiểu gì?"
+  },
+  {
+   "file": "voice-parts/s_005.mp3",
+   "start": 12.13,
+   "dur": 4.18,
+   "speech": [
+    12.28,
+    16.02
+   ],
+   "text": "Nhà thơ Hê-si-ốt kể ông bố Cờ-rô-nớt bị Đất gài bẫy bằng lời."
+  },
+  {
+   "file": "voice-parts/s_006.mp3",
+   "start": 16.31,
+   "dur": 4.26,
+   "speech": [
+    16.46,
+    19.94
+   ],
+   "text": "Thế là ông thua cậu út, cả mưu lẫn sức, phải nôn lũ con ra."
+  },
+  {
+   "file": "voice-parts/s_007.mp3",
+   "start": 20.57,
+   "dur": 5.04,
+   "speech": [
+    20.72,
+    25.02
+   ],
+   "text": "Cuốn sách đời sau thì kể Dớt nhờ một người tên Mê-tít cho ông bố uống một thứ thuốc."
+  },
+  {
+   "file": "voice-parts/s_008.mp3",
+   "start": 25.61,
+   "dur": 3.14,
+   "speech": [
+    25.76,
+    28.2
+   ],
+   "text": "Nhớ tên Mê-tít giúp mình, cuối chuyện sẽ cần."
+  },
+  {
+   "file": "voice-parts/s_009.mp3",
+   "start": 28.75,
+   "dur": 3.78,
+   "speech": [
+    28.9,
+    32.32
+   ],
+   "text": "Theo Hê-si-ốt, thứ nuốt sau cùng thì ra đầu tiên."
+  },
+  {
+   "file": "voice-parts/s_010.mp3",
+   "start": 32.53,
+   "dur": 2.52,
+   "speech": [
+    32.68,
+    34.18
+   ],
+   "text": "Tức là cục đá được về trước."
+  },
+  {
+   "file": "voice-parts/s_011.mp3",
+   "start": 35.05,
+   "dur": 1.68,
+   "speech": [
+    35.2,
+    36.44
+   ],
+   "text": "Rồi tới các anh chị."
+  },
+  {
+   "file": "voice-parts/s_012.mp3",
+   "start": 36.73,
+   "dur": 1.2,
+   "speech": [
+    36.88,
+    37.7
+   ],
+   "text": "Ha-đét được ra."
+  },
+  {
+   "file": "voice-parts/s_013.mp3",
+   "start": 37.93,
+   "dur": 1.94,
+   "speech": [
+    38.08,
+    39.3
+   ],
+   "text": "Pô-xây-đông cũng được ra."
+  },
+  {
+   "file": "voice-parts/s_014.mp3",
+   "start": 39.87,
+   "dur": 2.4,
+   "speech": [
+    40.02,
+    41.82
+   ],
+   "text": "Cục đá cũng không bị vứt đi."
+  },
+  {
+   "file": "voice-parts/s_015.mp3",
+   "start": 42.27,
+   "dur": 4.4,
+   "speech": [
+    42.42,
+    46.36
+   ],
+   "text": "Dớt đem nó dựng dưới chân núi Pác-na-xớt, làm vật lạ cho người đời xem."
+  },
+  {
+   "file": "voice-parts/s_016.mp3",
+   "start": 46.67,
+   "dur": 1.96,
+   "speech": [
+    46.82,
+    48.04
+   ],
+   "text": "Cái này mình không bịa."
+  },
+  {
+   "file": "voice-parts/s_017.mp3",
+   "start": 48.63,
+   "dur": 3.24,
+   "speech": [
+    48.78,
+    51.04
+   ],
+   "text": "Từ một bữa ăn nhầm thành điểm tham quan."
+  },
+  {
+   "file": "voice-parts/s_018.mp3",
+   "start": 51.87,
+   "dur": 2.3,
+   "speech": [
+    52.02,
+    53.9
+   ],
+   "text": "Vậy cứu anh chị ra là xong chưa?"
+  },
+  {
+   "file": "voice-parts/s_019.mp3",
+   "start": 54.17,
+   "dur": 2.66,
+   "speech": [
+    54.32,
+    56.36
+   ],
+   "text": "Chưa, vì Cờ-rô-nớt vẫn còn ghế."
+  },
+  {
+   "file": "voice-parts/s_020.mp3",
+   "start": 56.83,
+   "dur": 2.58,
+   "speech": [
+    56.98,
+    59.22
+   ],
+   "text": "Dớt thả tiếp mấy người chú đang bị giam."
+  },
+  {
+   "file": "voice-parts/s_021.mp3",
+   "start": 59.41,
+   "dur": 4.18,
+   "speech": [
+    59.56,
+    63.24
+   ],
+   "text": "Mình hiểu đó là ba ông một mắt, bị ông Trời nhốt từ đời trước."
+  },
+  {
+   "file": "voice-parts/s_022.mp3",
+   "start": 63.59,
+   "dur": 5.96,
+   "speech": [
+    63.74,
+    69.16
+   ],
+   "text": "Các chú trả ơn bằng tiếng sấm, lưỡi tầm sét và tia chớp, đồ trước giờ Đất cất giấu."
+  },
+  {
+   "file": "voice-parts/s_023.mp3",
+   "start": 69.55,
+   "dur": 2.78,
+   "speech": [
+    69.7,
+    71.6
+   ],
+   "text": "Cứu người một lần, được tặng nguyên bộ."
+  },
+  {
+   "file": "voice-parts/s_024.mp3",
+   "start": 72.33,
+   "dur": 4.54,
+   "speech": [
+    72.48,
+    76.44
+   ],
+   "text": "Đây là thứ về sau Dớt dựa vào để cai trị cả người lẫn thần."
+  },
+  {
+   "file": "voice-parts/s_025.mp3",
+   "start": 76.87,
+   "dur": 2.3,
+   "speech": [
+    77.02,
+    78.92
+   ],
+   "text": "Anh chị đã ra, sấm đã có."
+  },
+  {
+   "file": "voice-parts/s_026.mp3",
+   "start": 79.17,
+   "dur": 3.112,
+   "speech": [
+    79.32,
+    82.08
+   ],
+   "text": "Nhưng Cờ-rô-nớt và các Ti-tan chưa chịu rời ghế."
+  }
+ ]
+}

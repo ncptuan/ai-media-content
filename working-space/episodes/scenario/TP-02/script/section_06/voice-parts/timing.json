@@ -1,0 +1,276 @@
+{
+ "source": "part_01.mp3",
+ "total": 108.857,
+ "sentences": [
+  {
+   "file": "voice-parts/s_001.mp3",
+   "start": 0.0,
+   "dur": 4.49,
+   "speech": [
+    0.0,
+    4.2
+   ],
+   "text": "Phe Dớt, đánh cha mười năm chưa xong, vừa có thêm ba người chú trăm tay."
+  },
+  {
+   "file": "voice-parts/s_002.mp3",
+   "start": 4.49,
+   "dur": 2.26,
+   "speech": [
+    4.64,
+    6.22
+   ],
+   "text": "Lần này Dớt không nương tay nữa."
+  },
+  {
+   "file": "voice-parts/s_003.mp3",
+   "start": 6.75,
+   "dur": 5.4,
+   "speech": [
+    6.9,
+    11.38
+   ],
+   "text": "Ông ném sét liên tiếp, đất cháy, biển sôi, mắt các Ti-tan bị chói loà."
+  },
+  {
+   "file": "voice-parts/s_004.mp3",
+   "start": 12.15,
+   "dur": 6.94,
+   "speech": [
+    12.3,
+    18.5
+   ],
+   "text": "Ba ông trăm tay thì ném đá, ba trăm tảng, tảng này nối tảng kia, chôn phe Ti-tan xuống rồi xiềng lại."
+  },
+  {
+   "file": "voice-parts/s_005.mp3",
+   "start": 19.09,
+   "dur": 5.14,
+   "speech": [
+    19.24,
+    23.4
+   ],
+   "text": "Cả bọn bị nhốt xuống Tác-ta-rớt, đáy sâu dưới âm phủ, trong đó có Cờ-rô-nớt."
+  },
+  {
+   "file": "voice-parts/s_006.mp3",
+   "start": 24.23,
+   "dur": 3.66,
+   "speech": [
+    24.38,
+    27.12
+   ],
+   "text": "Câu báo thù của ông Trời, mình nghĩ tới đây là trả xong."
+  },
+  {
+   "file": "voice-parts/s_007.mp3",
+   "start": 27.89,
+   "dur": 1.92,
+   "speech": [
+    28.04,
+    29.62
+   ],
+   "text": "Tác-ta-rớt sâu cỡ nào?"
+  },
+  {
+   "file": "voice-parts/s_008.mp3",
+   "start": 29.81,
+   "dur": 5.14,
+   "speech": [
+    29.96,
+    34.52
+   ],
+   "text": "Thả một cái đe đồng từ mặt đất xuống, rơi chín ngày chín đêm, ngày thứ mười mới tới."
+  },
+  {
+   "file": "voice-parts/s_009.mp3",
+   "start": 34.95,
+   "dur": 3.26,
+   "speech": [
+    35.1,
+    37.28
+   ],
+   "text": "Gửi đồ xuống đó còn lâu hơn gửi liên tỉnh."
+  },
+  {
+   "file": "voice-parts/s_010.mp3",
+   "start": 38.21,
+   "dur": 3.58,
+   "speech": [
+    38.36,
+    41.46
+   ],
+   "text": "Pô-xây-đông lắp cổng đồng, ba ông trăm tay làm cai ngục."
+  },
+  {
+   "file": "voice-parts/s_011.mp3",
+   "start": 41.79,
+   "dur": 2.82,
+   "speech": [
+    41.94,
+    43.96
+   ],
+   "text": "Người từng bị giam, nay đứng gác."
+  },
+  {
+   "file": "voice-parts/s_012.mp3",
+   "start": 44.61,
+   "dur": 3.6,
+   "speech": [
+    44.76,
+    47.76
+   ],
+   "text": "Một trong ba ông còn được Pô-xây-đông gả con gái cho."
+  },
+  {
+   "file": "voice-parts/s_013.mp3",
+   "start": 48.21,
+   "dur": 2.24,
+   "speech": [
+    48.36,
+    49.7
+   ],
+   "text": "Từ tù nhân thành con rể."
+  },
+  {
+   "file": "voice-parts/s_014.mp3",
+   "start": 50.45,
+   "dur": 2.04,
+   "speech": [
+    50.6,
+    52.32
+   ],
+   "text": "Vậy ghế đã là của Dớt chưa?"
+  },
+  {
+   "file": "voice-parts/s_015.mp3",
+   "start": 52.49,
+   "dur": 0.78,
+   "speech": [
+    52.64,
+    53.02
+   ],
+   "text": "Chưa."
+  },
+  {
+   "file": "voice-parts/s_016.mp3",
+   "start": 53.27,
+   "dur": 5.96,
+   "speech": [
+    53.42,
+    58.48
+   ],
+   "text": "Bà nội Đất, người từng chỉ cách cho Dớt thắng, giờ lại sinh thêm một đứa con, tên là Ti-phô-ớt."
+  },
+  {
+   "file": "voice-parts/s_017.mp3",
+   "start": 59.23,
+   "dur": 6.62,
+   "speech": [
+    59.38,
+    65.72
+   ],
+   "text": "Nó có trăm đầu rắn mọc từ vai, mắt phun lửa, kêu đủ thứ tiếng: tiếng bò, tiếng sư tử, tiếng rít."
+  },
+  {
+   "file": "voice-parts/s_018.mp3",
+   "start": 65.85,
+   "dur": 2.2,
+   "speech": [
+    65.98,
+    67.22
+   ],
+   "text": "Có cả tiếng chó con."
+  },
+  {
+   "file": "voice-parts/s_019.mp3",
+   "start": 68.05,
+   "dur": 4.58,
+   "speech": [
+    68.2,
+    72.2
+   ],
+   "text": "Dớt mà không phát hiện ra nó kịp thì nó đã làm vua cả người lẫn thần."
+  },
+  {
+   "file": "voice-parts/s_020.mp3",
+   "start": 72.63,
+   "dur": 8.1,
+   "speech": [
+    72.78,
+    80.36
+   ],
+   "text": "Cuốn sách đời sau còn kể Dớt bị nó cắt mất gân tay chân, phải có Héc-mét phụ một tay, lấy trộm gân về lắp lại."
+  },
+  {
+   "file": "voice-parts/s_021.mp3",
+   "start": 80.73,
+   "dur": 2.82,
+   "speech": [
+    80.88,
+    82.7
+   ],
+   "text": "Thần sấm mà cũng có ngày đi bảo hành."
+  },
+  {
+   "file": "voice-parts/s_022.mp3",
+   "start": 83.55,
+   "dur": 4.64,
+   "speech": [
+    83.7,
+    88.1
+   ],
+   "text": "Còn theo Hê-si-ốt, Dớt đánh bại Ti-phô-ớt rồi quẳng nó xuống Tác-ta-rớt."
+  },
+  {
+   "file": "voice-parts/s_023.mp3",
+   "start": 88.19,
+   "dur": 6.66,
+   "speech": [
+    88.28,
+    94.36
+   ],
+   "text": "Xong xuôi, theo lời Đất, các thần giục Dớt làm vua, và ông chia chức tước cho họ."
+  },
+  {
+   "file": "voice-parts/s_024.mp3",
+   "start": 94.85,
+   "dur": 6.1,
+   "speech": [
+    95.0,
+    100.48
+   ],
+   "text": "Sách đời sau thì kể ba anh em bốc thăm: Dớt được trời, Pô-xây-đông được biển, Ha-đét được âm phủ."
+  },
+  {
+   "file": "voice-parts/s_025.mp3",
+   "start": 100.95,
+   "dur": 3.14,
+   "speech": [
+    101.1,
+    103.14
+   ],
+   "text": "Chia ghế bằng bốc thăm, công bằng bất ngờ."
+  },
+  {
+   "file": "voice-parts/s_026.mp3",
+   "start": 104.09,
+   "dur": 1.66,
+   "speech": [
+    104.24,
+    105.34
+   ],
+   "text": "Dớt ngồi lên ghế."
+  },
+  {
+   "file": "voice-parts/s_027.mp3",
+   "start": 105.75,
+   "dur": 3.107,
+   "speech": [
+    105.9,
+    108.72
+   ],
+   "text": "Rồi ông lại nghe một lời báo y kiểu cha mình từng nghe."
+  }
+ ]
+}

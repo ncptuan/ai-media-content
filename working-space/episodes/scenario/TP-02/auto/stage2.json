@@ -1,0 +1,38 @@
+{
+ "id": "TP-02",
+ "voice": {
+  "01": {
+   "mark": "8dca448dffd6",
+   "doubt": "4 (hê si ốt→hesiod); 5 (thuở→thổ); 7 (ti tan→titan, gờm→gồm); 11 (làm→là)"
+  },
+  "02": {
+   "mark": "58ce40969142",
+   "doubt": "1 (nhốt→nốt); 3 (cờ→cửa); 4 (thù→thủ); 6 (hê si ốt→hesiod); 8 (rê→dây); 9 (rô nớt→ronald); 10 (rê a→rea); 11 (ha→hà, cả→cà, xây→xê); 12 (rê→dây); 14 (rê a→ria)"
+  },
+  "03": {
+   "mark": "67dafa9289e5",
+   "doubt": "3 (rê→về); 5 (rét→z); 7 (ầm ầm→ấm ấm); 8 (đứa→đửa); 9 (tã→tả, rê a→ga)"
+  },
+  "04": {
+   "mark": "d8944ab65f75",
+   "doubt": "1 (nay→này); 3 (hê si ốt→hesiod); 5 (hê si ốt→hesiod); 6 (ha đét→hades, pô→vũ); 7 (pác na xớt→pagnasod); 10 (dớt→rất)"
+  },
+  "05": {
+   "mark": "f26002c17cde",
+   "doubt": "2 (dớt→rất); 4 (xtích→ích tích); 6 (ti tan→titan, ô lim pớt→olympus); 8 (tỉ→tỷ); 12 (trĩu→chịu)"
+  },
+  "06": {
+   "mark": "e95e0e7235d3",
+   "doubt": "3 (ba→bà); 4 (tác→tắc, thù→thủ); 5 (chín→chím, chín→chìm); 6 (pô→cô, cổng→cộng, cai→cay); 7 (pô→cô, rể→rẻ); 8 (ti phô→tì phổ); 11 (héc→hét); 12 (ti phô→tì phộ, tác→tắc); 14 (pô xây đông→poseidon, ha đét→hades)"
+  },
+  "07": {
+   "mark": "9a1eac8962da",
+   "doubt": "8 (a tê na→athena); 11 (dớt→rất); 13 (dớt→rất)"
+  }
+ },
+ "times": {
+  "giọng": 2270,
+  "kiểm hình": 4
+ },
+ "broken": "kiểm hình: hình lệch khi khớp với giọng thật:\nsection_01: Trang lỗi:\n[pageerror] câu 3 không có cụm \"Cronus\"\nsection_02: Trang lỗi:\n[pageerror] câu 1 không có cụm \"Cronus\"\nsection_03: Trang lỗi:\n[pageerror] câu 1 không có cụm \"Rhea\"\nsection_04: Trang lỗi:\n[pageerror] câu 5 không có cụm \"Hesiod\"\nsection_05: Trang lỗi:\n[pageerror] câu 5 không có cụm \"Styx\"\nsection_06: Trang lỗi:\n[pageerror] câu 5 không có cụm \"Tartarus\"\nsection_07: Trang lỗi:\n[pageerror] câu 2 không có cụm \"Metis\""
+}
