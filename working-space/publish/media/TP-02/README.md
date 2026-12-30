@@ -20,7 +20,7 @@ Làm ngày 30/12/2026, trước khi dựng video (chạy tự động, chủ kê
 | Phần 4 | Nôn ra đầu tiên lại là cục đá nuốt sau cùng | Cứu các chú một lần, Zeus được tặng nguyên bộ sấm sét |
 | Phần 5 | Zeus đăng tin tuyển quân, người tới đầu được thưởng to | Hai phe mỗi bên một ngọn núi, đánh mười năm vẫn hoà |
 | Phần 6 | Thả cái đe xuống nhà tù này, chín ngày sau vẫn đang rơi | Thần sấm cũng có ngày bị cắt mất gân tay chân |
-| Phần 7 | Đứa con gái của Zeus ra đời từ đúng chỗ không ai ngờ | Cùng đôi ông bà ấy, lần này mang lời báo tới cho Zeus |
+| Phần 7 | Đứa con gái của Zeus ra đời từ đúng chỗ không ai ngờ | Đến lượt Zeus sợ con giành ngôi, giống hệt cha mình |
 
 ## Việc còn lại
 

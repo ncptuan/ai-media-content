@@ -160,11 +160,13 @@
    "turns": 42,
    "secs": 182,
    "loi": "24e8936b8b"
+  },
+  "pack-review": {
+   "turns": 49,
+   "secs": 133
   }
  },
- "failed": {
-  "pack-review": 1
- },
+ "failed": {},
  "gate": {
   "dat": true,
   "gay": 0,

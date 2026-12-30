@@ -8,8 +8,8 @@ const om = ve => P => ve((P.tt[1][0] + P.tp[1][0]) / 2, (P.tt[1][1] + P.tp[1][1]
 export const BIA = {
   ve(t) {
     nen_tia(XANH, '#3F98BD', 540, 1200);
-    dien({ kieu: TROI, x: 880, y: 1730, s: 1.3, quay: -1, t, khoa: K('buong', 'gian') });
-    dien({ kieu: CRONUS, x: 390, y: 2220, s: 2.05, t, khoa: K('gio_mot', 'quyet'), cam: P => V.liem(P.tp[1][0], P.tp[1][1], .3, 1.1) });
+    dien({ kieu: TROI, x: 910, y: 1730, s: 1.3, quay: -1, t, khoa: K('buong', 'gian') });
+    dien({ kieu: CRONUS, x: 365, y: 2220, s: 2.05, t, khoa: K('gio_mot', 'quyet'), cam: P => V.liem(P.tp[1][0], P.tp[1][1], .3, 1.1) });
   },
   chu(t) {
     chu_to('CẢ NHÀ SỢ', 540, 505, 210, { nghieng: -.03 });

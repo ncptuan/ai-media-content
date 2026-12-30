@@ -9,7 +9,7 @@ export const BIA = {
   ve(t) {
     nen_tia(DO_TUOI, '#EA7050', 540, 1200);
     V.ghe(540, 2150, 2.1);
-    dien({ kieu: CRONUS_VUA, x: 540, y: 2330, s: 2.25, t, khoa: K('giat_minh', 'so') });
+    dien({ kieu: CRONUS_VUA, x: 540, y: 2278, s: 2.1, t, khoa: K('giat_minh', 'so') });
   },
   chu(t) {
     chu_to('MỚI LÊN GHẾ', 540, 505, 210, { nghieng: -.03 });
