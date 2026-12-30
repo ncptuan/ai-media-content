@@ -136,3 +136,10 @@
 - **Các phương án:** (a) bỏ vương miện ở Tartarus; (b) giữ để dễ nhận. Về đảo: (c) thêm bãi đất trong `V.bien_cret`; (d) dời người lên chân núi trong từng `canh.js`.
 - **Đã chọn:** (a) và (c).
 - **Lý do:** truyện đổi thì dáng đổi theo (R4.1), còn bờm và râu đen vẫn đủ nhận ra; (c) sửa một chỗ cho cả phần 3 và 4.
+
+## 30/12/2026 – Gói đăng: tiêu đề video dài và phần 7
+
+- **Vấn đề:** chọn mồi cho tiêu đề video dài; tiêu đề phần 7 dùng cái rìu, chỉ có ở sách đời sau.
+- **Các phương án:** cho video dài: (a) cục đá bị nuốt nhầm; (b) hỏi thẳng vì sao Zeus lật ghế cha; (c) Zeus nuốt Metis. Cho phần 7: (d) nêu cái rìu; (e) chỉ nói Athena ra từ đầu.
+- **Đã chọn:** (a) và (d).
+- **Lý do:** (a) người chưa biết truyện vẫn hiểu; (b) giữ làm câu dự phòng; (c) lộ đáp án câu hỏi lớn (R13.5). Lời kể phần 7 đã nói rõ "sách đời sau kể", và tiêu đề không gán chi tiết đó cho Hesiod.

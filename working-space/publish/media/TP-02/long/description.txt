@@ -1,0 +1,23 @@
+Vua của các thần được đưa cho một bọc tã, tưởng là con trai mới sinh, liền nuốt vào bụng, mà trong tã là một cục đá. Vì sao Zeus phải lật ghế cha mình, và sao tới lượt Zeus ngồi thì không ai lật được nữa?
+
+Chuyện ba đời tranh ghế trong thần thoại Hy Lạp, kể lại như đang buôn chuyện. Phần đùa là của người kể, không phải của Hesiod.
+
+[MỐC CHƯƠNG]
+
+Truyện gốc: Thần phả (Theogony), Hesiod; chỗ kể theo sách đời sau lấy từ Thư viện (Library), sách mang tên truyền thống Apollodorus
+Bản đã đọc (bản tiếng Anh):
+- Hesiod, H. G. Evelyn-White dịch: https://www.theoi.com/Text/HesiodTheogony.html
+- Apollodorus quyển 1, J. G. Frazer dịch: https://www.theoi.com/Text/Apollodorus1.html
+
+Mua sách: [BẠN ĐIỀN LINK]
+Kênh có thể nhận hoa hồng khi bạn mua qua link này.
+
+Giọng đọc tạo bằng máy (VieNeu-TTS)
+
+Công cụ và font:
+- Mã vẽ và xuất video: Lemo-Opuscar (MIT) https://github.com/lemomo-ai/lemo-opuscar
+- Giọng đọc: VieNeu-TTS, bản v3 Turbo (Apache-2.0, theo tác giả ghi) https://github.com/pnnbao97/VieNeu-TTS
+- Font: Patrick Hand (SIL OFL 1.1) https://fonts.google.com/specimen/Patrick+Hand
+- Nhạc nền tự tổng hợp; tiếng động tự tổng hợp, một phần dùng mã của Lemo-Opuscar (MIT)
+
+#ThanThoaiHyLap #Zeus #Cronus #KeChuyen #DartMedia
