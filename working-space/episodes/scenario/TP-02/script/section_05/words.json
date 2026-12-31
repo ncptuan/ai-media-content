@@ -1,0 +1,1527 @@
+{
+ "s_001.mp3": {
+  "text": "Giớt, người vừa cứu anh chị khỏi bụng cha, giờ phải đánh với cả phe của cha, là các Ti-tan.",
+  "words": [
+   {
+    "w": "Giớt,",
+    "start": 0.0,
+    "end": 0.38
+   },
+   {
+    "w": "người",
+    "start": 0.64,
+    "end": 0.96
+   },
+   {
+    "w": "vừa",
+    "start": 0.96,
+    "end": 1.3
+   },
+   {
+    "w": "cứu",
+    "start": 1.3,
+    "end": 1.56
+   },
+   {
+    "w": "anh",
+    "start": 1.56,
+    "end": 1.7
+   },
+   {
+    "w": "chị",
+    "start": 1.7,
+    "end": 1.9
+   },
+   {
+    "w": "khỏi",
+    "start": 1.9,
+    "end": 2.18
+   },
+   {
+    "w": "bụng",
+    "start": 2.18,
+    "end": 2.4
+   },
+   {
+    "w": "cha,",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "w": "giờ",
+    "start": 2.92,
+    "end": 3.12
+   },
+   {
+    "w": "phải",
+    "start": 3.12,
+    "end": 3.32
+   },
+   {
+    "w": "đánh",
+    "start": 3.32,
+    "end": 3.54
+   },
+   {
+    "w": "với",
+    "start": 3.54,
+    "end": 3.7
+   },
+   {
+    "w": "cả",
+    "start": 3.7,
+    "end": 3.88
+   },
+   {
+    "w": "phe",
+    "start": 3.88,
+    "end": 4.1
+   },
+   {
+    "w": "của",
+    "start": 4.1,
+    "end": 4.3
+   },
+   {
+    "w": "cha,",
+    "start": 4.3,
+    "end": 4.58
+   },
+   {
+    "w": "là",
+    "start": 4.76,
+    "end": 5.0
+   },
+   {
+    "w": "các",
+    "start": 5.0,
+    "end": 5.2
+   },
+   {
+    "w": "Ti-tan.",
+    "start": 5.2,
+    "end": 5.36
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Giớt gọi các thần tới và hứa: ai theo ông đánh Ti-tan thì giữ nguyên chức cũ.",
+  "words": [
+   {
+    "w": "Giớt",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "gọi",
+    "start": 0.59,
+    "end": 0.81
+   },
+   {
+    "w": "các",
+    "start": 0.81,
+    "end": 1.01
+   },
+   {
+    "w": "thần",
+    "start": 1.01,
+    "end": 1.21
+   },
+   {
+    "w": "tới",
+    "start": 1.21,
+    "end": 1.53
+   },
+   {
+    "w": "và",
+    "start": 1.53,
+    "end": 1.81
+   },
+   {
+    "w": "hứa:",
+    "start": 1.81,
+    "end": 2.17
+   },
+   {
+    "w": "ai",
+    "start": 2.17,
+    "end": 2.49
+   },
+   {
+    "w": "theo",
+    "start": 2.49,
+    "end": 2.73
+   },
+   {
+    "w": "ông",
+    "start": 2.73,
+    "end": 2.89
+   },
+   {
+    "w": "đánh",
+    "start": 2.89,
+    "end": 3.09
+   },
+   {
+    "w": "Ti-tan",
+    "start": 3.09,
+    "end": 3.27
+   },
+   {
+    "w": "thì",
+    "start": 3.55,
+    "end": 3.75
+   },
+   {
+    "w": "giữ",
+    "start": 3.75,
+    "end": 3.95
+   },
+   {
+    "w": "nguyên",
+    "start": 3.95,
+    "end": 4.17
+   },
+   {
+    "w": "chức",
+    "start": 4.17,
+    "end": 4.35
+   },
+   {
+    "w": "cũ.",
+    "start": 4.35,
+    "end": 4.59
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Ai dưới thời Cờ-rô-nớt chưa có chức có quyền thì được phong.",
+  "words": [
+   {
+    "w": "Ai",
+    "start": 0.15,
+    "end": 0.47
+   },
+   {
+    "w": "dưới",
+    "start": 0.47,
+    "end": 0.75
+   },
+   {
+    "w": "thời",
+    "start": 0.75,
+    "end": 0.99
+   },
+   {
+    "w": "Cờ-rô-nớt",
+    "start": 0.99,
+    "end": 1.23
+   },
+   {
+    "w": "chưa",
+    "start": 1.69,
+    "end": 1.89
+   },
+   {
+    "w": "có",
+    "start": 1.89,
+    "end": 2.07
+   },
+   {
+    "w": "chức",
+    "start": 2.07,
+    "end": 2.23
+   },
+   {
+    "w": "có",
+    "start": 2.23,
+    "end": 2.41
+   },
+   {
+    "w": "quyền",
+    "start": 2.41,
+    "end": 2.71
+   },
+   {
+    "w": "thì",
+    "start": 2.71,
+    "end": 2.87
+   },
+   {
+    "w": "được",
+    "start": 2.87,
+    "end": 3.03
+   },
+   {
+    "w": "phong.",
+    "start": 3.03,
+    "end": 3.25
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Nghe như tin tuyển dụng có cam kết thăng chức.",
+  "words": [
+   {
+    "w": "Nghe",
+    "start": 0.15,
+    "end": 0.47
+   },
+   {
+    "w": "như",
+    "start": 0.47,
+    "end": 0.67
+   },
+   {
+    "w": "tin",
+    "start": 0.67,
+    "end": 0.89
+   },
+   {
+    "w": "tuyển",
+    "start": 0.89,
+    "end": 1.17
+   },
+   {
+    "w": "dụng",
+    "start": 1.17,
+    "end": 1.47
+   },
+   {
+    "w": "có",
+    "start": 1.47,
+    "end": 1.67
+   },
+   {
+    "w": "cam",
+    "start": 1.67,
+    "end": 1.93
+   },
+   {
+    "w": "kết",
+    "start": 1.93,
+    "end": 2.17
+   },
+   {
+    "w": "thăng",
+    "start": 2.17,
+    "end": 2.41
+   },
+   {
+    "w": "chức.",
+    "start": 2.41,
+    "end": 2.63
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Người đến đầu tiên là Xtích, một nữ thần sông, nghe lời cha mà dắt theo cả các con.",
+  "words": [
+   {
+    "w": "Người",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "đến",
+    "start": 0.59,
+    "end": 0.73
+   },
+   {
+    "w": "đầu",
+    "start": 0.73,
+    "end": 0.97
+   },
+   {
+    "w": "tiên",
+    "start": 0.97,
+    "end": 1.23
+   },
+   {
+    "w": "là",
+    "start": 1.23,
+    "end": 1.39
+   },
+   {
+    "w": "Xtích,",
+    "start": 1.39,
+    "end": 1.59
+   },
+   {
+    "w": "một",
+    "start": 2.15,
+    "end": 2.29
+   },
+   {
+    "w": "nữ",
+    "start": 2.29,
+    "end": 2.49
+   },
+   {
+    "w": "thần",
+    "start": 2.49,
+    "end": 2.69
+   },
+   {
+    "w": "sông,",
+    "start": 2.69,
+    "end": 3.01
+   },
+   {
+    "w": "nghe",
+    "start": 3.21,
+    "end": 3.53
+   },
+   {
+    "w": "lời",
+    "start": 3.53,
+    "end": 3.73
+   },
+   {
+    "w": "cha",
+    "start": 3.73,
+    "end": 3.95
+   },
+   {
+    "w": "mà",
+    "start": 3.95,
+    "end": 4.17
+   },
+   {
+    "w": "dắt",
+    "start": 4.17,
+    "end": 4.37
+   },
+   {
+    "w": "theo",
+    "start": 4.37,
+    "end": 4.53
+   },
+   {
+    "w": "cả",
+    "start": 4.53,
+    "end": 4.73
+   },
+   {
+    "w": "các",
+    "start": 4.73,
+    "end": 4.91
+   },
+   {
+    "w": "con.",
+    "start": 4.91,
+    "end": 5.17
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Phần thưởng: từ đó các thần muốn thề thì phải thề bằng nước sông của cô.",
+  "words": [
+   {
+    "w": "Phần",
+    "start": 0.15,
+    "end": 0.51
+   },
+   {
+    "w": "thưởng:",
+    "start": 0.51,
+    "end": 0.85
+   },
+   {
+    "w": "từ",
+    "start": 1.17,
+    "end": 1.25
+   },
+   {
+    "w": "đó",
+    "start": 1.25,
+    "end": 1.47
+   },
+   {
+    "w": "các",
+    "start": 1.47,
+    "end": 1.67
+   },
+   {
+    "w": "thần",
+    "start": 1.67,
+    "end": 1.87
+   },
+   {
+    "w": "muốn",
+    "start": 1.87,
+    "end": 2.09
+   },
+   {
+    "w": "thề",
+    "start": 2.09,
+    "end": 2.39
+   },
+   {
+    "w": "thì",
+    "start": 2.39,
+    "end": 2.55
+   },
+   {
+    "w": "phải",
+    "start": 2.55,
+    "end": 2.73
+   },
+   {
+    "w": "thề",
+    "start": 2.73,
+    "end": 2.95
+   },
+   {
+    "w": "bằng",
+    "start": 2.95,
+    "end": 3.15
+   },
+   {
+    "w": "nước",
+    "start": 3.15,
+    "end": 3.31
+   },
+   {
+    "w": "sông",
+    "start": 3.31,
+    "end": 3.53
+   },
+   {
+    "w": "của",
+    "start": 3.53,
+    "end": 3.69
+   },
+   {
+    "w": "cô.",
+    "start": 3.69,
+    "end": 3.93
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Đi sớm đúng là có lợi.",
+  "words": [
+   {
+    "w": "Đi",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "sớm",
+    "start": 0.63,
+    "end": 0.91
+   },
+   {
+    "w": "đúng",
+    "start": 0.91,
+    "end": 1.11
+   },
+   {
+    "w": "là",
+    "start": 1.11,
+    "end": 1.27
+   },
+   {
+    "w": "có",
+    "start": 1.27,
+    "end": 1.41
+   },
+   {
+    "w": "lợi.",
+    "start": 1.41,
+    "end": 1.71
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Phe Ti-tan đóng trên một ngọn núi cao, phe Giớt đóng trên núi Ô-lim-pớt.",
+  "words": [
+   {
+    "w": "Phe",
+    "start": 0.15,
+    "end": 0.43
+   },
+   {
+    "w": "Ti-tan",
+    "start": 0.43,
+    "end": 0.75
+   },
+   {
+    "w": "đóng",
+    "start": 0.75,
+    "end": 1.11
+   },
+   {
+    "w": "trên",
+    "start": 1.11,
+    "end": 1.25
+   },
+   {
+    "w": "một",
+    "start": 1.25,
+    "end": 1.39
+   },
+   {
+    "w": "ngọn",
+    "start": 1.39,
+    "end": 1.59
+   },
+   {
+    "w": "núi",
+    "start": 1.59,
+    "end": 1.85
+   },
+   {
+    "w": "cao,",
+    "start": 1.85,
+    "end": 2.17
+   },
+   {
+    "w": "phe",
+    "start": 2.45,
+    "end": 2.61
+   },
+   {
+    "w": "Giớt",
+    "start": 2.61,
+    "end": 2.85
+   },
+   {
+    "w": "đóng",
+    "start": 2.85,
+    "end": 3.09
+   },
+   {
+    "w": "trên",
+    "start": 3.09,
+    "end": 3.27
+   },
+   {
+    "w": "núi",
+    "start": 3.27,
+    "end": 3.53
+   },
+   {
+    "w": "Ô-lim-pớt.",
+    "start": 3.53,
+    "end": 4.09
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Rồi đánh.",
+  "words": [
+   {
+    "w": "Rồi",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "đánh.",
+    "start": 0.63,
+    "end": 0.93
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Mười năm tròn, không bên nào thắng.",
+  "words": [
+   {
+    "w": "Mười",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "w": "năm",
+    "start": 0.3,
+    "end": 0.52
+   },
+   {
+    "w": "tròn,",
+    "start": 0.52,
+    "end": 0.84
+   },
+   {
+    "w": "không",
+    "start": 1.08,
+    "end": 1.24
+   },
+   {
+    "w": "bên",
+    "start": 1.24,
+    "end": 1.4
+   },
+   {
+    "w": "nào",
+    "start": 1.4,
+    "end": 1.58
+   },
+   {
+    "w": "thắng.",
+    "start": 1.58,
+    "end": 1.84
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Ai vào lớp một hôm khai chiến thì giờ đã học cấp ba, mà tỉ số vẫn hoà.",
+  "words": [
+   {
+    "w": "Ai",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "vào",
+    "start": 0.63,
+    "end": 0.79
+   },
+   {
+    "w": "lớp",
+    "start": 0.79,
+    "end": 1.03
+   },
+   {
+    "w": "một",
+    "start": 1.03,
+    "end": 1.19
+   },
+   {
+    "w": "hôm",
+    "start": 1.19,
+    "end": 1.41
+   },
+   {
+    "w": "khai",
+    "start": 1.41,
+    "end": 1.67
+   },
+   {
+    "w": "chiến",
+    "start": 1.67,
+    "end": 1.99
+   },
+   {
+    "w": "thì",
+    "start": 1.99,
+    "end": 2.19
+   },
+   {
+    "w": "giờ",
+    "start": 2.19,
+    "end": 2.41
+   },
+   {
+    "w": "đã",
+    "start": 2.41,
+    "end": 2.55
+   },
+   {
+    "w": "học",
+    "start": 2.55,
+    "end": 2.75
+   },
+   {
+    "w": "cấp",
+    "start": 2.75,
+    "end": 2.95
+   },
+   {
+    "w": "ba,",
+    "start": 2.95,
+    "end": 3.21
+   },
+   {
+    "w": "mà",
+    "start": 3.51,
+    "end": 3.91
+   },
+   {
+    "w": "tỉ",
+    "start": 3.91,
+    "end": 4.15
+   },
+   {
+    "w": "số",
+    "start": 4.15,
+    "end": 4.39
+   },
+   {
+    "w": "vẫn",
+    "start": 4.39,
+    "end": 4.59
+   },
+   {
+    "w": "hoà.",
+    "start": 4.59,
+    "end": 4.97
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Vậy phe Giớt còn thiếu gì?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "phe",
+    "start": 0.63,
+    "end": 0.91
+   },
+   {
+    "w": "Giớt",
+    "start": 0.91,
+    "end": 1.15
+   },
+   {
+    "w": "còn",
+    "start": 1.15,
+    "end": 1.35
+   },
+   {
+    "w": "thiếu",
+    "start": 1.35,
+    "end": 1.61
+   },
+   {
+    "w": "gì?",
+    "start": 1.61,
+    "end": 1.83
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Bà nội Đất chỉ ra: ba ông trăm tay, cũng là chú của Giớt, đang bị giam dưới đất.",
+  "words": [
+   {
+    "w": "Bà",
+    "start": 0.15,
+    "end": 0.55
+   },
+   {
+    "w": "nội",
+    "start": 0.55,
+    "end": 0.77
+   },
+   {
+    "w": "Đất",
+    "start": 0.77,
+    "end": 0.95
+   },
+   {
+    "w": "chỉ",
+    "start": 0.95,
+    "end": 1.15
+   },
+   {
+    "w": "ra:",
+    "start": 1.15,
+    "end": 1.43
+   },
+   {
+    "w": "ba",
+    "start": 1.65,
+    "end": 1.75
+   },
+   {
+    "w": "ông",
+    "start": 1.75,
+    "end": 1.89
+   },
+   {
+    "w": "trăm",
+    "start": 1.89,
+    "end": 2.11
+   },
+   {
+    "w": "tay,",
+    "start": 2.11,
+    "end": 2.35
+   },
+   {
+    "w": "cũng",
+    "start": 2.59,
+    "end": 2.75
+   },
+   {
+    "w": "là",
+    "start": 2.75,
+    "end": 2.93
+   },
+   {
+    "w": "chú",
+    "start": 2.93,
+    "end": 3.17
+   },
+   {
+    "w": "của",
+    "start": 3.17,
+    "end": 3.37
+   },
+   {
+    "w": "Giớt,",
+    "start": 3.37,
+    "end": 3.65
+   },
+   {
+    "w": "đang",
+    "start": 3.83,
+    "end": 3.99
+   },
+   {
+    "w": "bị",
+    "start": 3.99,
+    "end": 4.21
+   },
+   {
+    "w": "giam",
+    "start": 4.21,
+    "end": 4.39
+   },
+   {
+    "w": "dưới",
+    "start": 4.39,
+    "end": 4.55
+   },
+   {
+    "w": "đất.",
+    "start": 4.55,
+    "end": 4.73
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Có họ thì mới thắng.",
+  "words": [
+   {
+    "w": "Có",
+    "start": 0.15,
+    "end": 0.35
+   },
+   {
+    "w": "họ",
+    "start": 0.35,
+    "end": 0.57
+   },
+   {
+    "w": "thì",
+    "start": 0.57,
+    "end": 0.75
+   },
+   {
+    "w": "mới",
+    "start": 0.75,
+    "end": 0.91
+   },
+   {
+    "w": "thắng.",
+    "start": 0.91,
+    "end": 1.17
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Đoạn này mình không đùa.",
+  "words": [
+   {
+    "w": "Đoạn",
+    "start": 0.15,
+    "end": 0.45
+   },
+   {
+    "w": "này",
+    "start": 0.45,
+    "end": 0.65
+   },
+   {
+    "w": "mình",
+    "start": 0.65,
+    "end": 0.83
+   },
+   {
+    "w": "không",
+    "start": 0.83,
+    "end": 1.05
+   },
+   {
+    "w": "đùa.",
+    "start": 1.05,
+    "end": 1.37
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Người giam họ là ông Trời, cha ruột của họ, vì ghen với sức vóc, vẻ đẹp và thân hình to lớn của con.",
+  "words": [
+   {
+    "w": "Người",
+    "start": 0.15,
+    "end": 0.49
+   },
+   {
+    "w": "giam",
+    "start": 0.49,
+    "end": 0.73
+   },
+   {
+    "w": "họ",
+    "start": 0.73,
+    "end": 0.93
+   },
+   {
+    "w": "là",
+    "start": 0.93,
+    "end": 1.11
+   },
+   {
+    "w": "ông",
+    "start": 1.11,
+    "end": 1.27
+   },
+   {
+    "w": "Trời,",
+    "start": 1.27,
+    "end": 1.59
+   },
+   {
+    "w": "cha",
+    "start": 1.59,
+    "end": 2.07
+   },
+   {
+    "w": "ruột",
+    "start": 2.07,
+    "end": 2.33
+   },
+   {
+    "w": "của",
+    "start": 2.33,
+    "end": 2.49
+   },
+   {
+    "w": "họ,",
+    "start": 2.49,
+    "end": 2.71
+   },
+   {
+    "w": "vì",
+    "start": 2.95,
+    "end": 3.27
+   },
+   {
+    "w": "ghen",
+    "start": 3.27,
+    "end": 3.49
+   },
+   {
+    "w": "với",
+    "start": 3.49,
+    "end": 3.67
+   },
+   {
+    "w": "sức",
+    "start": 3.67,
+    "end": 3.89
+   },
+   {
+    "w": "vóc,",
+    "start": 3.89,
+    "end": 4.11
+   },
+   {
+    "w": "vẻ",
+    "start": 4.39,
+    "end": 4.51
+   },
+   {
+    "w": "đẹp",
+    "start": 4.51,
+    "end": 4.75
+   },
+   {
+    "w": "và",
+    "start": 4.75,
+    "end": 4.87
+   },
+   {
+    "w": "thân",
+    "start": 4.87,
+    "end": 5.05
+   },
+   {
+    "w": "hình",
+    "start": 5.05,
+    "end": 5.23
+   },
+   {
+    "w": "to",
+    "start": 5.23,
+    "end": 5.45
+   },
+   {
+    "w": "lớn",
+    "start": 5.45,
+    "end": 5.73
+   },
+   {
+    "w": "của",
+    "start": 5.73,
+    "end": 5.89
+   },
+   {
+    "w": "con.",
+    "start": 5.89,
+    "end": 6.15
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Họ ở dưới đó đã rất lâu, lòng nặng trĩu.",
+  "words": [
+   {
+    "w": "Họ",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "ở",
+    "start": 0.63,
+    "end": 0.83
+   },
+   {
+    "w": "dưới",
+    "start": 0.83,
+    "end": 0.99
+   },
+   {
+    "w": "đó",
+    "start": 0.99,
+    "end": 1.17
+   },
+   {
+    "w": "đã",
+    "start": 1.17,
+    "end": 1.33
+   },
+   {
+    "w": "rất",
+    "start": 1.33,
+    "end": 1.51
+   },
+   {
+    "w": "lâu,",
+    "start": 1.51,
+    "end": 1.83
+   },
+   {
+    "w": "lòng",
+    "start": 2.13,
+    "end": 2.29
+   },
+   {
+    "w": "nặng",
+    "start": 2.29,
+    "end": 2.57
+   },
+   {
+    "w": "trĩu.",
+    "start": 2.57,
+    "end": 2.87
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Giớt cùng anh chị đưa cả ba lên.",
+  "words": [
+   {
+    "w": "Giớt",
+    "start": 0.15,
+    "end": 0.43
+   },
+   {
+    "w": "cùng",
+    "start": 0.43,
+    "end": 0.63
+   },
+   {
+    "w": "anh",
+    "start": 0.63,
+    "end": 0.87
+   },
+   {
+    "w": "chị",
+    "start": 0.87,
+    "end": 1.13
+   },
+   {
+    "w": "đưa",
+    "start": 1.13,
+    "end": 1.49
+   },
+   {
+    "w": "cả",
+    "start": 1.49,
+    "end": 1.69
+   },
+   {
+    "w": "ba",
+    "start": 1.69,
+    "end": 1.91
+   },
+   {
+    "w": "lên.",
+    "start": 1.91,
+    "end": 2.21
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Giờ tới đoạn nhờ vả.",
+  "words": [
+   {
+    "w": "Giờ",
+    "start": 0.15,
+    "end": 0.59
+   },
+   {
+    "w": "tới",
+    "start": 0.59,
+    "end": 0.75
+   },
+   {
+    "w": "đoạn",
+    "start": 0.75,
+    "end": 1.01
+   },
+   {
+    "w": "nhờ",
+    "start": 1.01,
+    "end": 1.29
+   },
+   {
+    "w": "vả.",
+    "start": 1.29,
+    "end": 1.53
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Giớt đãi các chú rượu tiên với đồ ăn của thần, rồi mới nhắc: nhớ ơn tụi này thả ra nha.",
+  "words": [
+   {
+    "w": "Giớt",
+    "start": 0.15,
+    "end": 0.33
+   },
+   {
+    "w": "đãi",
+    "start": 0.33,
+    "end": 0.53
+   },
+   {
+    "w": "các",
+    "start": 0.53,
+    "end": 0.69
+   },
+   {
+    "w": "chú",
+    "start": 0.69,
+    "end": 0.93
+   },
+   {
+    "w": "rượu",
+    "start": 0.93,
+    "end": 1.25
+   },
+   {
+    "w": "tiên",
+    "start": 1.25,
+    "end": 1.49
+   },
+   {
+    "w": "với",
+    "start": 1.49,
+    "end": 1.65
+   },
+   {
+    "w": "đồ",
+    "start": 1.65,
+    "end": 1.83
+   },
+   {
+    "w": "ăn",
+    "start": 1.83,
+    "end": 1.99
+   },
+   {
+    "w": "của",
+    "start": 1.99,
+    "end": 2.17
+   },
+   {
+    "w": "thần,",
+    "start": 2.17,
+    "end": 2.43
+   },
+   {
+    "w": "rồi",
+    "start": 2.43,
+    "end": 3.05
+   },
+   {
+    "w": "mới",
+    "start": 3.05,
+    "end": 3.33
+   },
+   {
+    "w": "nhắc:",
+    "start": 3.33,
+    "end": 3.59
+   },
+   {
+    "w": "nhớ",
+    "start": 3.59,
+    "end": 4.01
+   },
+   {
+    "w": "ơn",
+    "start": 4.01,
+    "end": 4.21
+   },
+   {
+    "w": "tụi",
+    "start": 4.21,
+    "end": 4.41
+   },
+   {
+    "w": "này",
+    "start": 4.41,
+    "end": 4.55
+   },
+   {
+    "w": "thả",
+    "start": 4.55,
+    "end": 4.81
+   },
+   {
+    "w": "ra",
+    "start": 4.81,
+    "end": 5.01
+   },
+   {
+    "w": "nha.",
+    "start": 5.01,
+    "end": 5.23
+   }
+  ]
+ },
+ "s_021.mp3": {
+  "text": "Mời ăn trước, nhờ sau.",
+  "words": [
+   {
+    "w": "Mời",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "ăn",
+    "start": 0.63,
+    "end": 0.81
+   },
+   {
+    "w": "trước,",
+    "start": 0.81,
+    "end": 1.09
+   },
+   {
+    "w": "nhờ",
+    "start": 1.45,
+    "end": 1.71
+   },
+   {
+    "w": "sau.",
+    "start": 1.71,
+    "end": 2.03
+   }
+  ]
+ },
+ "s_022.mp3": {
+  "text": "Công thức này xài tới giờ.",
+  "words": [
+   {
+    "w": "Công",
+    "start": 0.15,
+    "end": 0.31
+   },
+   {
+    "w": "thức",
+    "start": 0.31,
+    "end": 0.47
+   },
+   {
+    "w": "này",
+    "start": 0.47,
+    "end": 0.65
+   },
+   {
+    "w": "xài",
+    "start": 0.65,
+    "end": 0.91
+   },
+   {
+    "w": "tới",
+    "start": 0.91,
+    "end": 1.09
+   },
+   {
+    "w": "giờ.",
+    "start": 1.09,
+    "end": 1.35
+   }
+  ]
+ },
+ "s_023.mp3": {
+  "text": "Một trong ba ông đứng ra nhận lời.",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "trong",
+    "start": 0.63,
+    "end": 0.79
+   },
+   {
+    "w": "ba",
+    "start": 0.79,
+    "end": 1.01
+   },
+   {
+    "w": "ông",
+    "start": 1.01,
+    "end": 1.17
+   },
+   {
+    "w": "đứng",
+    "start": 1.17,
+    "end": 1.37
+   },
+   {
+    "w": "ra",
+    "start": 1.37,
+    "end": 1.55
+   },
+   {
+    "w": "nhận",
+    "start": 1.55,
+    "end": 1.75
+   },
+   {
+    "w": "lời.",
+    "start": 1.75,
+    "end": 2.07
+   }
+  ]
+ },
+ "s_024.mp3": {
+  "text": "Ba ông trăm tay ra trận.",
+  "words": [
+   {
+    "w": "Ba",
+    "start": 0.15,
+    "end": 0.33
+   },
+   {
+    "w": "ông",
+    "start": 0.33,
+    "end": 0.55
+   },
+   {
+    "w": "trăm",
+    "start": 0.55,
+    "end": 0.77
+   },
+   {
+    "w": "tay",
+    "start": 0.77,
+    "end": 0.97
+   },
+   {
+    "w": "ra",
+    "start": 0.97,
+    "end": 1.17
+   },
+   {
+    "w": "trận.",
+    "start": 1.17,
+    "end": 1.39
+   }
+  ]
+ },
+ "s_025.mp3": {
+  "text": "Hoà mãi, giờ phe Giớt có thêm ba trăm cánh tay.",
+  "words": [
+   {
+    "w": "Hoà",
+    "start": 0.15,
+    "end": 0.57
+   },
+   {
+    "w": "mãi,",
+    "start": 0.57,
+    "end": 0.89
+   },
+   {
+    "w": "giờ",
+    "start": 1.13,
+    "end": 1.29
+   },
+   {
+    "w": "phe",
+    "start": 1.29,
+    "end": 1.55
+   },
+   {
+    "w": "Giớt",
+    "start": 1.55,
+    "end": 1.79
+   },
+   {
+    "w": "có",
+    "start": 1.79,
+    "end": 1.97
+   },
+   {
+    "w": "thêm",
+    "start": 1.97,
+    "end": 2.23
+   },
+   {
+    "w": "ba",
+    "start": 2.23,
+    "end": 2.69
+   },
+   {
+    "w": "trăm",
+    "start": 2.23,
+    "end": 2.69
+   },
+   {
+    "w": "cánh",
+    "start": 2.69,
+    "end": 2.95
+   },
+   {
+    "w": "tay.",
+    "start": 2.95,
+    "end": 3.09
+   }
+  ]
+ }
+}
